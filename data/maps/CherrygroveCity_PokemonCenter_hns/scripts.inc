@@ -449,8 +449,10 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantChooseMove::
 	waitstate
 	goto_if_eq VAR_0x8004, 0, CherryGrove_Pokecenter_EventScript_ScaleAttendantRelearnMove
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverHeartScale, MSGBOX_DEFAULT
+	closemessage
 	removeitem ITEM_HEART_SCALE
-	goto CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
+	@goto CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
+	release
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantNoMoveToTeachMon::

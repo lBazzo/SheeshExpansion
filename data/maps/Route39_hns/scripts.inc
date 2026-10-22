@@ -575,28 +575,28 @@ Route39_Text_BirdKeeperPeter_After:
 	.string "I should train again at the\n"
 	.string "Gym in Ecruteak City.$"
 
-Route39_EventScript_Raticate::
+Route39_EventScript_Trapinch::
 	lock
 	faceplayer
-	playmoncry SPECIES_RATICATE, CRY_MODE_NORMAL
-	msgbox Route39_Text_Raticate, MSGBOX_DEFAULT
+	playmoncry SPECIES_TRAPINCH, CRY_MODE_NORMAL
+	msgbox Route39_Text_Trapinch, MSGBOX_DEFAULT
 	waitmoncry
 	closemessage
 	release
 	end
 
-Route39_Text_Raticate:
-	.string "Raticate: RrrrrrrRAT! RATI!$"
+Route39_Text_Trapinch:
+	.string "Trapinch: Trapi...?$"
 
-Route39_EventScript_Furret::
+Route39_EventScript_Axew::
 	lock
 	faceplayer
-	playmoncry SPECIES_FURRET, CRY_MODE_NORMAL
-	msgbox Route39_Text_Furret MSGBOX_DEFAULT
+	playmoncry SPECIES_AXEW, CRY_MODE_NORMAL
+	msgbox Route39_Text_Axew MSGBOX_DEFAULT
 	waitmoncry
 	closemessage
 	release
 	end
 
-Route39_Text_Furret:
-	.string "Furret: Furret!$"
+Route39_Text_Axew:
+	.string "Axew: Ax! Ax!$"

@@ -173,6 +173,7 @@ gbs_route37_Ch2.mainloop:
 	volume_envelope 11, 7
 	note Fs, 8
 	volume_envelope 12, 7
+	@problem note here
 	note Ds, 12
 	sound_call gbs_route37_Ch2.sub1
 	volume_envelope 12, 7

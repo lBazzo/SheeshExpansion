@@ -1587,7 +1587,7 @@ BattleTower_Outside_EventScript_B2B::
 	msgbox BattleTower_Outside_Text_LassLinda_Before, MSGBOX_DEFAULT
 	playbgm MUS_HG_B_TOWER, TRUE
 	trainerbattle_no_intro TRAINER_LINDA, BattleTower_Outside_Text_LassLinda_Beaten
-	playbgm MUS_HG_ENCOUNTER_GIRL_2, TRUE
+	playbgm MUS_HG_ENCOUNTER_GIRL_1, TRUE
 	playse SE_PIN
 	applymovement LOCALID_BATTLETOWER_CINDY, Common_Movement_ExclamationMark
 	delay 60

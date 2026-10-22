@@ -79,7 +79,7 @@ static const u8 sJMapName_ROUTE_18[] = _("ROUTE 18");
 static const u8 sJMapName_ROUTE_19[] = _("ROUTE 19");
 static const u8 sJMapName_ROUTE_20[] = _("ROUTE 20");
 static const u8 sJMapName_ROUTE_21[] = _("ROUTE 21");
-static const u8 sJMapName_ROUTE_22[] = _("ROUTE 22");
+static const u8 sJMapName_Route_22[] = _("Route 22");
 static const u8 sJMapName_ROUTE_24[] = _("ROUTE 24");
 static const u8 sJMapName_ROUTE_25[] = _("ROUTE 25");
 static const u8 sJMapName_VIRIDIAN_FOREST[] = _("VIRIDIAN FOREST");
@@ -655,7 +655,7 @@ const struct RegionMapLocation gRegionMapEntries_Johto[] = {
         .y = 7,
         .width = 2,
         .height = 1,
-        .name = sJMapName_ROUTE_22,
+        .name = sJMapName_Route_22,
     },
     [MAPSEC_ROUTE_24] = {
         .x = 24,

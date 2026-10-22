@@ -44236,10 +44236,6 @@
         "Move": "MOVE_SUCKER_PUNCH"
       },
       {
-        "Level": 30,
-        "Move": "MOVE_U_TURN"
-      },
-      {
         "Level": 38,
         "Move": "MOVE_LIQUIDATION"
       },
@@ -54931,10 +54927,15 @@
       "MOVE_EARTH_POWER",
       "MOVE_EARTHQUAKE",
       "MOVE_FLAMETHROWER",
+      "MOVE_FOCUS_PUNCH",
       "MOVE_GRASS_KNOT",
+      "MOVE_LOW_KICK",
       "MOVE_NIGHT_SHADE",
       "MOVE_OVERHEAT",
+      "MOVE_ROCK_SLIDE",
+      "MOVE_SOLAR_BEAM",
       "MOVE_WEATHER_BALL",
+      "MOVE_WILD_CHARGE",
       "MOVE_WILL_O_WISP",
       "MOVE_CUT",
       "MOVE_FLASH",
@@ -54942,10 +54943,14 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AERIAL_ACE",
       "MOVE_AURA_SPHERE",
       "MOVE_BLAZE_KICK",
+      "MOVE_BRICK_BREAK",
+      "MOVE_BULLDOZE",
       "MOVE_FAKE_TEARS",
       "MOVE_FIRE_BLAST",
+      "MOVE_FIRE_FANG",
       "MOVE_FIRE_PUNCH",
       "MOVE_FIRE_SPIN",
       "MOVE_IMPRISON",

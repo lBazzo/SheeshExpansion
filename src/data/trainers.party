@@ -2567,7 +2567,7 @@ Name: Greg
 Class: Gentleman
 Pic: Gentleman2
 Gender: Male
-Music: Rich
+Music: Hg Boy 2
 Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
@@ -2715,7 +2715,7 @@ Name: Bryan
 Class: Cooltrainer
 Pic: Cooltrainer M2
 Gender: Male
-Music: Male
+Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -3399,7 +3399,7 @@ Name: Toby
 Class: Bird Keeper
 Pic: Bird Keeper2
 Gender: Male
-Music: Male
+Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -3824,6 +3824,60 @@ Naive Nature
 - Wild Charge  
 - Fire Spin  
 
+=== TRAINER_NORMAN ===
+Name: Norman
+Class: Psychic M
+Pic: Psychic M
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
+
+Hatterene @ Babiri Berry  
+Ability: Magic Bounce  
+Level: 55   
+Modest Nature  
+- Magic Powder  
+- Psychic  
+- Dazzling Gleam  
+- Nuzzle  
+
+Spidops @ Choice Band  
+Ability: Stakeout  
+Level: 55  
+Adamant Nature  
+- U-turn
+- Skitter Smack
+- Lunge
+- First Impression
+
+Gengar @ Poison Barb  
+Ability: Levitate  
+Level: 53  
+Timid Nature  
+- Dazzling Gleam  
+- Sludge Wave  
+- Burning Jealousy  
+- Curse  
+
+Espathra @ Mirror Herb  
+Ability: Speed Boost  
+Level: 54  
+Modest Nature  
+- Lumina Crash  
+- Air Slash  
+- Energy Ball  
+- Flatter  
+
+Zoroark @ Dark Gem  
+Ability: Unnerve  
+Level: 54  
+Hasty Nature  
+- Pursuit  
+- Night Daze  
+- Flamethrower  
+- Psychic   
+
 === TRAINER_GORDON ===
 Name: Gordon
 Class: Youngster
@@ -3870,59 +3924,6 @@ IVs: 31 HP / 30 Atk / 31 Def / 30 SpA / 31 SpD / 31 Spe
 - Hidden Power Grass  
 - Thunder Wave  
 
-=== TRAINER_NORMAN ===
-Name: Norman
-Class: Psychic M
-Pic: Psychic M
-Gender: Male
-Music: Hg Boy 1
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
-
-Hatterene @ Babiri Berry  
-Ability: Magic Bounce  
-Level: 55   
-Modest Nature  
-- Magic Powder  
-- Psychic  
-- Dazzling Gleam  
-- Nuzzle  
-
-Spidops @ Choice Band  
-Ability: Stakeout  
-Level: 55  
-Adamant Nature  
-- U-turn
-- Skitter Smack
-- Lunge
-
-Gengar @ Poison Barb  
-Ability: Levitate  
-Level: 53  
-Timid Nature  
-- Dazzling Gleam  
-- Sludge Wave  
-- Burning Jealousy  
-- Curse  
-
-Espathra @ Mirror Herb  
-Ability: Speed Boost  
-Level: 54  
-Modest Nature  
-- Lumina Crash  
-- Air Slash  
-- Energy Ball  
-- Flatter  
-
-Zoroark @ Dark Gem  
-Ability: Unnerve  
-Level: 54  
-Hasty Nature  
-- Pursuit  
-- Night Daze  
-- Flamethrower  
-- Psychic   
-
 === TRAINER_JO_AND_ZOE ===
 Name: Jo & Zoe
 Class: Twins
@@ -3936,6 +3937,7 @@ Orthworm @ Cell Battery
 Ability: Earth Eater  
 Level: 55   
 Brave Nature  
+IVs: 0 Spe
 - Gyro Ball  
 - Body Press  
 - Earthquake  
@@ -3963,6 +3965,7 @@ Probopass @ Focus Sash
 Ability: Levitate  
 Level: 54  
 Brave Nature    
+IVs: 0 Spe
 - Earthquake  
 - Discharge  
 - Ancient Power  
@@ -3988,9 +3991,8 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Scrafty @ Assault Vest  
 Ability: Intimidate  
-Level: 55  
-Tera Type: Dark  
-Jolly Nature  
+Level: 56   
+Adamant Nature  
 - Cross Chop  
 - Knock Off  
 - Stone Edge  
@@ -3998,18 +4000,18 @@ Jolly Nature
 
 Revavroom @ Eject Pack  
 Ability: Filter  
-Level: 54   
+Level: 55   
 Jolly Nature  
 - Spin Out  
 - Poison Jab  
 - Headlong Rush  
-- Screech  
+- Magnet Rise  
 
 Oricorio @ Blunder Policy  
 Ability: Dancer  
-Level: 55   
+Level: 55  
 Timid Nature  
-- Revelation Dance  
+- Fiery Dance  
 - Hurricane  
 - Quiver Dance  
 - Baton Pass  
@@ -4017,16 +4019,16 @@ Timid Nature
 Goodra @ Toxic Orb  
 Ability: Poison Heal  
 Level: 53  
-Bold Nature   
+Bold Nature  
 - Sludge Wave  
-- Flamethrower  
-- Surf  
-- Substitute
+- Blizzard  
+- Muddy Water  
+- Substitute  
 
 Ampharos @ Throat Spray  
 Ability: Galvanize  
-Level: 54   
-Modest Nature   
+Level: 53  
+Modest Nature  
 - Hyper Voice  
 - Alluring Voice  
 - Focus Blast  
@@ -4086,7 +4088,7 @@ Ability: Filter
 Level: 54  
 Quiet Nature  
 IVs: 0 Spe  
-- Leech Seed  
+- Spore 
 - Giga Drain  
 - Dazzling Gleam  
 - Earth Power   
@@ -4113,9 +4115,9 @@ Dustox @ Focus Sash
 Ability: Shield Dust  
 Level: 55  
 Modest Nature  
-- Silver Wind  
-- Venoshock  
-- Moonblast  
+- Ominous Wind  
+- Sludge Bomb  
+- Bug Buzz  
 - Moonlight  
 
 Zweilous @ Roseli Berry  
@@ -4136,14 +4138,14 @@ Modest Nature
 - Focus Blast  
 - Energy Ball  
 
-Sandslash-Alola @ Rowap Berry  
-Ability: Iron Barbs  
+Lanturn @ Enigma Berry  
+Ability: Volt Absorb  
 Level: 54  
-Adamant Nature  
-- Iron Defense  
-- Body Press  
-- Ice Punch  
-- Iron Head  
+Bold Nature  
+- Charge Beam  
+- Chilling Water  
+- Bouncy Bubble  
+- Icy Wind  
 
 
 
@@ -4156,9 +4158,9 @@ Music: Hg Girl 2
 Battle Type: Doubles /*2*/
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
-Luvdisc @ Clear Amulet  
+Luvdisc @ Covert Cloak  
 Ability: Soul-Heart  
-Level: 85  
+Level: 80  
 Timid Nature   
 - Surf  
 - Ice Beam  
@@ -4175,11 +4177,11 @@ Adamant Nature
 - Protect  
 
 === TRAINER_LARRY ===
-Name: LARRY
+Name: Larry
 Class: Bug Catcher
 Pic: Bug Catcher2
 Gender: Male
-Music: Male
+Music: Hg Boy 1
 Battle Type: Doubles /*2*/
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
@@ -4261,15 +4263,14 @@ Quiet Nature
 - Ice Beam  
 - Dark Pulse 
 
-Vanilluxe @ Choice Scarf  
-Ability: Weak Armor  
+Veluza @ Choice Scarf  
+Ability: Sharpness  
 Level: 55   
-Modest Nature  
-IVs: 31 HP / 1 Atk / 31 Def / 30 SpA / 30 SpD / 31 Spe  
-- Ice Beam  
-- Freeze-Dry  
-- Water Pulse  
-- Hidden Power Ground 
+Jolly Nature  
+- Razor Shell  
+- Psycho Cut  
+- Night Slash  
+- Crush Claw 
 
 === TRAINER_JEFFREY ===
 Name: Jeffrey
@@ -4282,18 +4283,22 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Pyukumuku @ Iapapa Berry  
 Ability: Innards Out  
-Level: 57    
+Level: 65 
+Sassy Nature
+IVs: 0 Spe   
 - Shed Tail  
 - Memento  
+- Whirlpool
+- Protect
 
-Cacturne @ Assault Vest  
-Ability: Iron Barbs  
-Level: 55   
+Blaziken @ Muscle Band  
+Ability: Speed Boost  
+Level: 54  
 Adamant Nature  
 - Focus Punch  
-- Sucker Punch  
-- Sappy Seed  
-- Knock Off  
+- Fire Punch  
+- Earthquake  
+- Stone Edge
 
 Empoleon @ Flame Orb  
 Ability: Marvel Scale  
@@ -4306,12 +4311,12 @@ Calm Nature
 
 Diggersby @ Clear Amulet  
 Ability: Huge Power  
-Level: 54   
+Level: 56   
 Adamant Nature  
 - Agility  
 - Headbutt  
 - Earthquake  
-- Rock Slide  
+- Rock Tomb  
 
 Floette-Eternal @ Fairy Feather  
 Ability: Fairy Aura  
@@ -4343,14 +4348,23 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Raichu @ Air Balloon  
 Ability: Static  
-Level: 54    
+Level: 56    
 Jolly Nature  
 - Volt Tackle  
-- Iron Tail  
+- Headlong Rush  
 - Ice Punch  
 - Fake Out  
 
-Espeon @ Expert Belt  
+Perrserker @ Metal Coat  
+Ability: Steely Spirit  
+Level: 54    
+Adamant Nature  
+- Iron Tail  
+- Bullet Punch  
+- Cross Chop  
+- Stealth Rock 
+
+Espeon @ Life Orb  
 Ability: Magic Bounce  
 Level: 55  
 Timid Nature  
@@ -4359,23 +4373,14 @@ Timid Nature
 - Alluring Voice  
 - Mystical Fire  
 
-Zangoose @ Life Orb  
+Zangoose @ Silk Scarf  
 Ability: Tough Claws  
 Level: 54   
 Jolly Nature  
 - Crush Claw  
 - Knock Off  
 - Close Combat  
-- Extreme Speed  
-
-Perrserker @ Metal Coat  
-Ability: Steely Spirit  
-Level: 54    
-Adamant Nature  
-- Iron Tail  
-- Bullet Punch  
-- Knock Off  
-- Stealth Rock  
+- Extreme Speed   
 
 Seviper @ Blunder Policy  
 Ability: Sense Danger  
@@ -4383,12 +4388,12 @@ Level: 56
 Adamant Nature  
 - Gunk Shot  
 - Fire Lash  
-- Sucker Punch  
+- Stone Edge  
 - Final Gambit  
 
 Grapploct @ Focus Sash  
 Ability: Technician  
-Level: 55  
+Level: 56  
 Tera Type: Fighting 
 Adamant Nature  
 - Power-Up Punch  
@@ -4405,42 +4410,33 @@ Music: Hg Girl 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TERA
 
-Ariados @ Focus Sash  
-Ability: Skitter Speed
-Level: 53   
+Simipour @ Focus Sash  
+Ability: Drizzle  
+Level: 56   
 Adamant Nature  
-- Sticky Web  
-- Leech Life  
-- U-turn  
-- Poison Jab  
+- Astonish  
+- Aqua Step  
+- Low Kick  
+- Acrobatics  
 
-Klawf @ Assault Vest  
-Ability: Anger Shell  
-Level: 53   
-Careful Nature  
-- Rock Slide  
-- Crabhammer  
-- Skitter Smack  
-- Bulldoze  
-
-Absol @ Normal Gem  
-Ability: Sense Danger  
-Level: 53   
-Naive Nature  
-- Night Slash  
-- Psycho Cut  
-- Slash  
-- Future Sight  
-
-Whiscash @ Life Orb  
-Ability: Earth Eater  
+Jolteon @ Light Clay  
+Ability: Teravolt  
 Level: 55  
-Tera Type: Electric  
-Modest Nature  
-- Tera Blast  
-- Earth Power  
-- Surf  
-- Ice Beam  
+Timid Nature  
+- Thunder  
+- Signal Beam 
+- Reflect  
+- Light Screen  
+
+Beartic @ Ground Gem  
+Ability: Swift Swim  
+Level: 55  
+Tera Type: Water  
+Jolly Nature  
+- Liquidation  
+- Icicle Crash  
+- Earthquake  
+- Swords Dance  
 
 === TRAINER_CINDY ===
 Name: Cindy
@@ -4451,112 +4447,114 @@ Music: Hg Girl 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TERA
 
+Simisear @ Eject Pack  
+Ability: Drought  
+Level: 55  
+Hasty Nature  
+- Overheat  
+- Close Combat  
+
 Sandslash @ Rock Gem  
 Ability: Rocky Payload  
-Level: 53   
-Adamant Nature  
+Level: 54   
+Jolly Nature  
 - Earthquake  
 - Rock Slide  
 - Accelerock  
 - Stealth Rock  
 
-Forretress @ Electric Gem  
-Ability: Sturdy  
-Level: 54  
-Naughty Nature  
-- Steamroller  
-- Iron Head  
-- Zap Cannon  
-- Counter 
+Comfey @ Rocky Helmet  
+Ability: Triage  
+Level: 56  
+Modest Nature   
+- Growth  
+- Draining Kiss  
+- Mystical Fire  
+- Stored Power  
 
-Krookodile @ Passho Berry  
-Ability: Intimidate  
-Level: 53  
-Jolly Nature  
-- Bulk Up  
-- Crunch  
-- Earthquake  
-- Skitter Smack
-
-Butterfree @ Blunder Policy  
-Ability: Tinted Lens  
+Exeggutor @ Petaya Berry  
+Ability: Chlorophyll  
 Level: 55  
-Tera Type: Ground  
-Modest Nature  
-- Tera Blast  
-- Hurricane  
-- Seed Flare  
-- Quiver Dance  
+Tera Type: Fire  
+Timid Nature   
+- Solar Beam  
+- Psychic  
+- Sleep Powder  
+- Weather Ball  
 
 === TRAINER_MARTHA ===
 Name: Martha
 Class: Hex Maniac
 Pic: Medium
 Gender: Male
-Music: Female
+Music: Hg Sage
 Battle Type: Doubles /*2*/
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING / AI_FLAG_SMART_TERA
 
 Pikachu @ Light Ball  
 Ability: Lightning Rod  
-Level: 53   
+Level: 56  
 Timid Nature  
 - Fake Out  
 - Thunderbolt  
+- Surf  
 - Grass Knot  
-- Nuzzle  
 
-Cloyster @ Choice Specs  
-Ability: Shell Armor  
-Level: 53   
-Timid Nature   
+Dewgong @ Ice Gem  
+Ability: Thick Fat  
+Level: 55   
+Relaxed Nature  
 - Hydro Pump  
-- Ice Beam  
+- Freeze-Dry  
+- Fake Out  
+- Lick  
 
-Claydol @ Charti Berry  
+Claydol @ Sitrus Berry  
 Ability: Levitate  
-Level: 55  
+Level: 56  
 Tera Type: Fire  
 Modest Nature  
 - Tera Blast  
 - Earth Power  
 - Psychic  
-- Calm Mind 
+- Calm Mind  
 
 === TRAINER_GRACE ===
 Name: Grace
 Class: Hex Maniac
 Pic: Medium
 Gender: Male
-Music: Female
+Music: Hg Sage
 Battle Type: Doubles /*2*/
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING / AI_FLAG_SMART_TERA
 
 Gastrodon @ Mystic Water  
 Ability: Storm Drain  
-Level: 53   
+Level: 56  
 Modest Nature  
 - Muddy Water  
 - Earth Power  
 - Ice Beam  
 - Protect  
 
-Talonflame @ Choice Band  
+Talonflame @ Charti Berry  
 Ability: Gale Wings  
-Level: 53  
+Level: 55    
 Adamant Nature  
 - Brave Bird  
 - Flare Blitz  
+- Steel Wing  
+- Protect  
 
 Gogoat @ Leftovers  
 Ability: Sap Sipper  
-Level: 55  
+Level: 56  
 Tera Type: Water  
 Jolly Nature  
 - Tera Blast  
 - Horn Leech  
 - Megahorn  
-- Bulk Up  
+- Bulk Up   
 
 === TRAINER_RENJI ===
 Name: Renji
@@ -13024,12 +13022,14 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
 Pyukumuku @ Quick Claw  
-Ability: Innards Out  
+Ability: Slippery  
 Level: 85  
 Sassy Nature  
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe   
 - Shed Tail  
 - Memento  
+- Reflect
+- Light Screen
 
 Mamoswine @ Never-Melt Ice  
 Ability: Thick Fat  

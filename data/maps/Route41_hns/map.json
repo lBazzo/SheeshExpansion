@@ -182,7 +182,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MANTINE)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MANTYKE)",
       "x": 70,
       "y": 43,
       "elevation": 0,
@@ -195,7 +195,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TENTACOOL)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ARROKUDA)",
       "x": 69,
       "y": 61,
       "elevation": 0,
@@ -221,7 +221,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TENTACOOL)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(NOIBAT)",
       "x": 59,
       "y": 50,
       "elevation": 0,
@@ -234,7 +234,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TENTACOOL)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SHELLDER)",
       "x": 10,
       "y": 46,
       "elevation": 0,
@@ -247,7 +247,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TENTACOOL)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(LAPRAS)",
       "x": 36,
       "y": 36,
       "elevation": 0,
@@ -260,7 +260,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TENTACOOL)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(NOIBAT)",
       "x": 47,
       "y": 51,
       "elevation": 0,
@@ -338,7 +338,7 @@
       "flag": "FLAG_HIDE_WHIRL_ISLANDS_TENTACRUEL"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIDGEOTTO)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIPLUP)",
       "x": 38,
       "y": 51,
       "elevation": 0,
@@ -351,7 +351,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIDGEOTTO)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(NOIBAT)",
       "x": 22,
       "y": 61,
       "elevation": 0,
@@ -364,7 +364,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIDGEOTTO)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(LAPRAS)",
       "x": 41,
       "y": 69,
       "elevation": 0,
@@ -377,7 +377,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIDGEOTTO)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(NOIBAT)",
       "x": 53,
       "y": 31,
       "elevation": 0,
@@ -390,7 +390,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIDGEOTTO)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIPLUP)",
       "x": 24,
       "y": 34,
       "elevation": 0,
@@ -403,7 +403,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(CHINCHOU)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(FEEBAS)",
       "x": 31,
       "y": 87,
       "elevation": 0,
@@ -416,7 +416,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(LANTURN)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(LOTAD)",
       "x": 55,
       "y": 86,
       "elevation": 0,

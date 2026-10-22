@@ -161,7 +161,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(KRABBY)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(STARYU)",
       "x": 16,
       "y": 20,
       "elevation": 0,
@@ -170,11 +170,11 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "CherryGroveCity_EventScript_Krabby",
+      "script": "CherryGroveCity_Text_Staryu",
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(KRABBY)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(STARYU)",
       "x": 19,
       "y": 21,
       "elevation": 0,
@@ -183,11 +183,11 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "CherryGroveCity_EventScript_Krabby",
+      "script": "CherryGroveCity_Text_Staryu",
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(KRABBY)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(STARYU)",
       "x": 22,
       "y": 15,
       "elevation": 0,
@@ -196,7 +196,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "CherryGroveCity_EventScript_Krabby",
+      "script": "CherryGroveCity_Text_Staryu",
       "flag": "0"
     },
     {
@@ -213,7 +213,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SHELLDER)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SOBBLE)",
       "x": 24,
       "y": 37,
       "elevation": 0,
@@ -239,7 +239,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TENTACOOL)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(BUIZEL)",
       "x": 7,
       "y": 32,
       "elevation": 0,
@@ -252,7 +252,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SHELLDER)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(WIMPOD)",
       "x": 4,
       "y": 47,
       "elevation": 0,
@@ -265,7 +265,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TENTACOOL)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(HORSEA)",
       "x": 27,
       "y": 43,
       "elevation": 0,

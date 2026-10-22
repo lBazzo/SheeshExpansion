@@ -2161,7 +2161,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER, EGG_GROUP_FIELD),
-        .abilities = { ABILITY_ILLUMINATE, ABILITY_DRAGON_HERITAGE, ABILITY_STATIC },
+        .abilities = { ABILITY_ILLUMINATE, ABILITY_DRAGON_HERITAGE, ABILITY_GALVANIZE },
         .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Ampharos"),
         .cryId = CRY_AMPHAROS,
@@ -6041,7 +6041,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .levelUpLearnset = sUrsaringLevelUpLearnset,
         .teachableLearnset = sUrsaringTeachableLearnset,
     #if P_GEN_8_CROSS_EVOS
-        .evolutions = EVOLUTION({EVO_LEVEL, 52, SPECIES_URSALUNA},
+        .evolutions = EVOLUTION({EVO_LEVEL, 60, SPECIES_URSALUNA},
                                 {EVO_ITEM, ITEM_DUSK_STONE, SPECIES_URSALUNA_BLOODMOON}),
     #endif
     },

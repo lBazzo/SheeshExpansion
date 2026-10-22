@@ -1004,3 +1004,16 @@ CianwoodCity_Text_ElementalTutorFriend:
 	.string "Best enjoy the breeze while it lasts...$"
 
 @special ChooseMonForMoveTutor
+
+CianwoodCity_EventScript_Stufful::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_STUFFUL, CRY_MODE_NORMAL
+	msgbox CianwoodCity_Text_Stufful, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+CianwoodCity_Text_Stufful::
+	.string "Stufful: Raow!$"

@@ -394,7 +394,7 @@ CherrygroveCity_Text_CitySign:
 CherrygroveCity_Text_GuideGentsHouseSign:
 	.string "Guide Gent's House$"
 
-CherryGroveCity_Text_Staryu:
+CherryGroveCity_Text_Staryu::
 	.string "Staryu: Yuuuuuuuu.$"
 
 CherryGroveCity_Text_Psyduck:

@@ -83,7 +83,7 @@
       "flag": "FLAG_HIDE_OLIVINE_SILVER"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIDGEOTTO)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(AERODACTYL)",
       "x": 11,
       "y": 11,
       "elevation": 0,
@@ -97,8 +97,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(KRABBY)",
-      "x": 9,
-      "y": 52,
+      "x": 51,
+      "y": 24,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 0,
@@ -109,7 +109,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(KRABBY)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MANTYKE)",
       "x": 33,
       "y": 60,
       "elevation": 0,
@@ -135,7 +135,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(CORSOLA)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SLOWPOKE)",
       "x": 12,
       "y": 58,
       "elevation": 0,
@@ -161,7 +161,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(TENTACOOL)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(POPPLIO)",
       "x": 25,
       "y": 57,
       "elevation": 0,
@@ -174,7 +174,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(PIDGEY)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SKARMORY)",
       "x": 19,
       "y": 31,
       "elevation": 0,
@@ -200,7 +200,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(FURRET)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SCYTHER)",
       "x": 26,
       "y": 34,
       "elevation": 0,
@@ -213,7 +213,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(FURRET)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SCYTHER)",
       "x": 37,
       "y": 37,
       "elevation": 0,
@@ -239,7 +239,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SENTRET)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(NACLI)",
       "x": 26,
       "y": 17,
       "elevation": 0,
@@ -252,7 +252,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MACHOP)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ORTHWORM)",
       "x": 11,
       "y": 16,
       "elevation": 0,
@@ -265,11 +265,11 @@
       "flag": "FLAG_DAY_POKEMON"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MISDREAVUS)",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(GLIMMET)",
       "x": 14,
       "y": 7,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",

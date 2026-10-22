@@ -1774,7 +1774,8 @@ static s32 AI_CheckBadMove(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
                 ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
             */
             break;
-        case EFFECT_FOCUS_PUNCH:    
+        // BAZZO NOTE: Focus punch failing conditions now handled in AI_CheckViability to avoid it preventing other moves from scoring hdm on failing
+        /*case EFFECT_FOCUS_PUNCH:    
             if (!gBattleMons[battlerAtk].volatiles.substitute
             && (!(CanAIFaintTarget(battlerAtk, battlerDef, 1))))
             {
@@ -1784,7 +1785,16 @@ static s32 AI_CheckBadMove(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
                     ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
                 }
             }
-            break;
+            else if (!gBattleMons[battlerAtk].volatiles.substitute
+            && ((CanTargetFaintAi(battlerDef, battlerAtk))))
+            {
+                if (RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT)
+                && (HasDamagingMove(battlerDef)))
+                {
+                    ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
+                }
+            }
+            break;*/
             // Bazzo note: The green text below mirror coat used to apply to both counter and mirror coat - replaced with flat -10 if target doesn't have a corresponding move
         case EFFECT_COUNTER:
             if (!HasMoveWithCategory(battlerDef, DAMAGE_CATEGORY_PHYSICAL))
@@ -3033,15 +3043,15 @@ static s32 AI_CheckBadMove(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
             break;
             // Bazzo Note: replaced ai with check for fail last time (shoutout grint the goat again) - temporarily removing
         case EFFECT_SUCKER_PUNCH:
-        /*
+        /*  BAZZO NOTE: Handles in eligible for HDM now
             if ((HasMoveWithCategory(battlerDef, DAMAGE_CATEGORY_STATUS) && RandomPercentage(RNG_AI_SUCKER_PUNCH, SUCKER_PUNCH_CHANCE)) // Player has a status move
             || (IsBattleMoveStatus(predictedMove) && RandomPercentage(RNG_AI_SUCKER_PUNCH, SUCKER_PUNCH_PREDICTION_CHANCE) && (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_PREDICT_MOVE)) // AI actively predicting incoming status move
             || AI_IsSlower(battlerAtk, battlerDef, move, predictedMoveSpeedCheck, CONSIDER_PRIORITY)) // Opponent going first
                 ADJUST_SCORE(-10);
             break; */
         //if ((gLastMoves[battlerAtk] == move) && (gBattleStruct->battlerState[battlerAtk].stompingTantrumTimer > 0) && RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT))
-        if ((gLastMoves[battlerAtk] == move) && (gBattleStruct->battlerState[battlerAtk].suckerPunchTimer > 0) && RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT))
-                    ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
+        //if ((gLastMoves[battlerAtk] == move) && (gBattleStruct->battlerState[battlerAtk].suckerPunchTimer > 0) && RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT))
+        //            ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
                 break;
         case EFFECT_TAILWIND:
             if (gSideStatuses[GetBattlerSide(battlerAtk)] & SIDE_STATUS_TAILWIND

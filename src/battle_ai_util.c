@@ -1679,6 +1679,7 @@ bool32 IsEligibleForBestDmgMove(u32 move, u32 battlerAtk)
 {
     //enum BattleMoveEffects effect = GetMoveEffect(move);
     enum HoldEffect holdEffect = gAiLogicData->holdEffects[battlerAtk];
+    u32 battlerDef = gBattleStruct->moveTarget[battlerAtk];
 
     switch (GetMoveEffect(move))
     {
@@ -1711,6 +1712,40 @@ bool32 IsEligibleForBestDmgMove(u32 move, u32 battlerAtk)
         }
         else
             return FALSE;
+        break;
+    case EFFECT_FOCUS_PUNCH:
+        if (!gBattleMons[battlerAtk].volatiles.substitute
+            && (!(CanAIFaintTarget(battlerAtk, battlerDef, 1))))
+            {
+                if (RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT)
+                && (HasDamagingMove(battlerDef)))
+                {
+                    return FALSE;
+                }
+                else 
+                    return TRUE;
+            }
+        else if (!gBattleMons[battlerAtk].volatiles.substitute
+             && ((CanTargetFaintAi(battlerDef, battlerAtk))))
+            {
+                if (RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT)
+                && (HasDamagingMove(battlerDef)))
+                {
+                    return FALSE;
+                }
+                else
+                    return TRUE;
+            }
+        else
+            return TRUE;
+        break;    
+    case EFFECT_SUCKER_PUNCH:
+        if ((gLastMoves[battlerAtk] == MOVE_SUCKER_PUNCH) 
+        && (gBattleStruct->battlerState[battlerAtk].suckerPunchTimer > 0) 
+        && RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT))
+            return FALSE;
+        else
+            return TRUE;
         break;
     case EFFECT_FINAL_GAMBIT:
     case EFFECT_EXPLOSION:
