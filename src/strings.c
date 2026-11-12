@@ -2544,6 +2544,7 @@ const u8 gText_Whirlpool[]         = _("Whirlpool");
 const u8 gText_SandTomb[]         = _("Sand Tomb");
 const u8 gText_SnapTrap[]         = _("Snap Trap");
 const u8 gText_Wrap[]         = _("Wrap");
+const u8 gText_Infestation[]         = _("Infestation");
 
 // Elemental tutor
 

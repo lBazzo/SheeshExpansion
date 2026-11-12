@@ -140,7 +140,7 @@
       "y": 7,
       "elevation": 0,
       "var": "VAR_TERA_B2B_COUNTER",
-      "var_value": "4",
+      "var_value": "5",
       "script": "DragonsDen_Entrance_EventScript_B2B"
     },
     {
@@ -149,7 +149,7 @@
       "y": 6,
       "elevation": 0,
       "var": "VAR_TERA_B2B_COUNTER",
-      "var_value": "4",
+      "var_value": "5",
       "script": "DragonsDen_Entrance_EventScript_B2B"
     }
   ],

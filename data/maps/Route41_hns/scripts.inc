@@ -74,7 +74,7 @@ Route41_EventScript_Kaylee::
 	end
 
 Route41_Text_SwimmerfKayleeSeen:
-	.string "I'm on my way to WHIRL ISLANDS.\p"
+	.string "I'm on my way to Whirl Islands.\p"
 	.string "I'm going exploring with friends.$"
 
 Route41_Text_SwimmerfKayleeBeaten:
@@ -82,7 +82,7 @@ Route41_Text_SwimmerfKayleeBeaten:
 
 Route41_Text_SwimmerfKayleeAfter:
 	.string "There's supposed to be a big\n"
-	.string "Pokémon deep beneath WHIRL ISLANDS.\p"
+	.string "Pokémon deep beneath Whirl Islands.\p"
 	.string "I wonder what it could be?$"
 
 Route41_EventScript_Susie::

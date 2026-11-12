@@ -6186,6 +6186,7 @@ bool32 IsAIUsingGimmick(u32 battler)
 
 struct AltTeraCalcs {
     struct SimulatedDamage takenWithTera[MAX_MON_MOVES];
+    struct SimulatedDamage takenWithoutTera[MAX_MON_MOVES];
     struct SimulatedDamage dealtWithoutTera[MAX_MON_MOVES];
 };
 
@@ -6215,6 +6216,7 @@ void DecideTerastal(u32 battler)
     struct SimulatedDamage noDmg = {0};
 
     uq4_12_t effectivenessTakenWithTera[MAX_MON_MOVES];
+    //uq4_12_t effectivenessTakenWithoutTera[MAX_MON_MOVES];
 
     u16* aiMoves = GetMovesArray(battler);
     u16* oppMoves = GetMovesArray(opposingBattler);
@@ -6231,13 +6233,16 @@ void DecideTerastal(u32 battler)
 
         if (!IsMoveUnusable(i, oppMoves[i], gAiLogicData->moveLimitations[opposingBattler]) && !IsBattleMoveStatus(oppMoves[i]))
         {
-            altCalcs.takenWithTera[i] = AI_CalcDamage(oppMoves[i], opposingBattler, battler, &effectiveness, USE_GIMMICK, USE_GIMMICK, AI_GetWeather());
+            altCalcs.takenWithTera[i] = AI_CalcDamage(oppMoves[i], opposingBattler, battler, &effectiveness, NO_GIMMICK, USE_GIMMICK, AI_GetWeather());
             effectivenessTakenWithTera[i] = effectiveness;
+            altCalcs.takenWithoutTera[i] = AI_CalcDamage(oppMoves[i], opposingBattler, battler, &effectiveness, NO_GIMMICK, NO_GIMMICK, AI_GetWeather());
         }
         else
         {
             altCalcs.takenWithTera[i] = noDmg;
             effectivenessTakenWithTera[i] = Q_4_12(0.0);
+            altCalcs.takenWithoutTera[i] = noDmg;
+            //effectivenessTakenWithoutTera[i] = Q_4_12(0.0);
         }
     }
 
@@ -6254,12 +6259,12 @@ void DecideTerastal(u32 battler)
             gAiLogicData->effectiveness[opposingBattler][battler][i] = effectivenessTakenWithTera[i];
         }
     }
-    else
+    /*else
     {
         // Damage calcs for damage dealt assumed we would tera. Adjust that so that further AI decisions are more accurate.
         for (int i = 0; i < MAX_MON_MOVES; i++)
             gAiLogicData->simulatedDmg[battler][opposingBattler][i] = altCalcs.dealtWithoutTera[i];
-    }
+    }*/
 
     SetAIUsingGimmick(battler, res);
     return;
@@ -6269,7 +6274,8 @@ void DecideTerastal(u32 battler)
 #define dealtWithTera gAiLogicData->simulatedDmg[battler][opposingBattler]
 #define dealtWithoutTera altCalcs->dealtWithoutTera
 #define takenWithTera altCalcs->takenWithTera
-#define takenWithoutTera gAiLogicData->simulatedDmg[opposingBattler][battler]
+//#define takenWithoutTera gAiLogicData->simulatedDmg[opposingBattler][battler]
+#define takenWithoutTera altCalcs->takenWithoutTera
 
 enum AIConsiderGimmick ShouldTeraFromCalcs(u32 battler, u32 opposingBattler, struct AltTeraCalcs *altCalcs)
 {    
@@ -6286,7 +6292,7 @@ enum AIConsiderGimmick ShouldTeraFromCalcs(u32 battler, u32 opposingBattler, str
             numPossibleTera++;
     }
 */
-
+    DebugPrintf("IN TERA FUNCTION");
     u16 aiHp = gBattleMons[battler].hp;
     u16 oppHp = gBattleMons[opposingBattler].hp;
 
@@ -6399,17 +6405,19 @@ enum AIConsiderGimmick ShouldTeraFromCalcs(u32 battler, u32 opposingBattler, str
             if (TEMPnoOfHitsForAIToKillPlayerAfterTera != 0 && TEMPnoOfHitsForAIToKillPlayerAfterTera < noOfHitsForAIToKillPlayerAfterTera)
                 noOfHitsForAIToKillPlayerAfterTera = TEMPnoOfHitsForAIToKillPlayerAfterTera;
 
-        TEMPnoOfHitsForPlayerToKillAIBeforeTera = GetNoOfHitsToKOBattlerDmg(takenWithoutTera[i].maximum, opposingBattler);
+        TEMPnoOfHitsForPlayerToKillAIBeforeTera = GetNoOfHitsToKOBattlerDmg(takenWithoutTera[i].maximum, battler);
             if (TEMPnoOfHitsForPlayerToKillAIBeforeTera != 0 && TEMPnoOfHitsForPlayerToKillAIBeforeTera < noOfHitsForPlayerToKillAIBeforeTera)
                 noOfHitsForPlayerToKillAIBeforeTera = TEMPnoOfHitsForPlayerToKillAIBeforeTera; 
 
-        TEMPnoOfHitsForPlayerToKillAIAfterTera =  GetNoOfHitsToKOBattlerDmg(takenWithTera[i].maximum, opposingBattler);
+        TEMPnoOfHitsForPlayerToKillAIAfterTera =  GetNoOfHitsToKOBattlerDmg(takenWithTera[i].maximum, battler);
             if (TEMPnoOfHitsForPlayerToKillAIAfterTera != 0 && TEMPnoOfHitsForPlayerToKillAIAfterTera < noOfHitsForPlayerToKillAIAfterTera)
                 noOfHitsForPlayerToKillAIAfterTera = TEMPnoOfHitsForPlayerToKillAIAfterTera; 
         
         //        noOfHitsForPlayerToKillAIAfterTera = GetBestNoOfHitsToKOFromDmg(battler, opposingBattler, takenWithTera[i].maximum, AI_DEFENDING);               //GetNoOfHitsToKOBattlerDmg(takenWithTera[i].maximum, opposingBattler);
     
-        DebugPrintf("noOfHitsForAIToKillPlayerBeforeTera %d noOfHitsForAIToKillPlayerAfterTera %d noOfHitsForPlayerToKillAIBeforeTera %d noOfHitsForPlayerToKillAIAfterTera  %d", noOfHitsForAIToKillPlayerBeforeTera, noOfHitsForAIToKillPlayerAfterTera, noOfHitsForPlayerToKillAIBeforeTera, noOfHitsForPlayerToKillAIAfterTera);
+        //DebugPrintf("noOfHitsForAIToKillPlayerBeforeTera %d noOfHitsForAIToKillPlayerAfterTera %d noOfHitsForPlayerToKillAIBeforeTera %d noOfHitsForPlayerToKillAIAfterTera  %d", noOfHitsForAIToKillPlayerBeforeTera, noOfHitsForAIToKillPlayerAfterTera, noOfHitsForPlayerToKillAIBeforeTera, noOfHitsForPlayerToKillAIAfterTera);
+    }
+
 
     u32 predictedMoveSpeedCheck = GetIncomingMoveSpeedCheck(battler, opposingBattler, gAiLogicData);
 
@@ -6428,8 +6436,8 @@ enum AIConsiderGimmick ShouldTeraFromCalcs(u32 battler, u32 opposingBattler, str
             AISlowerAndWinningMatchupBeforeTera = TRUE;
         if (noOfHitsForAIToKillPlayerAfterTera < noOfHitsForPlayerToKillAIAfterTera)
             AISlowerAndWinningMatchupAfterTera = TRUE;
-    }
-    DebugPrintf("AIFasterAndWinningMatchupBeforeTera %d AIFasterAndWinningMatchupAfterTera %d AISlowerAndWinningMatchupBeforeTera %d AISlowerAndWinningMatchupAfterTera  %d", AIFasterAndWinningMatchupBeforeTera, AIFasterAndWinningMatchupAfterTera, AISlowerAndWinningMatchupBeforeTera, AISlowerAndWinningMatchupAfterTera);
+    
+    //DebugPrintf("AIFasterAndWinningMatchupBeforeTera %d AIFasterAndWinningMatchupAfterTera %d AISlowerAndWinningMatchupBeforeTera %d AISlowerAndWinningMatchupAfterTera  %d", AIFasterAndWinningMatchupBeforeTera, AIFasterAndWinningMatchupAfterTera, AISlowerAndWinningMatchupBeforeTera, AISlowerAndWinningMatchupAfterTera);
     }
     if (noOfHitsForAIToKillPlayerBeforeTera == 1000)
         noOfHitsForAIToKillPlayerBeforeTera = 0;
@@ -6441,7 +6449,7 @@ enum AIConsiderGimmick ShouldTeraFromCalcs(u32 battler, u32 opposingBattler, str
         noOfHitsForPlayerToKillAIAfterTera = 0;
 
 
-    DebugPrintf("AIFasterAndWinningMatchupBeforeTera %d AIFasterAndWinningMatchupAfterTera %d AISlowerAndWinningMatchupBeforeTera %d AISlowerAndWinningMatchupAfterTera  %d", AIFasterAndWinningMatchupBeforeTera, AIFasterAndWinningMatchupAfterTera, AISlowerAndWinningMatchupBeforeTera, AISlowerAndWinningMatchupAfterTera);
+    //DebugPrintf("AIFasterAndWinningMatchupBeforeTera %d AIFasterAndWinningMatchupAfterTera %d AISlowerAndWinningMatchupBeforeTera %d AISlowerAndWinningMatchupAfterTera  %d", AIFasterAndWinningMatchupBeforeTera, AIFasterAndWinningMatchupAfterTera, AISlowerAndWinningMatchupBeforeTera, AISlowerAndWinningMatchupAfterTera);
     DebugPrintf("noOfHitsForAIToKillPlayerBeforeTera %d noOfHitsForAIToKillPlayerAfterTera %d noOfHitsForPlayerToKillAIBeforeTera %d noOfHitsForPlayerToKillAIAfterTera  %d", noOfHitsForAIToKillPlayerBeforeTera, noOfHitsForAIToKillPlayerAfterTera, noOfHitsForPlayerToKillAIBeforeTera, noOfHitsForPlayerToKillAIAfterTera);
 // NEW Check for outdamage before and after Tera
 /*
@@ -6627,11 +6635,11 @@ enum AIConsiderGimmick ShouldTeraFromCalcs(u32 battler, u32 opposingBattler, str
         DebugPrintf("AI outdamages only with tera");
         return USE_GIMMICK;
     }*/
-    DebugPrintf("AIFasterAndWinningMatchupBeforeTera %d AIFasterAndWinningMatchupAfterTera %d AISlowerAndWinningMatchupBeforeTera %d AISlowerAndWinningMatchupAfterTera  %d", AIFasterAndWinningMatchupBeforeTera, AIFasterAndWinningMatchupAfterTera, AISlowerAndWinningMatchupBeforeTera, AISlowerAndWinningMatchupAfterTera);
+    //DebugPrintf("AIFasterAndWinningMatchupBeforeTera %d AIFasterAndWinningMatchupAfterTera %d AISlowerAndWinningMatchupBeforeTera %d AISlowerAndWinningMatchupAfterTera  %d", AIFasterAndWinningMatchupBeforeTera, AIFasterAndWinningMatchupAfterTera, AISlowerAndWinningMatchupBeforeTera, AISlowerAndWinningMatchupAfterTera);
 
-    u32 predictedMoveSpeedCheck = GetIncomingMoveSpeedCheck(battler, opposingBattler, gAiLogicData);
+    //u32 predictedMoveSpeedCheck = GetIncomingMoveSpeedCheck(battler, opposingBattler, gAiLogicData);
 
-    DebugPrintf("AIFasterAndWinningMatchupBeforeTera %d AIFasterAndWinningMatchupAfterTera %d AISlowerAndWinningMatchupBeforeTera %d AISlowerAndWinningMatchupAfterTera  %d", AIFasterAndWinningMatchupBeforeTera, AIFasterAndWinningMatchupAfterTera, AISlowerAndWinningMatchupBeforeTera, AISlowerAndWinningMatchupAfterTera);
+    //DebugPrintf("AIFasterAndWinningMatchupBeforeTera %d AIFasterAndWinningMatchupAfterTera %d AISlowerAndWinningMatchupBeforeTera %d AISlowerAndWinningMatchupAfterTera  %d", AIFasterAndWinningMatchupBeforeTera, AIFasterAndWinningMatchupAfterTera, AISlowerAndWinningMatchupBeforeTera, AISlowerAndWinningMatchupAfterTera);
 
     if (AI_IsFaster(battler, opposingBattler, MOVE_NONE, predictedMoveSpeedCheck, DONT_CONSIDER_PRIORITY))
     {

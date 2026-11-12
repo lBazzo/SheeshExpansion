@@ -729,7 +729,7 @@
       "y": 34,
       "elevation": 0,
       "var": "VAR_TERA_B2B_COUNTER",
-      "var_value": "3",
+      "var_value": "4",
       "script": "DragonsDen_Cavern_EventScript_B2B"
     },
     {
@@ -738,7 +738,7 @@
       "y": 34,
       "elevation": 0,
       "var": "VAR_TERA_B2B_COUNTER",
-      "var_value": "3",
+      "var_value": "4",
       "script": "DragonsDen_Cavern_EventScript_B2B"
     },
     {
@@ -747,7 +747,7 @@
       "y": 34,
       "elevation": 0,
       "var": "VAR_TERA_B2B_COUNTER",
-      "var_value": "3",
+      "var_value": "4",
       "script": "DragonsDen_Cavern_EventScript_B2B"
     },
     {
@@ -756,7 +756,7 @@
       "y": 36,
       "elevation": 0,
       "var": "VAR_TERA_B2B_COUNTER",
-      "var_value": "5",
+      "var_value": "6",
       "script": "DragonsDen_Cavern_EventScript_ChallengedToB2B2B2B2B"
     },
     {
@@ -765,7 +765,7 @@
       "y": 36,
       "elevation": 0,
       "var": "VAR_TERA_B2B_COUNTER",
-      "var_value": "5",
+      "var_value": "6",
       "script": "DragonsDen_Cavern_EventScript_ChallengedToB2B2B2B2B"
     },
     {
@@ -774,7 +774,7 @@
       "y": 36,
       "elevation": 0,
       "var": "VAR_TERA_B2B_COUNTER",
-      "var_value": "5",
+      "var_value": "6",
       "script": "DragonsDen_Cavern_EventScript_ChallengedToB2B2B2B2B"
     }
   ],

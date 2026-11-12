@@ -174,6 +174,8 @@ CianwoodCity_EventScript_SuicuneTrigger::
 	playse SE_PIN
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
 	delay 60
+	@applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
+	@waitmovement 0
 	applymovement LOCALID_CIANWOOD_SUICUNE, CianwoodCity_Movement_Suicune2
 	playse SE_LEDGE
 	delay 30

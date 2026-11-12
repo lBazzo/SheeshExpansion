@@ -194,7 +194,7 @@
 #define TRAINER_YUJI                       188 // UNUSED
 #define TRAINER_GRUNT_38                   189
 #define TRAINER_CINDY                      190
-#define TRAINER_KIRK                       191
+#define TRAINER_NEVILLE                       191
 #define TRAINER_STEPHEN                    192
 #define TRAINER_STEVE                      193 // UNUSED
 #define TRAINER_SHAWN                      194 // UNUSED

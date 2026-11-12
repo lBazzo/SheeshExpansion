@@ -66,6 +66,8 @@ bool32 IsTeraTrainer(u16 trainerId)
     {
         case TRAINER_JEFFREY:
         case TRAINER_PING:
+        case TRAINER_PETER:
+        case TRAINER_NEVILLE:
         case TRAINER_LINDA:
         case TRAINER_CINDY:
         case TRAINER_MARTHA:

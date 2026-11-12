@@ -507,11 +507,6 @@ Route39_EventScript_CamperRoland::
 	msgbox Route39_Text_CamperRoland_After, MSGBOX_AUTOCLOSE
 	end
 
-Route39_EventScript_BirdkeeperPeter::
-	trainerbattle_single TRAINER_PETER Route39_Text_BirdKeeperPeter_Seen, Route39_Text_BirdKeeperPeter_Beaten
-	msgbox Route39_Text_BirdKeeperPeter_After, MSGBOX_AUTOCLOSE
-	end
-
 Route39_EventScript_LassAlice::
 	trainerbattle_single TRAINER_ALICE Route39_Text_LassAlice_Before, Route39_Text_LassAlice_Beaten
 	msgbox Route39_Text_LassAlice_After, MSGBOX_AUTOCLOSE
@@ -563,17 +558,6 @@ Route39_Text_CamperRoland_Beaten:
 Route39_Text_CamperRoland_After:
 	.string "If you don't want to battle,\n"
 	.string "just avoid eye contact.$"
-
-Route39_Text_BirdKeeperPeter_Seen:
-	.string "That Badge! It's from Ecruteak City!\n"
-	.string "You beat Erika?$"
-
-Route39_Text_BirdKeeperPeter_Beaten:
-	.string "I know what my weaknesses are.$"
-
-Route39_Text_BirdKeeperPeter_After:
-	.string "I should train again at the\n"
-	.string "Gym in Ecruteak City.$"
 
 Route39_EventScript_Trapinch::
 	lock

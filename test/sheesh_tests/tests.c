@@ -716,7 +716,7 @@ AI_DOUBLE_BATTLE_TEST("AI scores Skill Swap in doubles correctly")
         PLAYER(SPECIES_ABOMASNOW) { Moves(MOVE_CELEBRATE); }
         PLAYER(SPECIES_ABOMASNOW) { Moves(MOVE_CELEBRATE); }
         OPPONENT(SPECIES_FARIGIRAF) { Moves(MOVE_CELEBRATE, MOVE_SKILL_SWAP); Ability(opponentAbility); }
-        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); Ability(ABILITY_ADAPTABILITY); }
+        OPPONENT(SPECIES_SWAMPERT) { Moves(MOVE_CELEBRATE); Ability(ABILITY_ADAPTABILITY); }
         ASSUME(GetMoveEffect(MOVE_SKILL_SWAP) == EFFECT_SKILL_SWAP);
     } WHEN {
         if (opponentAbility == ABILITY_SAP_SIPPER)
@@ -990,7 +990,7 @@ AI_DOUBLE_BATTLE_TEST("AI scores Topsy Turvy correctly")
             }
             TURN { 
                 DebugPrintf("%d", i); 
-                SCORE_EQ_VAL(opponentRight, MOVE_TOPSY_TURVY, 108, target:opponentLeft); 
+                SCORE_EQ_VAL(opponentRight, MOVE_TOPSY_TURVY, 107, target:opponentLeft); 
             }
         }
         else if (opponentPartnerMaybeStatDropMove == MOVE_CLOSE_COMBAT && opponentSpeed == 90)
@@ -1000,7 +1000,7 @@ AI_DOUBLE_BATTLE_TEST("AI scores Topsy Turvy correctly")
                 MOVE(playerRight, MOVE_CELEBRATE);
                 EXPECT_MOVE(opponentLeft, opponentPartnerMaybeStatDropMove, target:playerLeft);
                 EXPECT_MOVE(opponentRight, MOVE_TOPSY_TURVY);
-                SCORE_EQ_VAL(opponentRight, MOVE_TOPSY_TURVY, 108, target:opponentLeft);
+                SCORE_EQ_VAL(opponentRight, MOVE_TOPSY_TURVY, 107, target:opponentLeft);
              }
         }
     }
@@ -1108,7 +1108,7 @@ AI_SINGLE_BATTLE_TEST("AI scores No Retreat correctly")
         }
         else if (opponentHP == 50)
         {
-            TURN { SCORE_EQ_VAL(opponent, MOVE_NO_RETREAT, 112); EXPECT_MOVE(opponent, MOVE_NO_RETREAT); MOVE(player, MOVE_CELEBRATE); }
+            TURN { SCORE_EQ_VAL(opponent, MOVE_NO_RETREAT, 109); EXPECT_MOVE(opponent, MOVE_NO_RETREAT); MOVE(player, MOVE_CELEBRATE); }
             TURN { SCORE_EQ_VAL(opponent, MOVE_NO_RETREAT, 80); }
         }
     }
@@ -1125,7 +1125,7 @@ AI_SINGLE_BATTLE_TEST("AI scores Knock Off correctly")
     PARAMETRIZE { playerAbility = ABILITY_STICKY_HOLD; opponentMaybeHighestDamageMove = MOVE_TACKLE; player2HKOCheckMove = MOVE_SPLASH; playerItem = ITEM_PECHA_BERRY; }
     PARAMETRIZE { playerAbility = ABILITY_ADAPTABILITY; opponentMaybeHighestDamageMove = MOVE_TACKLE; player2HKOCheckMove = MOVE_SPLASH; playerItem = ITEM_PECHA_BERRY; }   
     PARAMETRIZE { playerAbility = ABILITY_ADAPTABILITY; opponentMaybeHighestDamageMove = MOVE_TACKLE; player2HKOCheckMove = MOVE_SPLASH; playerItem = ITEM_NONE; } 
-    PARAMETRIZE { playerAbility = ABILITY_ADAPTABILITY; opponentMaybeHighestDamageMove = MOVE_TACKLE; player2HKOCheckMove = MOVE_DRAGON_RAGE; playerItem = ITEM_PECHA_BERRY; } 
+    PARAMETRIZE { playerAbility = ABILITY_ADAPTABILITY; opponentMaybeHighestDamageMove = MOVE_TACKLE; player2HKOCheckMove = MOVE_TACKLE; playerItem = ITEM_PECHA_BERRY; } 
 
     GIVEN {
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_OMNISCIENT | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE);
@@ -1140,7 +1140,7 @@ AI_SINGLE_BATTLE_TEST("AI scores Knock Off correctly")
         {
             TURN { SCORE_EQ_VAL(opponent, MOVE_KNOCK_OFF, 100); }
         }
-        else if (playerAbility == ABILITY_ADAPTABILITY && opponentMaybeHighestDamageMove == MOVE_TACKLE && playerItem == ITEM_PECHA_BERRY)
+        else if (playerAbility == ABILITY_ADAPTABILITY && opponentMaybeHighestDamageMove == MOVE_TACKLE && playerItem == ITEM_PECHA_BERRY && player2HKOCheckMove == MOVE_SPLASH)
         {
             TURN { SCORE_EQ_VAL(opponent, MOVE_KNOCK_OFF, 106); }
         }
@@ -1148,7 +1148,7 @@ AI_SINGLE_BATTLE_TEST("AI scores Knock Off correctly")
         {
             TURN { SCORE_EQ_VAL(opponent, MOVE_KNOCK_OFF, 100); }
         }
-        else if (player2HKOCheckMove == MOVE_DRAGON_RAGE)
+        else if (player2HKOCheckMove == MOVE_TACKLE)
         {
             TURN { SCORE_EQ_VAL(opponent, MOVE_KNOCK_OFF, 100); }
         }
@@ -1285,17 +1285,17 @@ AI_SINGLE_BATTLE_TEST("AI scores Two Turn Attack moves correctly")
         if (opponentTwoTurnMove == MOVE_SOLARBEAM && playerMaybeDragonRage == MOVE_SPLASH)
         {
             TURN { SCORE_EQ_VAL(opponent, opponentTwoTurnMove, 108); MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, opponentTwoTurnMove); }
-            TURN { SCORE_EQ_VAL(opponent, opponentTwoTurnMove, 100); }
+            TURN { SCORE_EQ_VAL(opponent, opponentTwoTurnMove, 80); }
         }
         else if (opponentTwoTurnMove == MOVE_METEOR_BEAM && playerMaybeDragonRage == MOVE_DRAGON_RAGE && opponentHP == 80)
         {
             TURN { SCORE_EQ_VAL(opponent, opponentTwoTurnMove, 108); MOVE(player, MOVE_DRAGON_RAGE); EXPECT_MOVE(opponent, opponentTwoTurnMove); }
-            TURN { SCORE_EQ_VAL(opponent, opponentTwoTurnMove, 88); }
+            TURN { SCORE_EQ_VAL(opponent, opponentTwoTurnMove, 60); }
         }
         else if (opponentTwoTurnMove == MOVE_METEOR_BEAM && playerMaybeDragonRage == MOVE_DRAGON_RAGE && opponentHP == 100)
         {
             TURN { SCORE_EQ_VAL(opponent, opponentTwoTurnMove, 108); MOVE(player, MOVE_DRAGON_RAGE); EXPECT_MOVE(opponent, opponentTwoTurnMove); }
-            TURN { SCORE_EQ_VAL(opponent, opponentTwoTurnMove, 108); }
+            TURN { SCORE_EQ_VAL(opponent, opponentTwoTurnMove, 80); }
         }
     }
 }
@@ -1314,7 +1314,7 @@ AI_SINGLE_BATTLE_TEST("AI scores switch out moves like Dragon Tail correctly")
 
     GIVEN {
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_OMNISCIENT | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE);
-        PLAYER(SPECIES_AGGRON) { Moves(MOVE_CELEBRATE, playerMaybeDragonRage, playerMaybeOutdamage); Speed(playerSpeed); HP(80); MaxHP(281); Attack(256); Defense(396); }
+        PLAYER(SPECIES_AGGRON) { Moves(MOVE_CELEBRATE, playerMaybeDragonRage, playerMaybeOutdamage); Speed(playerSpeed); HP(200); MaxHP(281); Attack(256); Defense(396); }
         PLAYER(SPECIES_WOBBUFFET) { Speed(1); }
         OPPONENT(SPECIES_AGGRON) { Moves(MOVE_CELEBRATE, MOVE_STEALTH_ROCK, MOVE_DRAGON_TAIL, opponentMaybeHighestDamageMove); Speed(100); HP(80); MaxHP(281); Attack(256); Defense(396); }
         OPPONENT(SPECIES_WOBBUFFET) { Speed(1); }
@@ -1326,17 +1326,17 @@ AI_SINGLE_BATTLE_TEST("AI scores switch out moves like Dragon Tail correctly")
         }
         else if (playerMaybeDragonRage == MOVE_DRAGON_RAGE && opponentMaybeHighestDamageMove == MOVE_DRAGON_CLAW && playerSpeed == 110 && playerMaybeOutdamage == MOVE_DRAGON_HAMMER)
         {
-            TURN { MOVE(player, playerMaybeDragonRage); EXPECT_MOVE(opponent, MOVE_STEALTH_ROCK); SCORE_EQ_VAL(opponent, MOVE_DRAGON_TAIL, 100); }
+            TURN { MOVE(player, playerMaybeDragonRage); EXPECT_MOVE(opponent, MOVE_STEALTH_ROCK); SCORE_EQ_VAL(opponent, MOVE_DRAGON_TAIL, 106); }
             TURN { SCORE_EQ_VAL(opponent, MOVE_DRAGON_TAIL, 100); }
         }
         else if (playerMaybeDragonRage == MOVE_DRAGON_RAGE && opponentMaybeHighestDamageMove == MOVE_DRAGON_CLAW && playerSpeed == 90 && playerMaybeOutdamage == MOVE_DRAGON_HAMMER)
         {
-            TURN { MOVE(player, playerMaybeDragonRage); EXPECT_MOVE(opponent, MOVE_STEALTH_ROCK); SCORE_EQ_VAL(opponent, MOVE_DRAGON_TAIL, 100); }
+            TURN { MOVE(player, playerMaybeDragonRage); EXPECT_MOVE(opponent, MOVE_STEALTH_ROCK); SCORE_EQ_VAL(opponent, MOVE_DRAGON_TAIL, 106); }
             TURN { SCORE_EQ_VAL(opponent, MOVE_DRAGON_TAIL, 80); }
         }
         else if (playerMaybeDragonRage == MOVE_SPLASH && opponentMaybeHighestDamageMove == MOVE_DRAGON_CLAW && playerSpeed == 110 && playerMaybeOutdamage == MOVE_DRAGON_HAMMER)
         {
-            TURN { MOVE(player, playerMaybeOutdamage); EXPECT_MOVE(opponent, MOVE_STEALTH_ROCK); SCORE_EQ_VAL(opponent, MOVE_DRAGON_TAIL, 100); }
+            TURN { MOVE(player, playerMaybeOutdamage); EXPECT_MOVE(opponent, MOVE_STEALTH_ROCK); SCORE_EQ_VAL(opponent, MOVE_DRAGON_TAIL, 106); }
             TURN { SCORE_EQ_VAL(opponent, MOVE_DRAGON_TAIL, 106); }
         }
     }
@@ -1344,6 +1344,7 @@ AI_SINGLE_BATTLE_TEST("AI scores switch out moves like Dragon Tail correctly")
 
 AI_SINGLE_BATTLE_TEST("AI DRAGON TAIL DEBUGGING")
 {
+    KNOWN_FAILING; //changed dtail ai
     u32 playerMaybeDragonRage;
     u32 playerMaybeOutdamage;
     u32 opponentMaybeHighestDamageMove;
@@ -1761,7 +1762,7 @@ AI_SINGLE_BATTLE_TEST("AI scores damage/kills/highest damage on Fake Out")
         }
         else if (opponentHP == 1)
         {
-            TURN { SCORE_EQ_VAL(opponent, MOVE_FAKE_OUT, 124); }
+            TURN { SCORE_EQ_VAL(opponent, MOVE_FAKE_OUT, 115); }
         }
     }
 }
@@ -2033,30 +2034,7 @@ AI_SINGLE_BATTLE_TEST("AI correctly fails Focus Punch sometimes not seeing kill"
     } WHEN {
         if (playerHP == 80)
         {
-            TURN { SCORE_EQ_VAL(opponent, MOVE_FOCUS_PUNCH, 88);  }
-        }
-        else if (playerHP == 30)
-        {
-            TURN { SCORE_EQ_VAL(opponent, MOVE_FOCUS_PUNCH, 112);  }
-        }
-    }
-}
-
-AI_SINGLE_BATTLE_TEST("AI correctly fails Focus Punch sometimes not seeing kill")
-{
-    u32 playerHP;
-
-    PARAMETRIZE { playerHP = 80; }
-    PARAMETRIZE { playerHP = 30; }
-
-    GIVEN {
-        AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_OMNISCIENT | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE);
-        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_TACKLE); HP(playerHP); Defense(152); Speed(2); }
-        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_FOCUS_PUNCH); Attack(102); Speed(1); }
-    } WHEN {
-        if (playerHP == 80)
-        {
-            TURN { SCORE_EQ_VAL(opponent, MOVE_FOCUS_PUNCH, 88);  }
+            TURN { SCORE_EQ_VAL(opponent, MOVE_FOCUS_PUNCH, 100);  }
         }
         else if (playerHP == 30)
         {
@@ -2234,7 +2212,7 @@ AI_SINGLE_BATTLE_TEST("AI correctly scores Teleport")
     GIVEN {
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_OMNISCIENT | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE);
         PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, maybeDragonRage); }
-        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_TACKLE, MOVE_TELEPORT); HP(40); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_TELEPORT); HP(40); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
         if(maybeDragonRage == MOVE_DRAGON_RAGE)
@@ -2243,8 +2221,8 @@ AI_SINGLE_BATTLE_TEST("AI correctly scores Teleport")
         }
         else if(maybeDragonRage == MOVE_SPLASH)
         {
-            TURN { SCORE_EQ_VAL(opponent, MOVE_TELEPORT, 105); MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_TACKLE); }
-            TURN { SCORE_EQ_VAL(opponent, MOVE_TELEPORT, 106); } 
+            TURN { SCORE_EQ_VAL(opponent, MOVE_TELEPORT, 105); MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_CELEBRATE); }
+            TURN { SCORE_EQ_VAL(opponent, MOVE_TELEPORT, 107); } 
         }
     }
 }
@@ -2279,7 +2257,7 @@ AI_SINGLE_BATTLE_TEST("AI correctly scores Clangorous Soul")
         }
         else if(maybeDragonRage == MOVE_SPLASH && opponentMaxHP == 60 && maybeStatRiseAbility == ABILITY_ADAPTABILITY)
         { DebugPrintf("test 4");
-            TURN { SCORE_EQ_VAL(opponent, MOVE_CLANGOROUS_SOUL, 112); } 
+            TURN { SCORE_EQ_VAL(opponent, MOVE_CLANGOROUS_SOUL, 109); } 
         }
     }
 }
@@ -2735,11 +2713,11 @@ AI_SINGLE_BATTLE_TEST("AI correctly always uses tera to score a KO, but makes th
 
 AI_SINGLE_BATTLE_TEST("AI correctly never uses tera if it outdamages Player before using tera and not after")
 {
-    KNOWN_FAILING; //fails because of new same type tera condition
+    //KNOWN_FAILING; //fails because of new same type tera condition
     GIVEN {
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_OMNISCIENT | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE | AI_FLAG_SMART_TERA);
         PLAYER(SPECIES_VOLCANION) { Moves(MOVE_NIGHT_SHADE, MOVE_CELEBRATE); TeraType(TYPE_NORMAL); HP(60); Level(100); }
-        OPPONENT(SPECIES_TYPHLOSION) { Moves(MOVE_TERA_BLAST); TeraType(TYPE_FIRE); HP(110); }
+        OPPONENT(SPECIES_TYPHLOSION_HISUI) { Moves(MOVE_TERA_BLAST); TeraType(TYPE_FIRE); HP(110); }
     } WHEN {
         TURN {  }
     } SCENE {
@@ -2760,7 +2738,7 @@ AI_SINGLE_BATTLE_TEST("AI correctly sometimes uses tera if it is outdamaged befo
     }
 }
 
-AI_SINGLE_BATTLE_TEST("AI correctly always uses tera if it plays into kill but can kill ai first")
+AI_SINGLE_BATTLE_TEST("AI correctly always uses tera if it plays into kill but can kill player first")
 {
     GIVEN {
         AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_OMNISCIENT | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE | AI_FLAG_SMART_TERA);
@@ -3203,7 +3181,7 @@ AI_SINGLE_BATTLE_TEST("AI correctly scores Conversion 2")
         }
         else if (opponentSpeed == 90)
         {
-            TURN { MOVE(player, MOVE_KNOCK_OFF); EXPECT_MOVE(opponent, MOVE_TRI_ATTACK); SCORE_EQ_VAL(opponent, MOVE_CONVERSION_2, 107); }
+            TURN { MOVE(player, MOVE_KNOCK_OFF); EXPECT_MOVE(opponent, MOVE_TRI_ATTACK); SCORE_EQ_VAL(opponent, MOVE_CONVERSION_2, 106); }
         }
     }
 }
@@ -3393,7 +3371,7 @@ AI_SINGLE_BATTLE_TEST("AI scores Sucker Punch correctly")
     } WHEN {
         TURN { MOVE(player, MOVE_FAKE_OUT); EXPECT_MOVE(opponent, MOVE_SUCKER_PUNCH); SCORE_EQ_VAL(opponent, MOVE_SUCKER_PUNCH, 108); }
         TURN { MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_SUCKER_PUNCH); SCORE_EQ_VAL(opponent, MOVE_SUCKER_PUNCH, 108); }
-        TURN { MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_SUCKER_PUNCH); SCORE_EQ_VAL(opponent, MOVE_SUCKER_PUNCH, 88); }
+        TURN { MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_SUCKER_PUNCH); SCORE_EQ_VAL(opponent, MOVE_SUCKER_PUNCH, 100); }
     }
 }
 
@@ -3572,7 +3550,7 @@ AI_SINGLE_BATTLE_TEST("AI correctly identifies eligible moves for highest damage
         else if (testedHDM == MOVE_SOLARBEAM && AIItem == ITEM_POWER_HERB)
         {
             TURN { SCORE_EQ_VAL(opponent, testedHDM, 108); SCORE_EQ_VAL(opponent, HDMWhenIneligible, 100); }
-            TURN { SCORE_EQ_VAL(opponent, testedHDM, 100); SCORE_EQ_VAL(opponent, HDMWhenIneligible, 108); }
+            TURN { SCORE_EQ_VAL(opponent, testedHDM, 80); SCORE_EQ_VAL(opponent, HDMWhenIneligible, 108); }
         }
         else if (testedHDM == MOVE_EXPLOSION)
         {
@@ -3625,6 +3603,7 @@ AI_SINGLE_BATTLE_TEST("AI Correctly doesn't see stomping tantrum as boosted for 
 
 AI_SINGLE_BATTLE_TEST("AI Correctly sees crit/hustle for switch in kills")
 {
+    KNOWN_FAILING; //gren no longer super luck
     enum Ability ability;
     u32 AIMove;
 
@@ -3864,5 +3843,22 @@ SINGLE_BATTLE_TEST("Fiery Demeanour increases Fire-type move damage", s16 damage
         EXPECT_EQ(results[0].damage, results[1].damage); // Scratch should be unaffected
         EXPECT_MUL_EQ(results[2].damage, Q_4_12(1.5), results[3].damage); // Flame Wheel should be affected
         EXPECT_MUL_EQ(results[4].damage, Q_4_12(1.5), results[5].damage); // Flamethrower should be affected
+    }
+}
+
+DOUBLE_BATTLE_TEST("Spread moves function normally after AI's partner faints with an absorption ability")
+{
+    s16 dmg;
+
+    GIVEN {
+        PLAYER(SPECIES_HYDREIGON) { Moves(MOVE_DRACO_METEOR, MOVE_CELEBRATE); Speed(4); }
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); Speed(1); }
+        OPPONENT(SPECIES_TATSUGIRI) { Moves(MOVE_CELEBRATE); Speed(3); Ability(ABILITY_STORM_DRAIN); }
+        OPPONENT(SPECIES_SWAMPERT) { Moves(MOVE_SURF, MOVE_CELEBRATE); Speed(2); }
+    } WHEN {
+        TURN { MOVE(playerLeft, MOVE_DRACO_METEOR, target:opponentLeft); MOVE(opponentRight, MOVE_SURF); }
+    } SCENE {
+        NOT MESSAGE("But it failed!");
+        HP_BAR(playerLeft, captureDamage: &dmg);
     }
 }

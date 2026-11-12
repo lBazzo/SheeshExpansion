@@ -7,6 +7,8 @@
 .set LOCALID_BATTLETOWER_GORDO, 26
 .set LOCALID_BATTLETOWER_TERAGUY, 29
 .set LOCALID_BATTLETOWER_KECLEON, 30
+.set LOCALID_BATTLETOWER_PETER, 31
+.set LOCALID_BATTLETOWER_NEVILLE, 32
 
 BattleTower_Outside_hns_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, BattleTower_Outside_OnTransition
@@ -14,7 +16,7 @@ BattleTower_Outside_hns_MapScripts::
 
 BattleTower_Outside_OnTransition::
 	call_if_set FLAG_LIGHTHOUSE_TOO_DARK, BattleTower_Outside_MapScript_UnsetLighthouseTooDarkFlag
-	call_if_ge VAR_TERA_B2B_COUNTER, 3, BattleTower_Outside_MapScript_MoveLizzie
+	call_if_ge VAR_TERA_B2B_COUNTER, 4, BattleTower_Outside_MapScript_MoveLizzie
 	goto_if_set FLAG_DEFEATED_DAHLIA, BattleTower_Outside_MapScript_ClearWeather
 	end
 
@@ -1498,6 +1500,89 @@ SagePingAfterBattleText:
 	.string "You truly are an expert in using\n"
 	.string "terastallization. I have mu ch to learn.$"
 
+
+
+BattleTower_Outside_EventScript_B2B1::
+	lock
+	playbgm MUS_HG_ENCOUNTER_BOY_1, FALSE
+    playse SE_PIN
+	applymovement LOCALID_BATTLETOWER_PETER, Common_Movement_ExclamationMark
+	delay 60
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_0, 9, BattleTower_Outside_EventScript_AdjustPeter
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox BattleTower_Outside_Text_BirdKeeperPeter_Seen, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_PETER, BattleTower_Outside_Text_BirdKeeperPeter_Beaten
+	playbgm MUS_HG_ENCOUNTER_BOY_2, FALSE
+	playse SE_PIN
+	applymovement LOCALID_BATTLETOWER_NEVILLE, Common_Movement_ExclamationMark
+	delay 60
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_0, 8, BattleTower_Outside_EventScript_AdjustNeville
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0
+	msgbox BattleTower_Outside_Text_GentlemanNevilleSeen, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_NEVILLE, BattleTower_Outside_Text_GentlemanNevilleBeaten
+	setvar VAR_TERA_B2B_COUNTER, 2
+	release
+	end
+
+BattleTower_Outside_EventScript_AdjustPeter::
+	applymovement LOCALID_BATTLETOWER_PETER, Common_Movement_WalkRight1
+	waitmovement 0
+	return
+
+BattleTower_Outside_EventScript_AdjustNeville::
+	applymovement LOCALID_BATTLETOWER_NEVILLE, Common_Movement_WalkLeft1
+	waitmovement 0
+	return
+
+BattleTower_Outside_EventScript_Neville::
+	lock
+	faceplayer
+	msgbox BattleTower_Outside_Text_GentlemanNevilleAfter, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+BattleTower_Outside_Text_GentlemanNevilleSeen:
+	.string "Well, aren't you a young wee trainer!\p"
+	.string "Care to learn something from an\n"
+	.string "experienced veteran like myself?$"
+
+BattleTower_Outside_Text_GentlemanNevilleBeaten:
+	.string "My goodness me! It seems I was the one\n"
+	.string "who learned something today!$"
+
+BattleTower_Outside_Text_GentlemanNevilleAfter:
+	.string "Kids these days seem to know so much\n"
+	.string "more than they used to.\p"
+	.string "It makes me hopeful for what the next\n"
+	.string "generation will achieve, ho ho!$"
+
+BattleTower_Outside_EventScript_BirdkeeperPeter::
+	lock
+	faceplayer
+	msgbox BattleTower_Outside_Text_BirdKeeperPeter_After, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+BattleTower_Outside_Text_BirdKeeperPeter_Seen:
+	.string "That Badge! It's from Ecruteak City!\n"
+	.string "You beat Erika?$"
+
+BattleTower_Outside_Text_BirdKeeperPeter_Beaten:
+	.string "I know what my weaknesses are.$"
+
+BattleTower_Outside_Text_BirdKeeperPeter_After:
+	.string "I should train again at the\n"
+	.string "Gym in Ecruteak City.$"
+
+
+
+
 MediumMarthaSeenText:
 	.string "I shall win!$"
 
@@ -1574,7 +1659,7 @@ BattleTower_Outside_Text_CooltrainermRenjiAfter:
 
 
 
-BattleTower_Outside_EventScript_B2B::
+BattleTower_Outside_EventScript_B2B2::
 	lock
 	playbgm MUS_HG_ENCOUNTER_GIRL_1, TRUE
     playse SE_PIN
@@ -1598,14 +1683,14 @@ BattleTower_Outside_EventScript_B2B::
 	msgbox BattleTower_Outside_Text_PicknickerCindy_Before, MSGBOX_DEFAULT
 	playbgm MUS_HG_B_TOWER, TRUE
 	trainerbattle_no_intro TRAINER_CINDY, BattleTower_Outside_Text_PicnickerCindy_Beaten
-	setvar VAR_TERA_B2B_COUNTER, 2
+	setvar VAR_TERA_B2B_COUNTER, 3
 	release
 	end
 	
 BattleTower_Outside_EventScript_Lizzie::
 	lock
 	faceplayer
-	goto_if_ge VAR_TERA_B2B_COUNTER, 3, BattleTower_Outside_EventScript_LizziePostB2B2B
+	goto_if_ge VAR_TERA_B2B_COUNTER, 4, BattleTower_Outside_EventScript_LizziePostB2B2B
 	msgbox BattleTower_Outside_Text_LizzieAskIfReady, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, BattleTower_Outside_EventScript_B2B2B
 	goto_if_eq VAR_RESULT, NO, BattleTower_Outside_EventScript_LizzieDeclined
@@ -1638,12 +1723,12 @@ BattleTower_Outside_EventScript_B2B2B::
 	waitmovement 0
 	msgbox BattleTower_Outside_Text_LizzieGoFightDahlia, MSGBOX_DEFAULT
 	closemessage
-	setvar VAR_TERA_B2B_COUNTER, 3
+	setvar VAR_TERA_B2B_COUNTER, 4
 	applymovement LOCALID_BATTLETOWER_LIZZIE, BattleTower_Outside_Movement_LizzieGetOutTheWay
-	applymovement LOCALID_BATTLETOWER_MIRANDA, Common_Movement_FaceRight
-	applymovement LOCALID_BATTLETOWER_GORDO, Common_Movement_FaceLeft
-	waitmovement 0
-	waitmovement 0
+	@applymovement LOCALID_BATTLETOWER_MIRANDA, Common_Movement_FaceRight
+	@applymovement LOCALID_BATTLETOWER_GORDO, Common_Movement_FaceLeft
+	@waitmovement 0
+	@waitmovement 0
 	waitmovement 0
 	setobjectxyperm LOCALID_BATTLETOWER_LIZZIE, 13, 19
 	release
@@ -1660,7 +1745,7 @@ BattleTower_Outside_EventScript_LizziePostB2B2B::
 BattleTower_Outside_EventScript_Miranda::
 	lock 
 	faceplayer
-	goto_if_ge VAR_TERA_B2B_COUNTER, 3, BattleTower_Outside_EventScript_MirandaPostB2B2B
+	goto_if_ge VAR_TERA_B2B_COUNTER, 4, BattleTower_Outside_EventScript_MirandaPostB2B2B
 	msgbox BattleTower_Outside_Text_MirandaTalkToLizzie, MSGBOX_DEFAULT
 	closemessage
 	release
@@ -1675,7 +1760,7 @@ BattleTower_Outside_EventScript_MirandaPostB2B2B::
 BattleTower_Outside_EventScript_Gordo::
 	lock 
 	faceplayer
-	goto_if_ge VAR_TERA_B2B_COUNTER, 3, BattleTower_Outside_EventScript_GordoPostB2B2B
+	goto_if_ge VAR_TERA_B2B_COUNTER, 4, BattleTower_Outside_EventScript_GordoPostB2B2B
 	msgbox BattleTower_Outside_Text_GordoTalkToLizzie, MSGBOX_DEFAULT
 	closemessage
 	release
@@ -1772,7 +1857,7 @@ BattleTower_Outside_EventScript_AdjustCindy::
 BattleTower_Outside_ChallengedByDahlia::
 	lock
 	faceplayer
-	playbgm MUS_HG_B_ARCADE, TRUE
+	playbgm MUS_HG_B_ARCADE, FALSE
 	goto_if_eq VAR_DAHLIA_STATE, 3, BattleTower_Outside_EventScript_ChallengedByDahliaPostIntro
 	setvar VAR_DAHLIA_STATE, 3
 	msgbox BattleTower_Outside_Text_DahliaIntro, MSGBOX_DEFAULT

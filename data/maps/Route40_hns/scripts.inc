@@ -241,23 +241,6 @@ Route40_Text_SwimmermCharlieAfter:
 	.string "Isn't it relaxing just floating\n"
 	.string "like this?$"
 
-Route40_EventScript_Kirk::
-	trainerbattle_single TRAINER_KIRK, Route40_Text_SwimmermKirkSeen, Route40_Text_SwimmermKirkBeaten
-	msgbox Route40_Text_SwimmermKirkAfter, MSGBOX_AUTOCLOSE
-	end
-
-Route40_Text_SwimmermKirkSeen:
-	.string "The waves are wild here.\p"
-	.string "They tire you out while\n"
-	.string "you swim.$"
-
-Route40_Text_SwimmermKirkBeaten:
-	.string "I'm beat!$"
-
-Route40_Text_SwimmermKirkAfter:
-	.string "The currents keep me from\n"
-	.string "reaching that island.$"
-
 Route40_EventScript_Policeman::
 	lock
 	faceplayer

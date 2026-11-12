@@ -769,8 +769,8 @@ static u8 GetBattleEnvironmentOverride(void)
             return BATTLE_ENVIRONMENT_LEADER;
         else if (trainerClass == TRAINER_CLASS_CHAMPION)
             return BATTLE_ENVIRONMENT_CHAMPION;
-        else if (trainerClass == TRAINER_CLASS_ARCADE_STAR)
-            return BATTLE_ENVIRONMENT_AQUA;
+        //else if (trainerClass == TRAINER_CLASS_ARCADE_STAR)
+        //    return BATTLE_ENVIRONMENT_AQUA;
     }
     else if (IsGrassBackgroundTrainer(TRAINER_BATTLE_PARAM.opponentA))
     {

@@ -17,7 +17,7 @@ DragonsDen_Cavern_hns_MapScripts::
 	.byte 0
 
 DragonsDen_Cavern_OnTransition::
-	call_if_ge VAR_TERA_B2B_COUNTER, 6, DragonsDen_Cavern_EventScript_MoveB2B2B2B2BTrainers
+	call_if_ge VAR_TERA_B2B_COUNTER, 7, DragonsDen_Cavern_EventScript_MoveB2B2B2B2BTrainers
 	end
 
 DragonsDen_Cavern_OnFrame::
@@ -398,7 +398,7 @@ DragonsDen_Cavern_EventScript_B2B::
 	msgbox DragonsDen_Cavern_Text_CooltrainerCosmo_Before, MSGBOX_DEFAULT
 	playbgm MUS_HG_DRAGONS_DEN, FALSE
 	trainerbattle_no_intro TRAINER_COSMO, DragonsDen_Cavern_Text_CooltrainerCosmo_Beaten
-	setvar VAR_TERA_B2B_COUNTER, 4
+	setvar VAR_TERA_B2B_COUNTER, 5
 	release
 	end
 
@@ -536,7 +536,7 @@ DragonsDen_Cavern_EventScript_AcceptedB2B2B2B2B::
 	setobjectxyperm LOCALID_DRAGONSDEN_DUBU, 34, 38
 	setobjectmovementtype LOCALID_DRAGONSDEN_ATLAS, MOVEMENT_TYPE_FACE_RIGHT
 	setobjectmovementtype LOCALID_DRAGONSDEN_DUBU, MOVEMENT_TYPE_FACE_LEFT
-	setvar VAR_TERA_B2B_COUNTER, 6
+	setvar VAR_TERA_B2B_COUNTER, 7
 	release
 	end
 

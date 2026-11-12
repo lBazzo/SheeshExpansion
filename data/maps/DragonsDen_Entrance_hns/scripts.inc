@@ -116,7 +116,7 @@ DragonsDen_Entrance_EventScript_B2B::
 	msgbox DragonsDen_Entrance_Text_CooltrainerShego_Before, MSGBOX_DEFAULT
 	playbgm MUS_HG_DRAGONS_DEN, TRUE
 	trainerbattle_no_intro TRAINER_SHEGO, DragonsDen_Entrance_Text_CooltrainerShego_Beaten
-	setvar VAR_TERA_B2B_COUNTER, 5
+	setvar VAR_TERA_B2B_COUNTER, 6
 	release
 	end
 

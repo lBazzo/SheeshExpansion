@@ -2793,6 +2793,7 @@ extern const u8 gText_Whirlpool[];
 extern const u8 gText_SandTomb[];
 extern const u8 gText_SnapTrap[];
 extern const u8 gText_Wrap[];
+extern const u8 gText_Infestation[];
 
 // Elemental tutor
 

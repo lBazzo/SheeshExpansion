@@ -2677,7 +2677,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_TRAPPING_TUTOR:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 6;
+        task->tNumItems = 7;
         task->tLeft = 18;
         task->tTop = 1;
         task->tWidth = 15;
@@ -3211,6 +3211,7 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         gText_SandTomb,
         gText_SnapTrap,
         gText_Wrap,
+        gText_Infestation,
         gText_Exit
     },
     [SCROLL_MULTI_ELEMENTAL_TUTOR] =

@@ -231,7 +231,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_SAGE",
       "x": 23,
-      "y": 53,
+      "y": 56,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 3,
@@ -256,7 +256,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SAGE",
-      "x": 12,
+      "x": 13,
       "y": 51,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -409,6 +409,32 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "BattleTower_Outside_EventScript_Kecleon",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ROCKER",
+      "x": 7,
+      "y": 56,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "BattleTower_Outside_EventScript_BirdkeeperPeter",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN",
+      "x": 10,
+      "y": 56,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "5",
+      "script": "BattleTower_Outside_EventScript_Neville",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -427,8 +453,8 @@
       "y": 45,
       "elevation": 0,
       "var": "VAR_TERA_B2B_COUNTER",
-      "var_value": "1",
-      "script": "BattleTower_Outside_EventScript_B2B"
+      "var_value": "2",
+      "script": "BattleTower_Outside_EventScript_B2B2"
     },
     {
       "type": "trigger",
@@ -436,8 +462,26 @@
       "y": 44,
       "elevation": 0,
       "var": "VAR_TERA_B2B_COUNTER",
+      "var_value": "2",
+      "script": "BattleTower_Outside_EventScript_B2B2"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 56,
+      "elevation": 0,
+      "var": "VAR_TERA_B2B_COUNTER",
       "var_value": "1",
-      "script": "BattleTower_Outside_EventScript_B2B"
+      "script": "BattleTower_Outside_EventScript_B2B1"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 56,
+      "elevation": 0,
+      "var": "VAR_TERA_B2B_COUNTER",
+      "var_value": "1",
+      "script": "BattleTower_Outside_EventScript_B2B1"
     }
   ],
   "bg_events": [

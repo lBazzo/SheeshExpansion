@@ -1,6 +1,8 @@
 .set LOCALID_CIANWOOD_CHUCK, 1
 .set LOCALID_CIANWOOD_CHUCK_ROCK_LEFT, 7
 .set LOCALID_CIANWOOD_CHUCK_ROCK_RIGHT, 6
+.set LOCALID_CIANWOOD_MIKEY, 9
+.set LOCALID_CIANWOOD_RAPHAEL, 3
 
 CianwoodGym_hns_MapScripts::
 	.byte 0
@@ -188,9 +190,39 @@ CianwoodGym_Text_ChuckRematchDefeat:
 	.string "Wha? Huh? I lost?\n"
 	.string "Again?$"
 
+CianwoodGym_EventScript_B2B::
+	lock
+	playbgm MUS_HG_ENCOUNTER_BOY_2, FALSE
+	playse SE_PIN
+	applymovement LOCALID_CIANWOOD_MIKEY, Common_Movement_ExclamationMark
+	delay 60
+	applymovement LOCALID_CIANWOOD_MIKEY, Common_Movement_WalkRight1
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
+	waitmovement 0 
+	msgbox CianwoodGym_Text_BlackbeltKenjiSeen, MSGBOX_DEFAULT
+	special HealPlayerPartyStatusOnly
+	trainerbattle_no_intro TRAINER_MIKEY, CianwoodGym_Text_BlackbeltKenjiBeaten
+	playbgm MUS_HG_ENCOUNTER_BOY_2, FALSE
+	playse SE_PIN
+	applymovement LOCALID_CIANWOOD_RAPHAEL, Common_Movement_ExclamationMark
+	delay 60
+	applymovement LOCALID_CIANWOOD_RAPHAEL, Common_Movement_WalkLeft1
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0 
+	msgbox CianwoodGym_Text_BlackbeltYoshiSeen, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_BRIDGET, CianwoodGym_Text_BlackbeltYoshiBeaten
+	setvar VAR_WHITNEY_GYM_B2B_STATE, 6
+	release
+	end
+
 CianwoodGym_EventScript_Mikey::
-	trainerbattle_single TRAINER_MIKEY CianwoodGym_Text_BlackbeltKenjiSeen, CianwoodGym_Text_BlackbeltKenjiBeaten
-	msgbox CianwoodGym_Text_BlackbeltKenjiAfter, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox CianwoodGym_Text_BlackbeltKenjiAfter, MSGBOX_DEFAULT
+	closemessage
+	release
 	end
 
 CianwoodGym_Text_BlackbeltKenjiSeen:
@@ -206,8 +238,11 @@ CianwoodGym_Text_BlackbeltKenjiAfter:
     .string "in solitude.$"
 
 CianwoodGym_EventScript_Raphael::
-	trainerbattle_single TRAINER_RAPHAEL CianwoodGym_Text_BlackbeltYoshiSeen, CianwoodGym_Text_BlackbeltYoshiBeaten
-	msgbox CianwoodGym_Text_BlackbeltYoshiAfter, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox CianwoodGym_Text_BlackbeltYoshiAfter, MSGBOX_DEFAULT
+	closemessage
+	release
 	end
 
 CianwoodGym_Text_BlackbeltYoshiSeen:

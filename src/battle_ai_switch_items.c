@@ -2389,12 +2389,14 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
         /*s32 playerMonHP = gBattleMons[opposingBattler].hp, */s32 AIMonHP = gAiLogicData->switchinCandidate.battleMon.hp, monMaxDamage = 0;
         //s32 playerMonMaxHP = gBattleMons[opposingBattler].maxHP, AIMonMaxHP = gAiLogicData->switchinCandidate.battleMon.maxHP;
         u32 /*playerDamagePercentToAI = 0, AIDamagePercentToPlayer = 0, */playerRawDamageToAI = 0, AIRawDamageToPlayer = 0;
-        // Get max number of hits for player to KO AI mon and type matchup for defensive switching
-        hitsToKOAI = GetSwitchinHitsToKO(GetMaxDamagePlayerCouldDealToSwitchin(battler, opposingBattler, gAiLogicData->switchinCandidate.battleMon, &bestPlayerMove), battler);
+         // Get max number of hits for player to KO AI mon and type matchup for defensive switching
 
         // NEW DAMAGE TESTING - works out Player damage to AI mon in raw numbers and then %    
         playerRawDamageToAI = GetMaxDamagePlayerCouldDealToSwitchin(battler, opposingBattler, gAiLogicData->switchinCandidate.battleMon, &bestPlayerMove);
         
+        hitsToKOAI = GetSwitchinHitsToKO(playerRawDamageToAI, battler);
+        //hitsToKOAI = GetSwitchinHitsToKO(GetMaxDamagePlayerCouldDealToSwitchin(battler, opposingBattler, gAiLogicData->switchinCandidate.battleMon, &bestPlayerMove), battler);
+
         //if (playerRawDamageToAI >= AIMonHP) 
         //    playerDamagePercentToAI = 1;
         //else 
@@ -2443,7 +2445,7 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
             && (canSwitchinWin1v1)
             && (AIFastOHKOId == PARTY_SIZE))
             { 
-                    DebugPrintf("Fast OHKO by AI - i %d playerRawDamageToAI %d AIMonHP %d hitsToKOPlayer %d", i, playerRawDamageToAI, AIMonHP, hitsToKOPlayer);
+                    DebugPrintf("Fast OHKO by AI - i %d playerRawDamageToAI %d AIMonHP %d hitsToKOPlayer %d AIRawDamageToPlayer %d", i, playerRawDamageToAI, AIMonHP, hitsToKOPlayer, AIRawDamageToPlayer);
                     AIFastOHKOId = i;
             }
             // Checks for AI mon Slow OHKOing player mon + not being dead to Player mon
@@ -2460,7 +2462,7 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
                 && (canSwitchinWin1v1)
                 && (AISlowOHKOId == PARTY_SIZE))
                 {
-                    DebugPrintf("Slow OHKO by AI without being OHKOd itself - i %d playerRawDamageToAI %d AIMonHP %d hitsToKOPlayer %d", i, playerRawDamageToAI, AIMonHP, hitsToKOPlayer);
+                    DebugPrintf("Slow OHKO by AI without being OHKOd itself - i %d playerRawDamageToAI %d AIMonHP %d hitsToKOPlayer %d AIRawDamageToPlayer %d", i, playerRawDamageToAI, AIMonHP, hitsToKOPlayer, AIRawDamageToPlayer);
                     AISlowOHKOId = i;
                 }
             // Checks for AI mon being faster while killing player in equal or less hits
@@ -2477,7 +2479,7 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
             && (canSwitchinWin1v1)
             && (AIFastWin1v1Id == PARTY_SIZE))
             {
-                DebugPrintf("Faster + less/equal hits for AI to KO - i %d playerRawDamageToAI %d AIMonHP %d hitsToKOPlayer %d", i, playerRawDamageToAI, AIMonHP, hitsToKOPlayer);
+                DebugPrintf("Faster + less/equal hits for AI to KO - i %d playerRawDamageToAI %d AIMonHP %d hitsToKOPlayer %d AIRawDamageToPlayer %d", i, playerRawDamageToAI, AIMonHP, hitsToKOPlayer, AIRawDamageToPlayer);
                 AIFastWin1v1Id = i;
             }
             // Checks for AI mon fast outdamaging Player mon while no one sees kill - note outdamage can mean equal here
@@ -2494,7 +2496,7 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
             && (canSwitchinWin1v1)
             && (AISlowWin1v1id == PARTY_SIZE))
             {
-                DebugPrintf("Slower + less hits for AI to KO - slow outdamage i %d playerRawDamageToAI %d AIMonHP %d", i, playerRawDamageToAI, AIMonHP);
+                DebugPrintf("Slower + less hits for AI to KO - slow outdamage i %d playerRawDamageToAI %d AIMonHP %d AIRawDamageToPlayer %d", i, playerRawDamageToAI, AIMonHP, AIRawDamageToPlayer);
                 AISlowWin1v1id = i;
             }
             // Check if AI mon is ditto/wobb
@@ -2502,14 +2504,14 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
              || species == SPECIES_WOBBUFFET)
             && (AIDittoOrWobbId == PARTY_SIZE))
             {
-                DebugPrintf("DITTO/WOBB - wobb and ditto i %d playerRawDamageToAI %d AIMonHP %d", i, playerRawDamageToAI, AIMonHP);
+                DebugPrintf("DITTO/WOBB - wobb and ditto i %d playerRawDamageToAI %d AIMonHP %d AIRawDamageToPlayer %d", i, playerRawDamageToAI, AIMonHP, AIRawDamageToPlayer);
                 AIDittoOrWobbId = i;
             } 
             // Check if just faster
             else if (isSwitchinFirst
             && (AIJustFasterId == PARTY_SIZE))
             {
-                DebugPrintf("AI is faster but nothing else i %d playerRawDamageToAI %d AIMonHP %d", i, playerRawDamageToAI, AIMonHP);
+                DebugPrintf("AI is faster but nothing else i %d playerRawDamageToAI %d AIMonHP %d AIRawDamageToPlayer %d", i, playerRawDamageToAI, AIMonHP, AIRawDamageToPlayer);
                 AIJustFasterId = i;
             }
             /*else if (!isSwitchinFirst
@@ -2525,7 +2527,7 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
             && (playerRawDamageToAI < AIMonHP)
             && (AIDefaultId == PARTY_SIZE))
             {
-                DebugPrintf("default i %d playerRawDamageToAI %d AIMonHP %d", i, playerRawDamageToAI, AIMonHP);
+                DebugPrintf("default i %d playerRawDamageToAI %d AIMonHP %d AIRawDamageToPlayer %d", i, playerRawDamageToAI, AIMonHP, AIRawDamageToPlayer);
                 AIDefaultId = i;
             }
             // Check if fast OHKO'd
@@ -2533,7 +2535,7 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
             && (playerRawDamageToAI >= AIMonHP)
             && (PlayerFastOHKOsId == PARTY_SIZE))
             {
-                DebugPrintf("Player fast ohkos i %d playerRawDamageToAI %d AIMonHP %d", i, playerRawDamageToAI, AIMonHP);
+                DebugPrintf("Player fast ohkos i %d playerRawDamageToAI %d AIMonHP %d AIRawDamageToPlayer %d", i, playerRawDamageToAI, AIMonHP, AIRawDamageToPlayer);
                 PlayerFastOHKOsId = i;
             }
 

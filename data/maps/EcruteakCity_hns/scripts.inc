@@ -1,7 +1,7 @@
 .set LOCALID_ECRUTEAK_GRAMPS, 4
 .set LOCALID_ECRUTEK_SILVER, 33
 .set LOCALID_ECRUTEAK_TRAPPING_TUTOR, 35
-.set LOCALID_ECRUTEAK_DRAGONAIR, 36
+.set LOCALID_ECRUTEAK_DRAGONAIR, 34
 .set LOCALID_MAHOGANY_HIGH_CRIT_TUTOR, 37
 .set LOCALID_MAHOGANY_MURKROW, 36
 
@@ -468,7 +468,8 @@ EcruteakCity_EventScript_TrappingTutor::
 	case 2, EcruteakCity_EventScript_TrappingTutorSandTomb
 	case 3, EcruteakCity_EventScript_TrappingTutorSnapTrap
 	case 4, EcruteakCity_EventScript_TrappingTutorWrap
-	case 5, EcruteakCity_EventScript_TrappingTutorDeclined
+	case 5, EcruteakCity_EventScript_TrappingTutorInfestation
+	case 6, EcruteakCity_EventScript_TrappingTutorDeclined
 	case MULTI_B_PRESSED, EcruteakCity_EventScript_TrappingTutorDeclined
 	end
 
@@ -551,6 +552,25 @@ EcruteakCity_EventScript_TrappingTutorSnapTrap::
 EcruteakCity_EventScript_TrappingTutorWrap::
 	msgbox EcruteakCity_Text_TrappingTutorWrapWhichMon, MSGBOX_DEFAULT
 	setvar VAR_0x8005, MOVE_WRAP
+	call MoveTutor_EventScript_OpenPartyMenu
+	goto_if_eq VAR_RESULT, 0, EcruteakCity_EventScript_TrappingTutorDeclined
+	applymovement LOCALID_ECRUTEAK_TRAPPING_TUTOR, Common_Movement_FaceRight
+	msgbox EcruteakCity_Text_TrappingTutorTeachingMove, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_ECRUTEAK_TRAPPING_TUTOR, Common_Movement_FacePlayer
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 34, EcruteakCity_EventScript_TrappingTutorTeachPlayerBelow
+	call_if_eq VAR_TEMP_1, 33, EcruteakCity_EventScript_TrappingTutorTeachPlayerLeft
+	goto_if_set FLAG_TALKED_ECRUTEAK_CITY_TRAPPING_TUTOR, EcruteakCity_EventScript_TrappingTutorFriend
+	msgbox EcruteakCity_Text_TrappingTutorMoveTaught, MSGBOX_DEFAULT
+	setflag FLAG_TALKED_ECRUTEAK_CITY_TRAPPING_TUTOR
+	closemessage
+	release
+	end
+
+EcruteakCity_EventScript_TrappingTutorInfestation::
+	msgbox EcruteakCity_Text_TrappingTutorInfestationWhichMon, MSGBOX_DEFAULT
+	setvar VAR_0x8005, MOVE_INFESTATION
 	call MoveTutor_EventScript_OpenPartyMenu
 	goto_if_eq VAR_RESULT, 0, EcruteakCity_EventScript_TrappingTutorDeclined
 	applymovement LOCALID_ECRUTEAK_TRAPPING_TUTOR, Common_Movement_FaceRight
@@ -675,6 +695,10 @@ EcruteakCity_Text_TrappingTutorSnapTrapWhichMon:
 
 EcruteakCity_Text_TrappingTutorWrapWhichMon:
 	.string "Wrap, wicked! That's real crafty.\n"
+	.string "Who wants to learn it?$"
+
+EcruteakCity_Text_TrappingTutorInfestationWhichMon:
+	.string "Infestation, wicked! That's real crafty.\n"
 	.string "Who wants to learn it?$"
 
 EcruteakCity_Text_TrappingTutorTeachingMove:

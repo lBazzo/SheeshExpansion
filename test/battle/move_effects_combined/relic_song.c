@@ -8,7 +8,8 @@ ASSUMPTIONS
 
 SINGLE_BATTLE_TEST("Relic Song has a 10% chance to put the target to sleep")
 {
-    PASSES_RANDOMLY(10, 100, RNG_SECONDARY_EFFECT);
+    //changed to 50%
+    PASSES_RANDOMLY(50, 100, RNG_SECONDARY_EFFECT);
     GIVEN {
         PLAYER(SPECIES_WOBBUFFET);
         OPPONENT(SPECIES_WOBBUFFET);

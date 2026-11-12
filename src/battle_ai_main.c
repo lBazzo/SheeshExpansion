@@ -2345,7 +2345,7 @@ static s32 AI_CheckBadMove(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
         //DebugPrintf("print going in");
             if (!CanBeSlept(battlerAtk, battlerAtk, aiData->abilities[battlerAtk], NOT_BLOCKED_BY_SLEEP_CLAUSE))
             {
-                DebugPrintf("print YUU FAYULED");
+                //DebugPrintf("print YUU FAYULED");
                 ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
             }
             //fallthrough
@@ -2354,7 +2354,7 @@ static s32 AI_CheckBadMove(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
         case EFFECT_ROOST:
             if (AI_BattlerAtMaxHp(battlerAtk))
             {
-                DebugPrintf("print FAIL 2");
+                //DebugPrintf("print FAIL 2");
                 ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
             }
             //else if (aiData->hpPercents[battlerAtk] >= 90)
@@ -3873,7 +3873,7 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
                     isMoveAffectedByPartnerAbility = FALSE;
                 }
                 break;
-            case ABILITY_LIGHTNING_ROD:
+            /*case ABILITY_LIGHTNING_ROD:
             case ABILITY_MOTOR_DRIVE:
             case ABILITY_VOLT_ABSORB:
                 if (moveType == TYPE_ELECTRIC)
@@ -3898,7 +3898,7 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
 
 
 
-                    /*
+                    
                     else if (ShouldTriggerAbility(battlerAtk, battlerAtkPartner, atkPartnerAbility))
                     {
                         RETURN_SCORE_PLUS(WEAK_EFFECT);
@@ -3907,7 +3907,7 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
                     {
                         RETURN_SCORE_MINUS(10);
                     }
-                    */
+                    
                 }
                 else
                 {
@@ -4107,7 +4107,7 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
                 {
                     isMoveAffectedByPartnerAbility = FALSE;
                 }
-                break;
+                break;*/
             }
         } // ability checks
 
@@ -4970,6 +4970,7 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
         ADJUST_SCORE(IncreaseStatDownScore(battlerAtk, battlerDef, STAT_CHANGE_SPATK, move));
         break;
     case EFFECT_SPECIAL_ATTACK_DOWN_2:
+    case EFFECT_CAPTIVATE:
         ADJUST_SCORE(IncreaseStatDownScore(battlerAtk, battlerDef, STAT_CHANGE_SPATK_2, move));
         break;
     case EFFECT_SPECIAL_DEFENSE_DOWN:
@@ -7164,10 +7165,16 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
         break;
     */
         if (!IsBestDmgMove(battlerAtk, battlerDef, AI_ATTACKING, move)
-        && (CanKnockOffItem(battlerDef, aiData->items[battlerDef]))
-        && (GetBestNoOfHitsToKO(battlerAtk, battlerDef, AI_ATTACKING) > 2)
-        && (GetBestNoOfHitsToKO(battlerDef, battlerAtk, AI_DEFENDING) > 2))
-            ADJUST_SCORE(BEST_DAMAGE_MOVE);
+        && (CanKnockOffItem(battlerDef, aiData->items[battlerDef])))
+        {
+            if (GetBestNoOfHitsToKO(battlerAtk, battlerDef, AI_ATTACKING) > 2
+            || (GetBestNoOfHitsToKO(battlerAtk, battlerDef, AI_ATTACKING) == 0))
+            {
+                if (GetBestNoOfHitsToKO(battlerDef, battlerAtk, AI_DEFENDING) > 2
+                || (GetBestNoOfHitsToKO(battlerDef, battlerAtk, AI_DEFENDING) == 0))
+                    ADJUST_SCORE(BEST_DAMAGE_MOVE);
+            }
+        }
         break;
         //Bazzo note: removing this, seems silly
     /*

@@ -49024,6 +49024,7 @@
       "MOVE_HEAL_PULSE",
       "MOVE_IMPRISON",
       "MOVE_LOCK_ON",
+      "MOVE_MUD_SHOT",
       "MOVE_SAFEGUARD",
       "MOVE_SHOCK_WAVE"
     ]
