@@ -42,6 +42,7 @@
 #define AI_FLAG_SMART_TARGETING             AI_FLAG(32)  // AI will not try to target the same Player mon that its partner is targeting.
 #define AI_FLAG_TAG_PARTNER                 AI_FLAG(33)  // Player's tag partner will follow a few unique rules
 #define AI_FLAG_SPENCER_TERA                AI_FLAG(34)  // Spencer's unique 1/5 to tera at any point
+#define AI_FLAG_ASTRAL_TAG_PARTNER          AI_FLAG(35)  // Testing Flag for Astral Emerald
 
 // The following options are enough to have a basic/smart trainer. Any other addtion could make the trainer worse/better depending on the flag
 #define AI_FLAG_BASIC_TRAINER         (AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE)

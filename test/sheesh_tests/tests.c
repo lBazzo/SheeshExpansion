@@ -3862,3 +3862,235 @@ DOUBLE_BATTLE_TEST("Spread moves function normally after AI's partner faints wit
         HP_BAR(playerLeft, captureDamage: &dmg);
     }
 }
+
+AI_DOUBLE_BATTLE_TEST("Astral AI correctly scores Trick Room")
+{
+    u32 opponentSpeed;
+
+    PARAMETRIZE { opponentSpeed = 110; }
+    PARAMETRIZE { opponentSpeed = 90; }
+
+    GIVEN {
+        AI_FLAGS(AI_FLAG_OMNISCIENT | AI_FLAG_ASTRAL_TAG_PARTNER);
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); Speed(100); }
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); Speed(100); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_TRICK_ROOM); Speed(opponentSpeed); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); Speed(opponentSpeed); }
+    } WHEN {
+        if (opponentSpeed == 110)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_TRICK_ROOM, 90, target:playerLeft); }
+        }
+        else if (opponentSpeed == 90)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_TRICK_ROOM, 103, target:playerLeft); EXPECT_MOVE(opponentLeft, MOVE_TRICK_ROOM, target:opponentLeft);  }
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_TRICK_ROOM, 90, target:playerLeft); }
+        }
+    }
+}
+
+AI_DOUBLE_BATTLE_TEST("Astral AI scores Tailwind correctly in doubles")
+{
+    u32 opponentSpeed;
+    u32 opponentPartnerSpeed;
+    u32 player1Speed;
+    u32 player2Speed;
+
+    PARAMETRIZE { opponentSpeed = 5; opponentPartnerSpeed = 5; player1Speed = 8; player2Speed = 3; }
+    PARAMETRIZE { opponentSpeed = 6; opponentPartnerSpeed = 6; player1Speed = 4; player2Speed = 9; }
+    PARAMETRIZE { opponentSpeed = 7; opponentPartnerSpeed = 7; player1Speed = 8; player2Speed = 3; }
+
+    GIVEN {
+        AI_FLAGS(AI_FLAG_OMNISCIENT | AI_FLAG_ASTRAL_TAG_PARTNER);
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); Speed(player1Speed); }
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); Speed(player2Speed); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_FAKE_OUT, MOVE_TAILWIND); Speed(opponentSpeed); } 
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); Speed(opponentPartnerSpeed); }
+    } WHEN {
+        if (opponentSpeed == 5)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_TAILWIND, 103, target:playerRight); }
+        }
+        else if (opponentSpeed == 6)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_TAILWIND, 103, target:playerRight); }
+        }
+        else if (opponentSpeed == 7)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_TAILWIND, 90, target:playerRight); }
+        }
+    }
+}
+
+AI_DOUBLE_BATTLE_TEST("Astral AI scores Helping Hand correctly")
+{
+    u32 opponentPartnerHP;
+
+    PARAMETRIZE { opponentPartnerHP = 70; }
+    PARAMETRIZE { opponentPartnerHP = 50; }
+    PARAMETRIZE { opponentPartnerHP = 30; }
+
+    GIVEN {
+        AI_FLAGS(AI_FLAG_ASTRAL_TAG_PARTNER);
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); HP(opponentPartnerHP); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_HELPING_HAND); } 
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_DRAGON_RAGE); }
+    } WHEN {
+        if (opponentPartnerHP == 70)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_HELPING_HAND, 90, target:opponentRight); }
+        }
+        else if (opponentPartnerHP == 50)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_HELPING_HAND, 104, target:opponentRight); }
+        }
+        if (opponentPartnerHP == 30)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_HELPING_HAND, 90, target:opponentRight); }
+        }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Astral AI scores Protect correctly")
+{
+    u32 aiHp;
+    u32 aiSpeed;
+
+    PARAMETRIZE { aiHp = 50; aiSpeed = 110; }
+    PARAMETRIZE { aiHp = 30; aiSpeed = 110; }
+    PARAMETRIZE { aiHp = 30; aiSpeed = 90; }
+
+    GIVEN {
+        AI_FLAGS(AI_FLAG_OMNISCIENT | AI_FLAG_ASTRAL_TAG_PARTNER);
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_DRAGON_RAGE, MOVE_CELEBRATE); Speed(100); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_PROTECT, MOVE_CELEBRATE); HP(aiHp); Speed(aiSpeed); }
+    } WHEN {
+        if (aiHp == 50)
+        {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_PROTECT, 90); }
+        }
+        else if (aiHp == 30 && aiSpeed == 110)
+        {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_PROTECT, 103); }
+        }
+        else if (aiHp == 30 && aiSpeed == 90)
+        {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_PROTECT, 106); }
+            TURN { SCORE_EQ_VAL(opponent, MOVE_PROTECT, 90); }
+        }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Astral AI scores Stealth Rock correctly")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_OMNISCIENT | AI_FLAG_ASTRAL_TAG_PARTNER);
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_STEALTH_ROCK, MOVE_CELEBRATE); }
+    } WHEN {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_STEALTH_ROCK, 102); EXPECT_MOVE(opponent, MOVE_STEALTH_ROCK); }
+            TURN { SCORE_EQ_VAL(opponent, MOVE_STEALTH_ROCK, 90); }
+    }
+}
+
+AI_DOUBLE_BATTLE_TEST("Astral AI scores Follow Me correctly")
+{
+    u32 playerLeftKillMove;
+    u32 playerRightKillMove;
+
+    PARAMETRIZE { playerLeftKillMove = MOVE_SPLASH; playerRightKillMove = MOVE_SPLASH; }
+    PARAMETRIZE { playerLeftKillMove = MOVE_DRAGON_RAGE; playerRightKillMove = MOVE_SPLASH; }
+    PARAMETRIZE { playerLeftKillMove = MOVE_SPLASH; playerRightKillMove = MOVE_DRAGON_RAGE; }
+
+    GIVEN {
+        AI_FLAGS(AI_FLAG_OMNISCIENT | AI_FLAG_ASTRAL_TAG_PARTNER);
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, playerLeftKillMove); }
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, playerRightKillMove); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_FOLLOW_ME);  HP(40); } 
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); HP(40);}
+    } WHEN {
+        if (playerLeftKillMove == MOVE_SPLASH && playerRightKillMove == MOVE_SPLASH)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_FOLLOW_ME, 100, target:playerLeft); }
+        }
+        else if (playerLeftKillMove == MOVE_DRAGON_RAGE)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_FOLLOW_ME, 104, target:playerLeft); }
+        }
+        else if (playerRightKillMove == MOVE_DRAGON_RAGE)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_FOLLOW_ME, 104, target:playerRight); }
+        }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Astral AI scores Mortal Spin correctly")
+{
+    u32 playerSpecies;
+    u32 playerItem;
+
+    PARAMETRIZE { playerSpecies = SPECIES_WOBBUFFET; playerItem = ITEM_ORAN_BERRY; }
+    PARAMETRIZE { playerSpecies = SPECIES_WOBBUFFET; playerItem = ITEM_FOCUS_BAND; }
+    PARAMETRIZE { playerSpecies = SPECIES_STUNKY; playerItem = ITEM_NONE; }
+
+    GIVEN {
+        AI_FLAGS(AI_FLAG_OMNISCIENT | AI_FLAG_ASTRAL_TAG_PARTNER);
+        PLAYER(playerSpecies) { Moves(MOVE_STEALTH_ROCK, MOVE_CELEBRATE); Item(playerItem); Speed(1); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_POISON_JAB, MOVE_MORTAL_SPIN, MOVE_CELEBRATE); Speed(2); }
+    } WHEN {
+        if (playerItem == ITEM_ORAN_BERRY)
+        {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_MORTAL_SPIN, 100); }
+        }
+        else if (playerItem == ITEM_FOCUS_BAND)
+        {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_MORTAL_SPIN, 102); MOVE(player, MOVE_STEALTH_ROCK); }
+            TURN { SCORE_EQ_VAL(opponent, MOVE_MORTAL_SPIN, 102); }
+            TURN { SCORE_EQ_VAL(opponent, MOVE_MORTAL_SPIN, 100); }
+        }
+        else if (playerItem == ITEM_NONE)
+        {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_MORTAL_SPIN, 100); }
+        }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Astral AI scores Knock Off correctly")
+{
+    u32 playerAbility;
+    u32 playerItem;
+    u32 aiHDMCheck;
+
+    PARAMETRIZE { playerAbility = ABILITY_STICKY_HOLD; playerItem = ITEM_FOCUS_BAND; aiHDMCheck = MOVE_BRICK_BREAK; }
+    PARAMETRIZE { playerAbility = ABILITY_ADAPTABILITY; playerItem = ITEM_FOCUS_BAND; aiHDMCheck = MOVE_BRICK_BREAK; }
+    PARAMETRIZE { playerAbility = ABILITY_ADAPTABILITY; playerItem = ITEM_FOCUS_BAND; aiHDMCheck = MOVE_SPLASH; }
+    PARAMETRIZE { playerAbility = ABILITY_ADAPTABILITY; playerItem = ITEM_ORAN_BERRY; aiHDMCheck = MOVE_BRICK_BREAK; }
+
+    GIVEN {
+        AI_FLAGS(AI_FLAG_OMNISCIENT | AI_FLAG_ASTRAL_TAG_PARTNER);
+        PLAYER(SPECIES_LINOONE) { Moves(MOVE_CELEBRATE); Item(playerItem); Ability(playerAbility); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(aiHDMCheck, MOVE_KNOCK_OFF, MOVE_CELEBRATE); }
+    } WHEN {
+        if (playerAbility == ABILITY_STICKY_HOLD)
+        {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_KNOCK_OFF, 100); }
+        }
+        else if (playerItem == ITEM_FOCUS_BAND && aiHDMCheck == MOVE_BRICK_BREAK)
+        {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_KNOCK_OFF, 102); MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_KNOCK_OFF); }
+            TURN { SCORE_EQ_VAL(opponent, MOVE_KNOCK_OFF, 100); }
+        }
+        else if (aiHDMCheck == MOVE_SPLASH)
+        {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_KNOCK_OFF, 100); }
+        }
+        else if (playerItem == ITEM_ORAN_BERRY)
+        {
+            TURN { SCORE_EQ_VAL(opponent, MOVE_KNOCK_OFF, 100); }
+        }
+    }
+}

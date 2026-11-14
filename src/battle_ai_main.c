@@ -67,6 +67,7 @@ static s32 AI_PredictSwitch(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
 static s32 AI_CheckPpStall(u32 battlerAtk, u32 battlerDef, u32 move, s32 score);
 static s32 AI_SmartTargeting(u32 battlerAtk, u32 battlerDef, u32 move, s32 score);
 static s32 AI_TagPartner(u32 battlerAtk, u32 battlerDef, u32 move, s32 score);
+static s32 AI_AstralTagPartner(u32 battlerAtk, u32 battlerDef, u32 move, s32 score);
 
 static s32 (*const sBattleAiFuncTable[])(u32, u32, u32, s32) =
 {
@@ -105,7 +106,7 @@ static s32 (*const sBattleAiFuncTable[])(u32, u32, u32, s32) =
     [32] = AI_SmartTargeting,        // AI_FLAG_SMART_TARGETING
     [33] = AI_TagPartner,            // AI_FLAG_TAG_PARTNER
     [34] = NULL,                     // AI_FLAG_SPENCER_TERA
-    [35] = NULL,                     // Unused
+    [35] = AI_AstralTagPartner,      // AI_FLAG_ASTRAL_TAG_PARTNER
     [36] = NULL,                     // Unused
     [37] = NULL,                     // Unused
     [38] = NULL,                     // Unused
@@ -3368,6 +3369,27 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
     switch (effect)
     {
     case EFFECT_HELPING_HAND:
+        if (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_ASTRAL_TAG_PARTNER)
+        {
+            u32 i;
+            bool8 encourage = FALSE;
+            for (i = 0; i < MAX_MON_MOVES; i++)
+            {
+                if (((aiData->simulatedDmg[battlerAtkPartner][GetOppositeBattler(battlerAtkPartner)][i].median) < gBattleMons[GetOppositeBattler(battlerAtkPartner)].hp) 
+            && (((aiData->simulatedDmg[battlerAtkPartner][GetOppositeBattler(battlerAtkPartner)][i].median)*1.5) > gBattleMons[GetOppositeBattler(battlerAtkPartner)].hp)
+            && (IsBattlerAlive(GetOppositeBattler(battlerAtkPartner))))
+                encourage = TRUE;
+            else if (((aiData->simulatedDmg[battlerAtkPartner][GetOppositeBattler(battlerAtk)][i].median) < gBattleMons[GetOppositeBattler(battlerAtk)].hp) 
+            && (((aiData->simulatedDmg[battlerAtkPartner][GetOppositeBattler(battlerAtk)][i].median)*1.5) > gBattleMons[GetOppositeBattler(battlerAtk)].hp)
+            && (IsBattlerAlive(GetOppositeBattler(battlerAtk))))
+                encourage = TRUE;
+            }
+            if (encourage)
+                ADJUST_SCORE(+4);
+            else 
+                ADJUST_AND_RETURN_SCORE(-10);
+            break;
+        }
         if (!hasPartner
          || !HasDamagingMove(battlerAtkPartner)
          || aiData->abilities[battlerAtkPartner] == ABILITY_GOOD_AS_GOLD
@@ -3504,6 +3526,20 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
         u32 partnerSpeed = aiData->speedStats[BATTLE_PARTNER(battlerAtk)];
         u32 foe1Speed = aiData->speedStats[LEFT_FOE(battlerAtk)];
         u32 foe2Speed = aiData->speedStats[RIGHT_FOE(battlerAtk)];
+
+        if (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_ASTRAL_TAG_PARTNER)
+        {
+            if (gFieldStatuses & STATUS_FIELD_TRICK_ROOM && gFieldTimers.trickRoomTimer > 0)
+            {
+                ADJUST_AND_RETURN_SCORE(-10);
+                break;
+            }
+            if (speed + partnerSpeed < foe1Speed + foe2Speed)
+                ADJUST_SCORE(+3);
+            else 
+                ADJUST_AND_RETURN_SCORE(-10);
+            break;
+        }
 
         if (speed + partnerSpeed < foe1Speed + foe2Speed)
             ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL);
@@ -5663,6 +5699,10 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
         }
         break;
     case EFFECT_PROTECT:
+        if (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_ASTRAL_TAG_PARTNER)
+        {
+            break;
+        }
         if (predictedMove == MOVE_UNAVAILABLE)
             predictedMove = MOVE_NONE;
         enum ProtectMethod protectMethod = GetMoveProtectMethod(move);
@@ -5764,6 +5804,10 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
     case EFFECT_STEALTH_ROCK:
     case EFFECT_STICKY_WEB:
     case EFFECT_TOXIC_SPIKES:
+        if (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_ASTRAL_TAG_PARTNER)
+        {
+            break;
+        }
     /*
         if (AI_ShouldSetUpHazards(battlerAtk, battlerDef, move, aiData))
         {
@@ -6131,6 +6175,10 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
         }
         break;
     case EFFECT_DEFOG:
+        if (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_ASTRAL_TAG_PARTNER)
+        {
+            break;
+        }
         if ((AreAnyHazardsOnSide(GetBattlerSide(battlerAtk)) && CountUsablePartyMons(battlerAtk) != 0)
             || (gSideStatuses[GetBattlerSide(battlerDef)] & SIDE_STATUS_GOOD_FOG))
         {
@@ -6161,7 +6209,11 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
             if (predictedMoveOnPartner != MOVE_NONE && !IsBattleMoveStatus(predictedMoveOnPartner))
                 ADJUST_SCORE(GOOD_EFFECT);
         }
-    */  u32 partnerHitsToKOPlayer1 = GetBestNoOfHitsToKO(battlerPartnerAtk, BATTLE_OPPOSITE(battlerAtk), AI_ATTACKING);
+    */  if (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_ASTRAL_TAG_PARTNER)
+        {
+            break;
+        }  
+        u32 partnerHitsToKOPlayer1 = GetBestNoOfHitsToKO(battlerPartnerAtk, BATTLE_OPPOSITE(battlerAtk), AI_ATTACKING);
         u32 partnerHitsToKOPlayer2 = GetBestNoOfHitsToKO(battlerPartnerAtk, BATTLE_OPPOSITE(battlerPartnerAtk), AI_ATTACKING);    
 
         if (hasPartner)
@@ -6469,6 +6521,10 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
         } 
         break;
     case EFFECT_SNATCH:
+        if (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_ASTRAL_TAG_PARTNER)
+        {
+            break;
+        }
         if (predictedMove != MOVE_NONE && MoveCanBeSnatched(predictedMove))
             ADJUST_SCORE(GOOD_EFFECT); // Steal move
         break;
@@ -7129,11 +7185,15 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
             ADJUST_SCORE(GOOD_EFFECT);
         break;
     }
-    //case EFFECT_RAPID_SPIN:
+    /*case EFFECT_RAPID_SPIN:
+        if (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_ASTRAL_TAG_PARTNER)
+        {
+            break;
+        }
     //    if ((AreAnyHazardsOnSide(GetBattlerSide(battlerAtk)) && CountUsablePartyMons(battlerAtk) != 0)
     //     || (gBattleMons[battlerAtk].volatiles.leechSeed || gBattleMons[battlerAtk].volatiles.wrapped))
     //        ADJUST_SCORE(GOOD_EFFECT);
-    //    break;
+    //    break;*/
     case EFFECT_SPECTRAL_THIEF:
         ADJUST_SCORE(AI_ShouldCopyStatChanges(battlerAtk, battlerDef));
         break;
@@ -7164,6 +7224,10 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
         }
         break;
     */
+        if (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_ASTRAL_TAG_PARTNER)
+        {
+            break;
+        }
         if (!IsBestDmgMove(battlerAtk, battlerDef, AI_ATTACKING, move)
         && (CanKnockOffItem(battlerDef, aiData->items[battlerDef])))
         {
@@ -8862,6 +8926,171 @@ static s32 AI_TagPartner(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
             else
             break;
         }
+        default:
+            break;
+    }
+    return score;
+}
+
+static s32 AI_AstralTagPartner(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
+{
+    struct AiLogicData *aiData = gAiLogicData;
+    u32 uses = gDisableStructs[battlerAtk].protectUses;
+    enum BattleMoveEffects moveEffect = GetMoveEffect(move);
+    u32 predictedMoveSpeedCheck = GetIncomingMoveSpeedCheck(battlerAtk, battlerDef, gAiLogicData);
+
+    u32 speed = aiData->speedStats[battlerAtk];
+    u32 partnerSpeed = aiData->speedStats[BATTLE_PARTNER(battlerAtk)];
+    u32 foe1Speed = aiData->speedStats[LEFT_FOE(battlerAtk)];
+    u32 foe2Speed = aiData->speedStats[RIGHT_FOE(battlerAtk)];
+
+    u32 battlerAtkPartner = GetPartnerBattler(battlerAtk);
+    //u32 i;
+    bool32 hasPartner = HasPartner(battlerAtk);
+
+    switch (moveEffect)
+    {
+        /*case EFFECT_TAILWIND:
+        {
+            if (gFieldStatuses & STATUS_FIELD_TRICK_ROOM && gFieldTimers.trickRoomTimer > 0)
+            {
+                ADJUST_AND_RETURN_SCORE(-10);
+                break;
+            }
+            if (speed + partnerSpeed < foe1Speed + foe2Speed)
+                ADJUST_SCORE(+3);
+            else 
+                ADJUST_AND_RETURN_SCORE(-10);
+            break;
+        }*/
+        case EFFECT_TRICK_ROOM:
+        {
+            if (gFieldStatuses & STATUS_FIELD_TRICK_ROOM && gFieldTimers.trickRoomTimer > 0)
+            {
+                ADJUST_AND_RETURN_SCORE(-10);
+                break;
+            }
+            else if (gSideStatuses[GetBattlerSide(battlerAtk)] & SIDE_STATUS_TAILWIND)
+            {
+                ADJUST_AND_RETURN_SCORE(-10);
+                break;
+            }
+            if (speed + partnerSpeed < foe1Speed + foe2Speed)
+                ADJUST_SCORE(+3);
+            else 
+                ADJUST_AND_RETURN_SCORE(-10);
+            break;
+        }
+        /*case EFFECT_HELPING_HAND:
+        {
+            bool8 encourage = FALSE;
+            for (i = 0; i < MAX_MON_MOVES; i++)
+            {
+                if (((aiData->simulatedDmg[battlerAtkPartner][GetOppositeBattler(battlerAtkPartner)][i].median) < gBattleMons[GetOppositeBattler(battlerAtkPartner)].hp) 
+            && (((aiData->simulatedDmg[battlerAtkPartner][GetOppositeBattler(battlerAtkPartner)][i].median)*1.5) > gBattleMons[GetOppositeBattler(battlerAtkPartner)].hp)
+            && (IsBattlerAlive(GetOppositeBattler(battlerAtkPartner))))
+                encourage = TRUE;
+            else if (((aiData->simulatedDmg[battlerAtkPartner][GetOppositeBattler(battlerAtk)][i].median) < gBattleMons[GetOppositeBattler(battlerAtk)].hp) 
+            && (((aiData->simulatedDmg[battlerAtkPartner][GetOppositeBattler(battlerAtk)][i].median)*1.5) > gBattleMons[GetOppositeBattler(battlerAtk)].hp)
+            && (IsBattlerAlive(GetOppositeBattler(battlerAtk))))
+                encourage = TRUE;
+            }
+            if (encourage)
+                ADJUST_SCORE(+4);
+            else 
+                ADJUST_AND_RETURN_SCORE(-10);
+            break;
+        }*/
+        case EFFECT_PROTECT:
+        {
+            if (uses > 0)
+                ADJUST_AND_RETURN_SCORE(-10);
+            else if (AI_IsSlower(battlerAtk, battlerDef, move, predictedMoveSpeedCheck, DONT_CONSIDER_PRIORITY)
+                 && (CanTargetFaintAi(battlerDef, battlerAtk)))
+                ADJUST_SCORE(+6);
+            else if (!AI_IsSlower(battlerAtk, battlerDef, move, predictedMoveSpeedCheck, DONT_CONSIDER_PRIORITY)
+                 && (CanTargetFaintAi(battlerDef, battlerAtk)))
+                ADJUST_SCORE(+3);
+            else 
+                ADJUST_AND_RETURN_SCORE(-10);
+            break;
+        }
+        case EFFECT_DEFOG:
+        {
+            if (gSideTimers[GetBattlerSide(battlerAtk)].spikesAmount >= 1
+            || (gSideTimers[GetBattlerSide(battlerAtk)].toxicSpikesAmount >= 1)
+            || (IsHazardOnSide(GetBattlerSide(battlerAtk), HAZARDS_STEALTH_ROCK)))
+                ADJUST_SCORE(+4);
+            else if (gBattleMons[GetOppositeBattler(battlerAtk)].item == ITEM_BRIGHT_POWDER
+                 && (gBattleMons[GetOppositeBattler(battlerAtk)].statStages[STAT_EVASION] >= DEFAULT_STAT_STAGE))
+                ADJUST_SCORE(+2); 
+            else if (gBattleMons[GetOppositeBattler(battlerAtkPartner)].item == ITEM_BRIGHT_POWDER
+                 && (gBattleMons[GetOppositeBattler(battlerAtkPartner)].statStages[STAT_EVASION] >= DEFAULT_STAT_STAGE))
+                ADJUST_SCORE(+2); 
+            else 
+                ADJUST_AND_RETURN_SCORE(NO_INCREASE);
+            break;
+        }
+        case EFFECT_STEALTH_ROCK:
+        {
+            if (CountUsablePartyMons(battlerDef) >= 3
+            && (!IsHazardOnSide(GetBattlerSide(battlerDef), HAZARDS_STEALTH_ROCK)))
+                ADJUST_SCORE(+2);
+            else 
+                ADJUST_AND_RETURN_SCORE(-10);
+            break;
+        }
+        case EFFECT_FOLLOW_ME:
+        {
+            if (hasPartner)
+            {
+                if (CanTargetFaintAi(GetOppositeBattler(battlerAtk), battlerAtkPartner)
+                || (CanTargetFaintAi(GetOppositeBattler(battlerAtkPartner), battlerAtkPartner)))
+                    ADJUST_SCORE(+4);
+                else
+                    ADJUST_AND_RETURN_SCORE(NO_INCREASE);
+                break; 
+            }
+        }
+        case EFFECT_RAPID_SPIN:
+        {
+            if (!IsBestDmgMove(battlerAtk, battlerDef, AI_ATTACKING, move))
+            {
+                if (gSideTimers[GetBattlerSide(battlerAtk)].spikesAmount >= 1
+                || (gSideTimers[GetBattlerSide(battlerAtk)].toxicSpikesAmount >= 1)
+                || (IsHazardOnSide(GetBattlerSide(battlerAtk), HAZARDS_STEALTH_ROCK)))
+                    ADJUST_SCORE(+2);
+                else if (gBattleMons[battlerDef].item == ITEM_FOCUS_BAND
+                    && (CanBePoisoned(battlerAtk, battlerDef, gAiLogicData->abilities[battlerAtk], gAiLogicData->abilities[battlerDef])))
+                    ADJUST_SCORE(+2);
+                else
+                    ADJUST_SCORE(NO_INCREASE);
+            }
+            break;
+        }
+        case EFFECT_SNATCH:
+        {
+            break;   
+        }
+        case EFFECT_KNOCK_OFF:
+        {
+            if (!IsBestDmgMove(battlerAtk, battlerDef, AI_ATTACKING, move)
+            && (aiData->abilities[battlerDef] != ABILITY_STICKY_HOLD)
+            && (CanKnockOffItem(battlerDef, aiData->items[battlerDef])))
+            {
+                switch (aiData->holdEffects[battlerDef])
+                {
+                    case HOLD_EFFECT_QUICK_CLAW:
+                    case HOLD_EFFECT_EVASION_UP:
+                    case HOLD_EFFECT_FOCUS_BAND:
+                    case HOLD_EFFECT_FLINCH:
+                        ADJUST_SCORE(+2);
+                    default:
+                        break;
+                }
+            }
+            break;
+        } 
         default:
             break;
     }
