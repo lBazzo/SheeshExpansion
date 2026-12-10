@@ -146,6 +146,7 @@ gbs_rockethideout_Ch2.mainloop:
 	note As, 4
 	note A_, 2
 	rest 8
+	#volume_envelope 10, 2
 	octave 3
 	note Ds, 12
 	note As, 2

@@ -7420,10 +7420,22 @@ static inline u32 CalcMoveBasePower(struct DamageContext *ctx)
         basePower = CalcRolloutBasePower(battlerAtk, basePower, gDisableStructs[battlerAtk].rolloutTimer);
         break;
     case EFFECT_MAGNITUDE:
-        basePower = gBattleStruct->magnitudeBasePower;
+        if (gAiLogicData->aiCalcInProgress == TRUE)
+            {
+                DebugPrintf("correct magnitude damage");
+                basePower = 70; 
+            }
+        else 
+            {
+                DebugPrintf("WRONG magnitude damage");
+                basePower = gBattleStruct->magnitudeBasePower;
+            }
         break;
     case EFFECT_PRESENT:
-        basePower = gBattleStruct->presentBasePower;
+        if (gAiLogicData->aiCalcInProgress == TRUE)
+            basePower = 70;
+        else 
+            basePower = gBattleStruct->presentBasePower;
         break;
     case EFFECT_TRIPLE_KICK:
         basePower *= 1 + GetMoveStrikeCount(move) - gMultiHitCounter;

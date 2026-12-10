@@ -3423,7 +3423,7 @@ Adamant Nature
 
 Charizard @ Choice Specs  
 Ability: Blaze  
-Level: 54   
+Level: 53   
 Modest Nature  
 - Torch Song  
 - Air Slash  
@@ -3450,7 +3450,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Milotic @ Enigma Berry  
 Ability: Dragon Heritage  
-Level: 54  
+Level: 52  
 Bold Nature  
 - Water Pulse  
 - Dragon Breath  
@@ -3468,7 +3468,7 @@ Jolly Nature
 
 Skuntank @ Flame Orb  
 Ability: Flare Boost  
-Level: 55   
+Level: 54   
 Timid Nature  
 - Sludge Bomb  
 - Dark Pulse  
@@ -3539,7 +3539,7 @@ Adamant Nature
 
 Cyclizar @ Focus Sash  
 Ability: Unburden  
-Level: 55    
+Level: 54    
 Adamant Nature  
 - Shift Gear  
 - Headbutt  
@@ -3548,7 +3548,7 @@ Adamant Nature
 
 Falinks @ Clear Amulet  
 Ability: Battle Armor  
-Level: 55  
+Level: 53  
 Jolly Nature  
 - No Retreat  
 - Drain Punch  
@@ -3580,7 +3580,16 @@ Jolly Nature
 - X-Scissor  
 - Cross Poison  
 - Trailblaze  
-- Drill Run  
+- Drill Run 
+
+Clamperl @ Deep Sea Tooth  
+Ability: Shell Armor  
+Level: 56   
+Timid Nature    
+- Substitute  
+- Surf  
+- Ice Beam  
+- Shell Smash
 
 === TRAINER_OLIVIA ===
 Name: Olivia
@@ -3658,7 +3667,8 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 Skarmory @ Red Card  
 Ability: Sturdy  
 Level: 55  
-Adamant Nature  
+Brave Nature 
+IVs: 0 Spe   
 - Metal Burst  
 - Stealth Rock  
 - Whirlwind  
@@ -3745,7 +3755,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Staraptor @ Eject Pack  
 Ability: Intimidate  
-Level: 52   
+Level: 53   
 Jolly Nature  
 - Retaliate  
 - U-turn  
@@ -3763,7 +3773,7 @@ Jolly Nature
 
 Tauros-Paldea-Blaze @ Passho Berry  
 Ability: Intimidate  
-Level: 52   
+Level: 54   
 Naive Nature  
 - Close Combat  
 - Raging Bull  
@@ -3781,7 +3791,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Hatterene @ Babiri Berry  
 Ability: Magic Bounce  
-Level: 55   
+Level: 53   
 Modest Nature  
 - Magic Powder  
 - Psychic  
@@ -3808,7 +3818,7 @@ Timid Nature
 
 Espathra @ Mirror Herb  
 Ability: Speed Boost  
-Level: 54  
+Level: 52  
 Modest Nature  
 - Lumina Crash  
 - Air Slash  
@@ -3844,7 +3854,7 @@ Careful Nature
 
 Rampardos @ Focus Sash  
 Ability: Rock Head  
-Level: 55    
+Level: 54    
 Jolly Nature  
 - Head Smash  
 - Avalanche  
@@ -3857,8 +3867,8 @@ Level: 54
 Adamant Nature  
 - Dragon Rush  
 - Iron Tail  
-- Stomping Tantrum  
-- Dragon Dance   
+- Drain Punch  
+- Agility   
 
 Salazzle @ Fire Gem  
 Ability: Corrosion  
@@ -3891,7 +3901,7 @@ IVs: 0 Spe
 
 Eelektross @ Magnet  
 Ability: Levitate  
-Level: 54  
+Level: 56  
 Hasty Nature  
 - Discharge  
 - Liquidation  
@@ -3900,7 +3910,7 @@ Hasty Nature
 
 Flygon @ Yache Berry  
 Ability: Levitate  
-Level: 53  
+Level: 55  
 Jolly Nature  
 - Earthquake  
 - First Impression  
@@ -3909,7 +3919,7 @@ Jolly Nature
 
 Probopass @ Focus Sash  
 Ability: Levitate  
-Level: 54  
+Level: 56  
 Brave Nature    
 IVs: 0 Spe
 - Earthquake  
@@ -4632,7 +4642,7 @@ Timid Nature
 
 Muk-Alola @ Liechi Berry  
 Ability: Gluttony  
-Level: 55   
+Level: 56   
 Impish Nature  
 - Substitute  
 - Poison Jab  
@@ -5139,7 +5149,7 @@ Jolly Nature
 
 Sharpedo @ Life Orb  
 Ability: Speed Boost  
-Level: 55    
+Level: 52    
 Adamant Nature  
 - Wave Crash  
 - Crunch  
@@ -5148,7 +5158,7 @@ Adamant Nature
 
 Revavroom @ Mirror Herb  
 Ability: Speed Boost  
-Level: 55   
+Level: 53   
 Adamant Nature  
 - Gunk Shot  
 - Temper Flare  
@@ -5672,7 +5682,7 @@ Adamant Nature
 
 Weavile @ Eject Button  
 Ability: Technician 
-Level: 56   
+Level: 55   
 Jolly Nature  
 - Triple Axel  
 - Ice Shard  
@@ -5703,7 +5713,7 @@ Level: 57
 Jolly Nature  
 - Pyro Ball  
 - Mega Kick  
-- Trop Kick  
+- Will-O-Wisp  
 - High Jump Kick   
 
 === TRAINER_NOB ===
@@ -5712,7 +5722,7 @@ Class: Black Belt
 Pic: Black Belt2
 Gender: Male
 Music: Hg Boy 2
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
 Victreebel @ Sitrus Berry  
@@ -5792,7 +5802,7 @@ Class: Black Belt
 Pic: Black Belt2
 Gender: Male
 Music: Hg Boy 2
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
 Crustle @ Covert Cloak  
@@ -5804,7 +5814,7 @@ Adamant Nature
 
 Hitmontop @ Liechi Berry  
 Ability: Technician  
-Level: 55   
+Level: 58   
 Adamant Nature  
 - Bullet Punch  
 - Power-Up Punch  
@@ -5860,28 +5870,28 @@ Mugshot: Orange
 Infernape @ Focus Sash  
 Ability: Blaze  
 Level: 60   
-Hasty Nature  
+Naive Nature  
 - Fake Out  
 - Overheat  
-- Close Combat  
+- Dynamic Punch  
 - Stone Edge  
 
 Great Tusk @ Eject Pack  
 Ability: Protosynthesis  
 Level: 60    
-Adamant Nature  
+Jolly Nature  
 - Close Combat  
 - Headlong Rush  
 - Knock Off  
 - Stone Edge  
 
 Golurk @ Custap Berry  
-Ability: No Guard  
+Ability: Iron Fist  
 Level: 59   
 Adamant Nature  
-- Dynamic Punch  
-- Knock Off  
-- Precipice Blades  
+- Ice Hammer  
+- Wicked Blow 
+- Headlong Rush  
 - Endure  
 
 Scizor @ Occa Berry  
@@ -5896,11 +5906,11 @@ Adamant Nature
 Kommo-o @ Iapapa Berry  
 Ability: Sturdy  
 Level: 59  
-Brave Nature   
+Adamant Nature   
 - Clangorous Soul  
 - Drain Punch  
 - Iron Head  
-- Metal Burst  
+- Noble Roar  
 
 Electivire @ Scope Lens  
 Ability: Super Luck  
@@ -5922,7 +5932,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Cradily @ Ability Shield  
 Ability: Solid Rock  
-Level: 64    
+Level: 63  
 Impish Nature  
 - Stealth Rock  
 - Power Whip  
@@ -5931,39 +5941,48 @@ Impish Nature
 
 Mr. Mime @ Babiri Berry  
 Ability: Filter  
-Level: 65  
-Modest Nature   
+Level: 63  
+Modest Nature    
 - Future Sight  
 - Psychic  
 - Moonblast  
 - Teeter Dance  
 
+Duraludon @ Eviolite  
+Ability: Prism Armor  
+Level: 62   
+Sassy Nature  
+- Dragon Tail  
+- Flash Cannon  
+- Body Press  
+- Thunder Wave  
+
+Rotom-Heat @ Passho Berry  
+Ability: Levitate  
+Level: 63   
+Timid Nature    
+- Mystical Fire  
+- Bitter Malice  
+- Parabolic Charge  
+- Pain Split  
+
 Persian-Alola @ Assault Vest  
 Ability: Fur Coat  
-Level: 64  
-Timid Nature  
+Level: 62   
+Timid Nature    
 - Dark Pulse  
 - Charge Beam  
-- Mind Flare  
-- Sludge Bomb   
+- Mind Blown  
+- Sludge Bomb  
 
-Frosmoth @ Choice Scarf  
-Ability: Ice Scales  
-Level: 65  
-Timid Nature  
-- Ice Beam  
-- Freeze-Dry  
-- Bug Buzz  
-- Signal Beam
-
-Dragonite @ Leftovers  
+Lapras @ Covert Cloak  
 Ability: Multiscale  
-Level: 63  
-Adamant Nature  
+Level: 63   
+Jolly Nature  
 - Dragon Dance  
-- Extreme Speed  
-- Dual Wingbeat  
-- Drain Punch    
+- Waterfall  
+- Icicle Spear  
+- Earthquake     
 
 === TRAINER_HUGH ===
 Name: Hugh
@@ -5976,12 +5995,12 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Hypno @ Focus Sash  
 Ability: Inner Focus  
-Level: 64  
-Modest Nature   
-- Future Sight  
-- Psychic  
+Level: 65   
+Timid Nature    
+- Psywave  
+- Focus Blast  
 - Dazzling Gleam  
-- Foul Play  
+- Hypnosis 
 
 Heracross @ Flame Orb  
 Ability: Guts  
@@ -6004,7 +6023,7 @@ Jolly Nature
 Zoroark @ Flame Orb  
 Ability: Flare Boost  
 Level: 63   
-Rash Nature  
+Naive Nature  
 - Dark Pulse  
 - Psychic  
 - Flame Charge  
@@ -6087,31 +6106,31 @@ Name: Shane
 Class: Pokemaniac
 Pic: Pokemaniac2
 Gender: Male
-Music: Male
+Music: Hg Suspicious 1
 Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
-Sableye @ Mental Herb  
+Sableye @ Focus Sash  
 Ability: Prankster  
-Level: 64    
+Level: 65    
 Adamant Nature  
 - Gravity  
-- Thunder Wave  
-- Foul Play  
-- Poison Jab  
+- Confuse Ray  
+- Play Rough  
+- Knock Off  
 
-Flapple @ Yache Berry  
-Ability: Ripen  
-Level: 62    
-Jolly Nature  
-- Grav Apple  
-- Dragon Rush  
-- Dual Wingbeat  
-- Dragon Dance  
+Inteleon @ Petaya Berry  
+Ability: Dazzling  
+Level: 63  
+Timid Nature  
+- Hydro Pump  
+- Blizzard  
+- Earth Power  
+- Tearful Look  
 
 Nidoking @ Eject Pack  
 Ability: Poison Point  
-Level: 62    
+Level: 62  
 Naive Nature  
 - Gunk Shot  
 - Headlong Rush  
@@ -6120,30 +6139,30 @@ Naive Nature
 
 Togedemaru @ Eject Button  
 Ability: Sturdy  
-Level: 63   
+Level: 64   
 Jolly Nature  
 - Gravity  
 - Fake Out  
 - Iron Tail  
-- Bolt Strike 
+- Zing Zap  
+
+Flapple @ Yache Berry  
+Ability: Ripen  
+Level: 65   
+Jolly Nature  
+- Grav Apple  
+- Dragon Rush  
+- Leech Seed  
+- Pounce  
 
 Dugtrio @ Rock Gem  
 Ability: Arena Trap  
-Level: 62   
+Level: 63   
 Jolly Nature  
 - Stomping Tantrum  
 - Sucker Punch  
 - Rock Slide  
-- Poison Jab  
-
-Stonjourner @ Red Card  
-Ability: Power Spot  
-Level: 63   
-Jolly Nature  
-- Gravity  
-- Rock Slide  
-- High Horsepower  
-- Protect  
+- Poison Jab   
 
 === TRAINER_SPENCER ===
 Name: Spencer
@@ -6172,14 +6191,14 @@ Jolly Nature
 - Power Whip  
 - Coil  
 
-Ninetales-Alola @ Wise Glasses  
-Ability: Pixilate  
-Level: 63    
-Timid Nature    
-- Ice Beam  
-- Tri Attack  
-- Hex  
-- Hypnosis  
+Persian @ Life Orb  
+Ability: Technician  
+Level: 62    
+Jolly Nature  
+- Screech  
+- Bite  
+- Fury Swipes  
+- Hypnosis 
 
 Druddigon @ Assault Vest  
 Ability: Rough Skin  
@@ -6224,7 +6243,7 @@ Adamant Nature
 - Brave Bird  
 - Stone Edge  
 - Foul Play  
-- Sucker Punch  
+- Whirlwind  
 
 Leafeon @ Loaded Dice  
 Ability: Technician  
@@ -6240,22 +6259,22 @@ Name: Brent
 Class: Pokemaniac
 Pic: Pokemaniac2
 Gender: Male
-Music: Male
+Music: Hg Suspicious 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
 Scyther @ Eviolite  
 Ability: Technician  
-Level: 63   
+Level: 65  
 Adamant Nature  
 - Dual Wingbeat  
 - Bug Bite  
-- Thief  
+- U-turn  
 - Rock Smash  
 
 Dusclops @ Eviolite  
 Ability: Sticky Hold  
-Level: 63    
+Level: 65  
 Bold Nature  
 - Pain Split  
 - Teleport  
@@ -6264,8 +6283,8 @@ Bold Nature
 
 Metang @ Eviolite  
 Ability: Clear Body  
-Level: 63   
-Jolly Nature  
+Level: 65   
+Careful Nature  
 - Meteor Mash  
 - Psyshield Bash  
 - Agility  
@@ -6273,7 +6292,7 @@ Jolly Nature
 
 Type: Null @ Eviolite  
 Ability: Battle Armor  
-Level: 63   
+Level: 65  
 Adamant Nature  
 - Crush Claw  
 - Pursuit  
@@ -6282,21 +6301,21 @@ Adamant Nature
 
 Primeape @ Eviolite  
 Ability: Defiant  
-Level: 64   
+Level: 65  
 Impish Nature  
 - Bulk Up  
-- Cross Chop  
+- Drain Punch  
 - Rage Fist  
 - Stone Edge  
 
 Numel @ Eviolite  
 Ability: Simple  
-Level: 65   
-Timid Nature  
+Level: 75   
+Timid Nature   
 - Shell Smash  
 - Flamethrower  
 - Earth Power  
-- Ancient Power
+- Ancient Power  
 
 === TRAINER_TIFFANY ===
 Name: Tiffany
@@ -6309,30 +6328,30 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Typhlosion-Hisui @ Focus Sash  
 Ability: Blaze  
-Level: 63  
-Modest Nature   
+Level: 65  
+Timid Nature   
 - Eruption  
-- Flamethrower  
+- Fire Blast  
 - Hex  
 - Will-O-Wisp  
 
-Salazzle @ Charcoal  
-Ability: Corrosion  
-Level: 65    
-Modest Nature  
+Infernape @ Coba Berry  
+Ability: Iron Fist  
+Level: 65   
+Jolly Nature  
+- Drain Punch  
+- Fire Punch  
 - Fake Out  
-- Flamethrower  
-- Sludge Bomb  
-- Fake Tears  
+- Thunder Punch  
 
 Scovillain @ White Herb  
 Ability: Insomnia  
 Level: 65   
-Timid Nature   
+Timid Nature  
 - Leaf Storm  
 - Overheat  
 - Super Fang  
-- Scary Face    
+- Scary Face      
 
 === TRAINER_MARVIN ===
 Name: Marvin
@@ -6341,20 +6360,20 @@ Pic: Fisherman2
 Gender: Male
 Music: Hg Boy 2
 Battle Type: Doubles /*2*/
-AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
 Jellicent @ Focus Sash  
-Ability: Cursed Body  
-Level: 63   
-Modest Nature   
+Ability: Mind Game 
+Level: 65   
+Modest Nature  
 - Water Spout  
-- Sparkling Aria  
+- Hydro Pump  
 - Hex  
-- Powder Snow 
+- Powder Snow  
 
 Dewgong @ Rindo Berry  
 Ability: Thick Fat  
-Level: 65   
+Level: 65    
 Timid Nature  
 - Fake Out  
 - Scald  
@@ -6364,118 +6383,65 @@ Timid Nature
 Lanturn @ Assault Vest  
 Ability: Illuminate  
 Level: 65  
-Bold Nature  
+Bold Nature    
 - Hydro Pump  
 - Thunder  
 - Ice Beam  
-- Icy Wind    
+- Icy Wind      
 
 === TRAINER_BEN ===
 Name: Ben
 Class: Pokemaniac
 Pic: Pokemaniac2
 Gender: Male
-Music: Male
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
-
-Exploud @ Choice Specs  
-Ability: Scrappy  
-Level: 63   
-Modest Nature   
-- Focus Blast  
-
-Espathra @ Colbur Berry  
-Ability: Speed Boost  
-Level: 63    
-Modest Nature   
-- Lumina Crash  
-- Air Slash  
-
-Glimmora @ Air Balloon  
-Ability: Toxic Debris  
-Level: 63  
-Modest Nature  
-- Acid Spray  
-- Earth Power  
-- Flash Cannon  
-
-Dhelmise @ Red Card  
-Ability: Steelworker  
-Level: 63    
-Modest Nature  
-- Energy Ball  
-- Shadow Ball  
-- Flash Cannon  
-- Metal Sound  
-
-Electrode-Hisui @ Steel Gem  
-Ability: Steelworker  
-Level: 64   
-Timid Nature   
-- Seed Flare
-- Metal Sound
-- Flash Cannon
-
-Illumise @ Choice Scarf  
-Ability: Tinted Lens  
-Level: 65  
-Timid Nature   
-- Bug Buzz  
-
-=== TRAINER_DANNY ===
-Name: Danny
-Class: School Kid
-Pic: School Kid M
-Gender: Male
-Music: Hg Boy 1
+Music: Hg Suspicious 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES 
 
-Basculegion @ Ghost Gem  
-Ability: Adaptability  
-Level: 63   
-Adamant Nature  
-- Shadow Sneak  
-- Aqua Jet  
-- Liquidation  
-- Head Smash 
+Gengar @ Colbur Berry  
+Ability: Levitate  
+Level: 64  
+Timid Nature  
+- Sludge Bomb  
+- Focus Blast  
+- Thunder  
+- Confuse Ray  
 
 Kecleon @ Iapapa Berry  
 Ability: Protean  
-Level: 63   
+Level: 65  
 Impish Nature  
 - Knock Off  
 - Shed Tail  
-- Confuse Ray  
+- Poltergeist  
 - Kinesis  
 
-Chimecho @ Assault Vest  
-Ability: Levitate  
+Reuniclus @ Light Clay  
+Ability: Magic Guard  
 Level: 64  
 Bold Nature  
-- Future Sight  
-- Stored Power  
-- Ominous Wind  
-- Silver Wind  
+- Psychic  
+- Signal Beam  
+- Reflect  
+- Light Screen
 
-Durant @ Focus Sash  
-Ability: Hustle  
-Level: 62  
-Adamant Nature  
-- Leech Life  
-- Iron Head  
-- Stone Edge  
-- Agility  
+Altaria @ Fire Gem  
+Ability: Cotton Down  
+Level: 64  
+Rash Nature  
+- Bleakwind Storm  
+- Fire Blast  
+- Dragon Rush  
+- Tailwind  
 
-Jumpluff @ Flying Gem  
+Grimmsnarl @ Black Glasses  
 Ability: Prankster  
-Level: 62   
-Lonely Nature  
-- Acrobatics  
-- Chloroblast  
-- Memento  
-- Spore  
+Level: 64  
+Adamant Nature  
+- Charm  
+- Captivate  
+- Play Rough  
+- Jaw Lock  
 
 Bibarel @ Weakness Policy  
 Ability: Simple  
@@ -6486,41 +6452,104 @@ Adamant Nature
 - Amnesia  
 - Bulk Up  
 
+=== TRAINER_DANNY ===
+Name: Danny
+Class: Cooltrainer
+Pic: Cooltrainer M2
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES 
+
+Vikavolt @ Aguav Berry  
+Ability: Speed Boost  
+Level: 65   
+Calm Nature   
+- Thunderbolt  
+- Bug Buzz  
+- Hyper Beam  
+- Sticky Web  
+
+Garchomp @ Yache Berry  
+Ability: Amphibian
+Level: 64   
+Jolly Nature  
+- Liquidation  
+- Earthquake  
+- Poison Jab  
+- Swords Dance  
+
+Calyrex @ Focus Sash  
+Ability: Unnerve  
+Level: 65  
+Timid Nature   
+- Leaf Storm  
+- Future Sight  
+- Substitute  
+- Baton Pass 
+
+Ceruledge @ Scope Lens  
+Ability: Super Luck  
+Level: 64    
+Adamant Nature  
+- Blaze Kick  
+- Shadow Claw  
+- Shadow Sneak  
+- Swords Dance   
+
+Tauros-Paldea-Combat @ Power Herb  
+Ability: Intimidate  
+Level: 65   
+Impish Nature  
+- Skull Bash  
+- Body Press  
+- Throat Chop  
+- Rock Slide  
+
+Muk @ Black Sludge  
+Ability: Stench  
+Level: 65  
+Impish Nature  
+- Gunk Shot  
+- Fire Punch  
+- Ice Punch  
+- Scary Face  
+
 === TRAINER_LOIS ===
 Name: Lois
 Class: Cooltrainer
-Pic: Cooltrainer F
+Pic: Cooltrainer F2
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
-Hitmonchan @ Punching Glove  
-Ability: Iron Fist  
-Level: 61   
-Adamant Nature  
-- Drain Punch  
-- Mach Punch  
-- Ice Punch  
-- Thunder Punch  
+Seadra @ Power Herb  
+Ability: Sniper  
+Level: 65  
+Timid Nature   
+- Snipe Shot  
+- Blizzard  
+- Meteor Beam  
+- Electro Shot  
 
-Froslass @ Wide Lens  
-Ability: Trace  
-Level: 61  
-Naive Nature  
-- Ice Fang  
-- Hex  
-- Will-O-Wisp  
-- Destiny Bond 
+Gliscor @ Yache Berry  
+Ability: Hyper Cutter  
+Level: 64    
+Jolly Nature  
+- Swords Dance  
+- Dual Wingbeat  
+- Earthquake  
+- Crabhammer  
 
 Arbok @ Focus Sash  
-Ability: Intimidate  
-Level: 65   
+Ability: Unnerve  
+Level: 65  
 Jolly Nature  
 - Dragon Dance  
 - Poison Tail  
 - Stomping Tantrum  
-- Sucker Punch  
+- Ice Fang    
 
 === TRAINER_RAYMOND ===
 Name: Raymond
@@ -6531,49 +6560,59 @@ Music: Hg Boy 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
-Perrserker @ Assault Vest  
-Ability: Steely Spirit  
-Level: 61  
-Brave Nature  
-- Bullet Punch  
-- Payback  
-- Thunder  
-- Metal Burst  
+Leavanny @ Faulty Shield  
+Ability: Swarm  
+Level: 65   
+Jolly Nature  
+- Sticky Web  
+- Seed Bomb  
+- Leech Life  
+- Triple Axel  
 
 Golem @ Blunder Policy  
 Ability: Sturdy  
-Level: 62  
+Level: 65   
 Jolly Nature  
 - Stone Edge  
 - Stomping Tantrum  
 - Stealth Rock  
 - Explosion  
 
-Simisage @ Grass Gem  
-Ability: Overgrow  
-Level: 62  
-Naive Nature  
-- Leaf Storm  
-- Acrobatics  
-- Rock Slide  
-- Seed Bomb  
+Orthworm @ Sitrus Berry  
+Ability: Earth Eater  
+Level: 64  
+Jolly Nature  
+- Shed Tail  
+- Body Press  
+- Iron Head  
+- Rock Tomb  
+
+Throh @ Flame Orb  
+Ability: Guts  
+Level: 65  
+Adamant Nature  
+- Circle Throw  
+- Throat Chop  
+- Poison Jab  
+- Substitute  
 
 Pyroar @ Wise Glasses  
 Ability: Unnerve  
-Level: 62   
-Timid Nature    
-- Flamethrower  
+Level: 65   
+Modest Nature   
+- Torch Song  
 - Tri Attack  
 - Infernal Parade  
-- Burning Bulwark
+- Burning Bulwark    
 
-Seadra @ Eviolite  
-Ability: Sniper  
-Level: 65  
-Timid Nature  
-- Octazooka  
-- Blizzard  
-- Substitute  
+Vespiquen @ Rock Gem  
+Ability: Unnerve  
+Level: 64  
+Timid Nature   
+- Signal Beam  
+- Power Gem  
+- Agility  
+- Destiny Bond
 
 === TRAINER_OTIS ===
 Name: Otis
@@ -6584,50 +6623,59 @@ Music: Hg Boy 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
-Torkoal @ Focus Sash  
+Torkoal @ Assault Vest  
 Ability: Drought  
-Level: 63    
-Sassy Nature  
-- Stealth Rock  
-- Stone Edge  
-- Magma Storm  
+Level: 64   
+Modest Nature   
+- Body Press  
+- Earth Power  
+- Fire Blast  
 - Solar Beam  
-
-Umbreon @ Iapapa Berry  
-Ability: Synchronize  
-Level: 65  
-Jolly Nature  
-- Growth  
-- Power Trip  
-- Cosmic Power  
-- Moonlight  
-
-Seismitoad @ Rindo Berry  
-Ability: Poison Touch  
-Level: 64  
-Hasty Nature  
-- Earthquake  
-- Weather Ball  
-- Drain Punch  
-- Sludge Bomb  
 
 Sawsbuck @ Life Orb  
 Ability: Chlorophyll  
-Level: 64  
+Level: 63   
 Adamant Nature  
 - Solar Blade  
 - Double-Edge  
-- Wild Charge  
+- Jump Kick  
 - High Horsepower  
 
-Charizard @ Charti Berry  
+Umbreon @ Enigma Berry  
+Ability: Nocturnal 
+Level: 65    
+Relaxed Nature  
+- Growth  
+- Power Trip  
+- Moonblast  
+- Moonlight  
+
+Charmeleon @ Choice Scarf  
 Ability: Solar Power  
+Level: 65  
+Timid Nature  
+- Fiery Dance  
+- Solar Beam  
+- Ancient Power  
+- Flamethrower  
+
+Seismitoad @ Expert Belt  
+Ability: Water Absorb  
 Level: 64  
-Timid Nature   
-- Tailwind  
-- Heat Wave  
-- Air Slash  
-- Scorching Sands  
+Timid Nature    
+- Earth Power  
+- Weather Ball  
+- Ice Beam  
+- Sludge Bomb  
+
+Solrock @ Blunder Policy  
+Ability: Levitate  
+Level: 65  
+Adamant Nature  
+- Stone Edge  
+- Sacred Fire  
+- Cosmic Power  
+- Morning Sun    
 
 === TRAINER_BURT ===
 Name: Burt
@@ -6638,59 +6686,59 @@ Music: Hg Boy 2
 Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
-Toucannon @ Assault Vest  
-Ability: Skill Link  
-Level: 64   
-Brave Nature  
-- Beak Blast  
-- Overheat  
-- Rock Blast  
-- Bullet Seed  
+Typhlosion @ Focus Sash  
+Ability: Flash Fire  
+Level: 64  
+Naive Nature  
+- Searing Shot  
+- Extrasensory  
+- Endeavor  
+- Reversal  
 
-Spiritomb @ Flame Orb  
-Ability: Flare Boost  
+Ursaluna @ Passho Berry  
+Ability: Bulletproof  
 Level: 63   
-Quiet Nature  
-- Astonish  
-- Hex  
-- Icy Wind  
-- Psychic  
+Careful Nature  
+- Thrash  
+- High Horsepower  
+- Throat Chop  
+- Helping Hand  
 
-Ninetales @ Rocky Helmet  
-Ability: Serene Grace  
-Level: 63   
-Hasty Nature  
-- Sacred Fire  
-- Fire Spin  
-- Scorching Sands  
-- Confuse Ray  
-
-Sinistcha @ Miracle Seed  
-Ability: Hospitality  
-Level: 62   
-Modest Nature   
-- Matcha Gotcha  
-- Foul Play  
-- Scald  
-- Memento  
-
-Cyclizar @ Flame Orb  
-Ability: Unburden  
-Level: 63   
-Naughty Nature  
-- Fling  
-- Facade  
-- Acrobatics  
-- Dark Pulse  
-
-Chandelure @ Spell Tag  
-Ability: Shadow Tag  
-Level: 62    
+Ninetales @ Fire Gem  
+Ability: Flash Fire  
+Level: 64  
 Timid Nature  
-- Infernal Parade  
-- Heat Wave  
+- Searing Shot  
+- Charm  
+- Energy Ball  
+- Hypnosis  
+
+Baxcalibur @ Maranga Berry  
+Ability: Thermal Exchange  
+Level: 63   
+Jolly Nature  
+- Ice Fang  
+- Facade  
+- Iron Head  
+- Crunch 
+
+Chandelure @ Wise Glasses  
+Ability: Shadow Tag  
+Level: 65  
+Timid Nature  
+- Hex  
+- Searing Shot  
 - Night Shade  
 - Protect  
+
+Rampardos @ Assault Vest  
+Ability: Quick Feet  
+Level: 65   
+Jolly Nature  
+- Rock Slide  
+- Facade  
+- Stomping Tantrum  
+- Zen Headbutt   
 
 === TRAINER_AARON ===
 Name: Aaron
@@ -6698,65 +6746,69 @@ Class: Cooltrainer
 Pic: Cooltrainer M2
 Gender: Male
 Music: Hg Boy 2
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
-Spinda @ Focus Sash  
-Ability: Dancer  
-Level: 64    
-Timid Nature  
-- Fake Out  
-- Revelation Dance  
-- Teeter Dance  
-
-Ludicolo @ Rocky Helmet  
-Ability: Dancer  
-Level: 62   
-Sassy Nature  
-- Petal Dance  
-- Surf  
-- Teeter Dance  
-- Ice Beam  
-
-Oricorio @ Lum Berry  
-Ability: Dancer  
-Level: 63    
-Naive Nature  
-- Fiery Dance  
-- Quiver Dance  
-- Air Slash  
-- Alluring Voice 
-
-Bellossom @ Choice Scarf  
-Ability: Tangled Feet  
-Level: 64  
+Deoxys-Defense @ Weakness Policy  
+Ability: Filter  
+Level: 65  
 Timid Nature   
-- Petal Dance  
+- Psychic  
+- Dazzling Gleam  
+- Double Team  
+- Baton Pass  
 
-Quaquaval @ Mystic Water  
-Ability: Dancer  
-Level: 61   
+Carracosta @ Rindo Berry  
+Ability: Solid Rock  
+Level: 64    
+Adamant Nature  
+- Liquidation  
+- Ice Punch  
+- Defense Curl  
+- Rollout  
+
+Oricorio-Sensu @ Salac Berry  
+Ability: Serene Grace  
+Level: 63  
+Modest Nature  
+- Ominous Wind  
+- Fiery Dance  
+- Air Slash  
+- Quiver Dance  
+
+Furret @ Normal Gem  
+Ability: Unburden  
+Level: 65  
+Adamant Nature  
+- Body Slam  
+- Knock Off  
+- Double Team  
+- Baton Pass  
+
+Meganium @ Leftovers  
+Ability: Filter  
+Level: 64  
+Bold Nature  
+- Leech Seed  
+- Giga Drain  
+- Ancient Power  
+- Substitute  
+
+Minior @ Liechi Berry  
+Ability: Shields Down  
+Level: 64   
 Jolly Nature  
-- Aqua Step  
-- Victory Dance  
-- Low Sweep  
-- Detect  
-
-Oricorio-Pom-Pom @ Blunder Policy  
-Ability: Dancer  
-Level: 62  
-Modest Nature   
-- Revelation Dance  
-- Hurricane  
-- Feather Dance  
-- Instruct  
+- Acrobatics  
+- Rock Slide  
+- Earthquake  
+- Shell Smash    
 
 === TRAINER_HANK ===
 Name: Hank
 Class: Pokemaniac
 Pic: Pokemaniac2
 Gender: Male
-Music: Male
+Music: Hg Suspicious 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -6769,32 +6821,41 @@ Jolly Nature
 - Hammer Arm  
 - Endeavor  
 
-Decidueye @ Grassy Seed  
-Ability: Overgrow  
-Level: 63   
-Naughty Nature  
-- Tailwind  
-- Acrobatics  
-- Leaf Storm  
-- Spirit Shackle 
+Morpeko @ Life Orb  
+Ability: Hunger Switch  
+Level: 65  
+Jolly Nature  
+- Aura Wheel  
+- Seed Bomb  
+- Ice Fang  
+- Obstruct 
 
 Tyrantrum @ Leftovers  
 Ability: Sturdy  
-Level: 62  
+Level: 63   
 Adamant Nature  
 - Head Smash  
 - Psychic Fangs  
 - Ice Fang  
-- Accelerock  
+- Fire Fang  
+
+Magmortar @ Grassy Seed  
+Ability: Mega Launcher  
+Level: 64  
+Calm Nature  
+- Fire Blast  
+- Terrain Pulse  
+- Dragon Pulse  
+- Flame Charge  
 
 Drapion @ Assault Vest  
 Ability: Sniper  
-Level: 61   
-Jolly Nature  
-- Leech Life  
+Level: 63   
+Adamant Nature  
+- Crush Claw  
 - Night Slash  
 - Cross Poison  
-- Snap Trap  
+- Snap Trap     
 
 === TRAINER_REX ===
 Name: Rex
@@ -6807,8 +6868,8 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Weezing-Galar @ Assault Vest  
 Ability: Misty Surge  
-Level: 63    
-Calm Nature    
+Level: 63  
+Calm Nature   
 - Strange Steam  
 - Acid Spray  
 - Flamethrower  
@@ -6816,39 +6877,39 @@ Calm Nature
 
 Emboar @ Misty Seed  
 Ability: Blaze  
-Level: 63    
-Jolly Nature  
+Level: 65   
+Impish Nature  
 - Raging Fury  
+- Stone Edge  
 - Low Kick  
-- Earthquake  
-- Rock Slide  
+- Bulk Up  
 
-Escavalier @ Silver Powder  
+Escavalier @ Occa Berry  
 Ability: Swarm  
-Level: 63   
-Adamant Nature  
+Level: 63  
+Brave Nature  
 - Lunge  
 - Skitter Smack  
-- Meteor Mash  
+- Steel Roller  
 - Metal Burst  
+
+Dragapult @ Power Herb  
+Ability: Clear Body  
+Level: 63  
+Naive Nature  
+- Nature Power  
+- Phantom Force  
+- Iron Tail  
+- Curse  
 
 Tatsugiri @ Water Gem  
 Ability: Multiscale  
-Level: 62  
-Timid Nature   
+Level: 64    
+Timid Nature    
 - Mist Ball  
 - Chilling Water  
 - Counter  
 - Mirror Coat  
-
-Corsola-Galar @ Eviolite  
-Ability: Cursed Body  
-Level: 64  
-Bold Nature   
-- Night Shade  
-- Nature Power  
-- Strength Sap  
-- Whirlpool
 
 === TRAINER_ALLAN ===
 Name: Allan
@@ -6861,43 +6922,53 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Indeedee @ Focus Sash  
 Ability: Psychic Surge  
-Level: 61  
-Tera Type: Psychic  
+Level: 63   
 Quiet Nature  
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe  
+IVs: 0 Spe  
 - Expanding Force  
-- Dazzling Gleam  
+- Sing  
 - Mystical Fire  
 - Trick Room  
 
 Spiritomb @ Psychic Seed  
 Ability: Dark Aura  
-Level: 63  
+Level: 65   
 Relaxed Nature  
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe   
+IVs: 0 Spe  
 - Dark Pulse  
 - Ember  
 - Trick Room  
-- Dazzling Gleam  
+- Moonblast  
+
+Toucannon @ Room Service  
+Ability: Skill Link  
+Level: 63  
+Brave Nature  
+IVs: 0 Spe  
+- Acrobatics  
+- Bullet Seed  
+- Rock Blast  
+- Overheat  
 
 Porygon2 @ Eviolite  
 Ability: Download  
-Level: 62   
+Level: 64  
 Quiet Nature  
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe   
+IVs: 0 Spe  
 - Charge Beam  
 - Ice Beam  
-- Recover  
+- Psybeam  
 - Trick Room  
 
-Feraligatr @ Room Service  
-Ability: Torrent  
-Level: 63  
-Adamant Nature    
-- Waterfall  
-- Avalanche  
-- Trailblaze  
-- Jet Punch  
+Huntail @ Water Gem  
+Ability: Sturdy  
+Level: 65  
+Brave Nature  
+IVs: 0 Spe  
+- Fishious Rend  
+- Psychic Fangs  
+- Ice Fang  
+- Dragon Tail    
 
 === TRAINER_TOM ===
 Name: Tom
@@ -6908,63 +6979,61 @@ Music: Hg Suspicious 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
-Pincurchin @ Shuca Berry  
+Pincurchin @ Water Gem  
 Ability: Electric Surge  
-Level: 64   
+Level: 65   
 Modest Nature   
 - Spikes  
 - Toxic Spikes  
-- Thunderbolt  
-- Surf  
+- Discharge  
+- Hydro Pump  
 
 Seaking @ Ice Gem  
 Ability: Lightning Rod  
-Level: 64   
+Level: 64  
 Naive Nature  
 - Hydro Pump  
 - Blizzard  
 - Megahorn  
 - Icy Wind  
 
-Ampharos @ Weakness Policy  
-Ability: Galvanize  
-Level: 62   
-Naive Nature  
-IVs: 31 HP / 30 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Tri Attack  
-- Hidden Power Ice
-- Trailblaze  
-- Substitute  
+Mightyena @ Flame Orb  
+Ability: Quick Feet  
+Level: 65  
+Jolly Nature  
+- Crunch  
+- Thunder Fang  
+- Play Rough  
+- Super Fang 
 
 Gallade @ Electric Seed  
 Ability: Sharpness  
-Level: 63  
-Tera Type: Psychic  
+Level: 63   
 Jolly Nature  
 - Psyblade  
 - Sacred Sword  
 - Kowtow Cleave  
-- Bitter Blade 
+- Bitter Blade  
 
-Rapidash @ Life Orb  
+Rapidash @ Shell Bell  
 Ability: Reckless  
-Level: 64  
+Level: 64   
 Jolly Nature  
 - Flare Blitz  
 - Wild Charge  
-- Triple Axel  
-- Swords Dance  
+- High Horsepower  
+- Swords Dance   
 
 === TRAINER_SAM ===
 Name: Sam
 Class: Cooltrainer
-Pic: Cooltrainer F
+Pic: Cooltrainer F2
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
-Honchkrow @ Dark Gem  
+Honchkrow @ Yache Berry  
 Ability: Prankster  
 Level: 62   
 Adamant Nature  
@@ -6976,7 +7045,7 @@ Adamant Nature
 Dugtrio @ Ground Gem  
 Ability: Arena Trap  
 Level: 63   
-Adamant Nature  
+Jolly Nature  
 - Earthquake  
 - Stone Edge  
 - Poison Jab  
@@ -6993,8 +7062,9 @@ Careful Nature
 
 Grafaiai @ Throat Spray  
 Ability: Unburden  
-Level: 63  
+Level: 65  
 Modest Nature  
+IVs: 30 HP / 30 Atk / 31 Def / 30 SpA / 30 SpD / 30 Spe  
 - Hyper Voice  
 - Alluring Voice  
 - Snarl  
@@ -7009,42 +7079,41 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
-Pelipper @ Flying Gem  
+Pelipper @ Water Gem  
 Ability: Gale Wings  
-Level: 64  
-Modest Nature   
+Level: 65  
+Rash Nature  
 - Tailwind  
-- Hurricane  
-- Air Slash  
-- Feather Dance  
+- Aeroblast  
+- Flip Turn  
+- Knock Off  
 
 Shiftry @ King's Rock  
 Ability: Wind Rider  
-Level: 64  
-Tera Type: Grass  
+Level: 64   
 Adamant Nature  
 - Pursuit  
 - Bullet Seed  
 - Sucker Punch  
-- Fling 
+- Fling  
 
-Gengar @ Focus Sash  
-Ability: Levitate  
-Level: 62    
+Bruxish @ Colbur Berry  
+Ability: Strong Jaw  
+Level: 63   
 Adamant Nature  
-- Swords Dance  
-- Gunk Shot  
-- Poltergeist  
-- Dynamic Punch 
+- Psychic Fangs  
+- Soak  
+- Light Screen  
+- Reflect  
 
 Camerupt @ Absorb Bulb  
 Ability: Solid Rock  
-Level: 63    
-Timid Nature   
-- Fire Blast  
-- Earth Power  
+Level: 65  
+Timid Nature  
+- Magma Storm  
+- Iron Defense  
 - Ancient Power  
-- Amnesia  
+- Amnesia   
 
 === TRAINER_GRUNT_37 ===
 Name: Grunt /* Rocket Hideout #1*/
@@ -7056,50 +7125,59 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Tauros @ Life Orb  
-Ability: Sheer Force  
-Level: 61   
+Raticate @ Flame Orb  
+Ability: Guts  
+Level: 62   
 Adamant Nature  
-- Body Slam  
-- Throat Chop  
-- Close Combat  
-- Scary Face  
+- Extreme Speed  
+- Sucker Punch  
+- Crunch  
+- Hyper Fang  
 
 Corsola @ Faulty Shield  
 Ability: Hustle  
-Level: 64   
+Level: 65   
 Adamant Nature  
 - Liquidation  
-- Stomping Tantrum  
+- Rock Tomb  
 - Mirror Coat  
 - Strength Sap  
 
-Exeggutor @ Quick Claw  
-Ability: Harvest  
-Level: 62   
-Quiet Nature   
+Wyrdeer @ Leftovers  
+Ability: Intimidate  
+Level: 62  
+Adamant Nature  
+- Present  
+- Psyshield Bash  
+- Earthquake  
+- Roar  
+
+Exeggutor @ Faulty Shield  
+Ability: Magic Bounce  
+Level: 62  
+Modest Nature   
 - Energy Ball  
 - Psychic  
 - Ancient Power  
 - Hypnosis  
 
-Quagsire @ Bright Powder  
-Ability: Water Absorb  
-Level: 63  
-Calm Nature   
-- Muddy Water  
-- Mud Bomb  
-- Focus Blast  
-- Yawn  
-
-Swellow @ Choice Specs  
+Swellow @ Choice Scarf  
 Ability: Scrappy  
-Level: 62  
-Timid Nature    
+Level: 63  
+Modest Nature  
 - Hyper Voice  
 - Aeroblast  
 - Heat Wave  
 - Air Slash  
+
+Arcanine-Hisui @ Choice Scarf  
+Ability: Intimidate  
+Level: 62  
+Jolly Nature  
+- Fire Fang  
+- Wild Charge  
+- Rock Slide  
+- Retaliate   
 
 === TRAINER_GRUNT_38 ===
 Name: Grunt /* Rocket Hideout #2*/
@@ -7111,19 +7189,19 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Sableye @ Iapapa Berry  
-Ability: Prankster  
-Level: 62  
-Careful Nature  
-- Taunt  
-- Confuse Ray  
-- Screech  
-- Knock Off  
+Oricorio-Pa'u @ Focus Sash  
+Ability: Dazzling  
+Level: 64  
+Timid Nature  
+- Ominous Wind  
+- Air Slash  
+- Quiver Dance  
+- Baton Pass  
 
 Dodrio @ Berserk Gene  
 Ability: Tangled Feet  
-Level: 61   
-Timid Nature  
+Level: 61  
+Jolly Nature  
 - Thrash  
 - Low Kick  
 - Thief  
@@ -7138,10 +7216,11 @@ Jolly Nature
 - Focus Punch  
 - Substitute  
 
-Rhyperior @ Enigma Berry  
+Rhyperior @ Assault Vest  
 Ability: Solid Rock  
-Level: 61   
-Adamant Nature  
+Level: 62  
+Sassy Nature  
+IVs: 0 Spe  
 - Rock Blast  
 - Stomping Tantrum  
 - Avalanche  
@@ -7149,12 +7228,12 @@ Adamant Nature
 
 Eelektrik @ Eviolite  
 Ability: Levitate  
-Level: 64  
-Sassy Nature  
+Level: 65  
+Adamant Nature  
 - Coil  
-- Zap Cannon  
-- Knock Off  
-- Lunge  
+- Thunder Punch  
+- Liquidation  
+- Leech Life    
 
 === TRAINER_GRUNT_17 ===
 Name: Grunt /* Rocket Hideout #3*/
@@ -7166,32 +7245,40 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Grumpig @ Bright Powder  
-Ability: Thick Fat  
+Cherrim @ Bright Powder  
+Ability: Flower Block  
 Level: 63   
-Modest Nature  
-- Psychic  
-- Dazzling Gleam  
+Modest Nature   
+- Leech Seed  
+- Leaf Storm  
+- Overheat  
 - Calm Mind  
-- Thunder Wave  
 
-Onix @ Salac Berry  
+Onix @ Covert Cloak  
 Ability: Sturdy  
-Level: 64   
+Level: 65  
 Jolly Nature  
 - Stone Edge  
 - Body Press  
-- Payback  
+- Earthquake  
 - Explosion  
 
 Goodra @ Toxic Orb  
 Ability: Poison Heal  
-Level: 61    
+Level: 62   
 Relaxed Nature  
 - Shelter  
 - Body Press  
 - Iron Tail  
 - Dragon Breath  
+
+Snorunt @ White Herb  
+Ability: Moody  
+Adamant Nature  
+- Protect  
+- Defense Curl  
+- Ice Ball  
+- Rollout   
 
 === TRAINER_GRUNT_18 ===
 Name: Grunt /* Rocket Hideout #4*/
@@ -7203,27 +7290,25 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Arcanine @ Faulty Shield  
-Ability: Intimidate  
-Level: 61  
-Tera Type: Fire  
-Hasty Nature  
-IVs: 30 HP / 31 Atk / 31 Def / 30 SpA / 31 SpD / 31 Spe
-- Raging Fury  
-- Outrage  
-- Hidden Power Grass
-- Morning Sun  
-
 Magcargo @ Focus Band  
 Ability: Gooey  
 Level: 62  
-Modest Nature   
+Modest Nature  
 - Magma Storm  
 - Ancient Power  
 - Mud-Slap  
-- Recover  
+- Recover   
 
-=== TRAINER_GRUNT_39 ===
+Poliwrath @ King's Rock  
+Ability: Iron Fist  
+Level: 63   
+Adamant Nature  
+- Aqua Step  
+- Substitute  
+- Focus Punch  
+- Hypnosis  
+
+=== TRAINER_GRUNT_66 ===
 Name: Grunt /* Rocket Hideout #5*/
 Class: Team Rocket
 Pic: Rocket Grunt F
@@ -7233,60 +7318,90 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Aegislash @ Choice Specs  
-Ability: Stance Change  
-Level: 60   
-Modest Nature  
-- Shadow Ball  
-- Flash Cannon  
-
-Bewear @ Faulty Shield  
-Ability: Fluffy  
-Level: 61   
-Adamant Nature  
-- Power-Up Punch  
-- Flail  
-- Payback  
-- Drain Punch 
-
 Chatot @ Choice Scarf  
 Ability: Adaptability  
-Level: 64   
-Timid Nature   
-- Relic Song  
+Level: 62   
+Timid Nature  
+- Hyper Voice  
 - Chatter  
 - Dark Pulse  
 - Parting Shot  
 
+Dragalge @ Quick Claw  
+Ability: Poison Point  
+Level: 61  
+Quiet Nature  
+- Flip Turn  
+- Toxic Spikes  
+- Acid Spray  
+- Ice Beam  
+
+Omastar @ Bright Powder  
+Ability: Weak Armor  
+Level: 63  
+Adamant Nature  
+- Rock Slide  
+- Waterfall  
+- Knock Off  
+- Amnesia  
+
 Victreebel @ Dark Gem  
 Ability: Arena Trap  
-Level: 62    
-Adamant Nature  
+Level: 62   
+Rash Nature  
 - Sucker Punch  
-- Power Whip  
-- Gunk Shot  
-- Stun Spore
+- Venoshock  
+- Leaf Tornado  
+- Stun Spore  
 
 Linoone @ Iapapa Berry  
 Ability: Gluttony  
-Level: 63    
+Level: 63  
 Adamant Nature  
 - Belly Drum  
-- Thunder Wave  
+- Stomping Tantrum  
 - Extreme Speed  
 - Throat Chop  
 
-Dragonair @ Eviolite  
-Ability: Shed Skin  
+=== TRAINER_GRUNT_67 ===
+Name: Grunt /* Rocket Hideout #6*/
+Class: Team Rocket
+Pic: Rocket Grunt F
+Gender: Male
+Music: Rocket
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
+Starting Status: Spikes Player L1
+
+Annihilape @ Faulty Shield  
+Ability: Inner Focus  
+Level: 61   
+Adamant Nature  
+- Power-Up Punch  
+- Rage Fist  
+- Facade  
+- Rock Tomb  
+
+Unfezant @ Scope Lens  
+Ability: Super Luck  
 Level: 63    
-Relaxed Nature  
-- Dragon Tail  
-- Thunderbolt  
-- Ice Beam  
-- Extreme Speed  
+Adamant Nature  
+- Slash  
+- Aqua Cutter  
+- Blaze Kick  
+- U-turn  
+
+Copperajah @ Choice Band  
+Ability: Sheer Force  
+Level: 62  
+Adamant Nature  
+- Iron Head  
+- Play Rough  
+- Rock Slide  
+- Body Slam  
 
 === TRAINER_GRUNT_13 ===
-Name: Grunt /* Rocket Hideout #6*/
+Name: Grunt /* Rocket Hideout #8*/
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -7303,6 +7418,15 @@ Naive Nature
 - U-turn  
 - Super Fang  
 - Thunder  
+
+Shuckle @ Iapapa Berry  
+Ability: Gluttony  
+Level: 65  
+Adamant Nature  
+- Octolock  
+- Protect  
+- Sand Tomb  
+- Leech Life
 
 Eldegoss @ Focus Band  
 Ability: Cotton Down  
@@ -7331,8 +7455,72 @@ Brave Nature
 - Foul Play  
 - Bounce  
 
-=== TRAINER_GRUNT_40 ===
+Darmanitan @ Faulty Shield  
+Ability: Zen Mode  
+Level: 65  
+Modest Nature  
+- Psychic  
+- Fire Blast  
+- Scary Face  
+- Haze
+
+=== TRAINER_GRUNT_39 ===
 Name: Grunt /* Rocket Hideout #7*/
+Class: Team Rocket
+Pic: Rocket Grunt F
+Gender: Male
+Music: Rocket
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
+Starting Status: Spikes Player L1
+
+Manectric @ Life Orb  
+Ability: Fiery Demeanour  
+Level: 64   
+Timid Nature   
+- Thunder  
+- Fire Blast  
+- Volt Switch  
+- Magnet Rise  
+
+Lurantis @ Quick Claw  
+Ability: Contrary  
+Level: 63  
+Brave Nature  
+- Leaf Storm  
+- Superpower  
+- Spore  
+- Sticky Web  
+
+Typhlosion-Hisui @ Bright Powder  
+Ability: Technician  
+Level: 63  
+Rash Nature  
+- Incinerate  
+- Ominous Wind  
+- Confuse Ray  
+- Bulldoze  
+
+Clawitzer @ Assault Vest  
+Ability: Sniper  
+Level: 62  
+Timid Nature  
+- Snipe Shot  
+- Blizzard  
+- Focus Blast  
+- Armor Cannon  
+
+Klawf @ Faulty Shield  
+Ability: Anger Shell  
+Level: 64  
+Jolly Nature  
+- Rock Slide  
+- Leech Life  
+- Sand Tomb  
+- Swords Dance    
+
+=== TRAINER_GRUNT_40 ===
+Name: Grunt /* Rocket Hideout #9*/
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -7344,6 +7532,7 @@ Starting Status: Spikes Player L1
 Togepi @ Eviolite  
 Ability: Hustle   
 Adamant Nature  
+Level: 100
 - Present  
 - Rock Smash  
 - Lick  
@@ -7351,7 +7540,7 @@ Adamant Nature
 
 Muk-Alola @ Shuca Berry  
 Ability: Poison Touch  
-Level: 64   
+Level: 62   
 Relaxed Nature  
 - Explosion  
 - Pursuit  
@@ -7367,14 +7556,14 @@ Adamant Nature
 - Zen Headbutt  
 - Head Smash  
 
-Carnivine @ Quick Claw  
-Ability: Levitate  
-Level: 61   
-Adamant Nature  
-- Snap Trap  
-- Knock Off  
-- Sleep Powder  
-- Leaf Blade  
+Sneasel-Hisui @ Eject Pack  
+Ability: Inner Focus  
+Level: 65   
+Jolly Nature  
+- Close Combat  
+- Dire Claw  
+- Thunder Punch  
+- Pursuit
 
 Electrode @ Bug Gem  
 Ability: Static  
@@ -7382,119 +7571,9 @@ Level: 64
 Adamant Nature  
 - Volt Switch  
 - U-turn
+- Explosion
 
 === TRAINER_GRUNT_41 ===
-Name: Grunt /* Rocket Hideout #8*/
-Class: Team Rocket
-Pic: Rocket Grunt M
-Gender: Male
-Music: Rocket
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
-Starting Status: Spikes Player L1
-
-Starmie @ Wise Glasses  
-Ability: Illuminate  
-Level: 63    
-Timid Nature    
-- Hydro Cannon  
-- Psychic  
-- Blizzard  
-- Thunder  
-
-Ariados @ Focus Sash  
-Ability: Sniper  
-Level: 64    
-Adamant Nature  
-- Megahorn  
-- Gunk Shot  
-- Sucker Punch  
-- Infestation  
-
-Noivern @ Dragon Fang  
-Ability: Infiltrator  
-Level: 63    
-Timid Nature  
-- Air Slash  
-- Dragon Breath  
-- Super Fang  
-- Taunt  
-
-Magnezone @ Focus Band  
-Ability: Magnet Pull  
-Level: 64  
-Naive Nature  
-- Body Press  
-- Thunderbolt  
-- Flash Cannon  
-- Explosion  
-
-Togekiss @ Throat Spray  
-Ability: Sheer Force  
-Level: 62  
-Modest Nature    
-- Alluring Voice  
-- Freezing Glare  
-- Double Team  
-- Roost  
-
-=== TRAINER_GRUNT_42 ===
-Name: Grunt /* Rocket Hideout #9*/
-Class: Team Rocket
-Pic: Rocket Grunt F
-Gender: Male
-Music: Rocket
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
-Starting Status: Spikes Player L1
-
-Avalugg-Hisui @ Covert Cloak  
-Ability: Sturdy  
-Level: 61   
-Adamant Nature  
-- Avalanche  
-- Stomping Tantrum  
-- Body Press  
-- Mirror Coat  
-
-Slowking-Galar @ Faulty Shield 
-Ability: Own Tempo  
-Level: 62   
-Quiet Nature  
-- Psyshock  
-- Poison Jab  
-- Drain Punch  
-- Tickle  
-
-Hitmonlee @ White Herb  
-Ability: Unburden  
-Level: 60   
-Adamant Nature  
-- Close Combat  
-- Headlong Rush  
-- Knock Off  
-- Stone Edge  
-
-Jolteon @ Bright Powder  
-Ability: Teravolt  
-Level: 61   
-Timid Nature  
-IVs: 31 HP / 30 Atk / 30 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunderbolt  
-- Hidden Power Ice
-- Substitute  
-- Baton Pass  
-
-Tyrantrum @ King's Rock  
-Ability: Sturdy  
-Level: 61   
-Adamant Nature  
-- Rock Blast  
-- Scale Shot  
-- Ice Fang  
-- Rock Polish  
-
-=== TRAINER_GRUNT_43 ===
 Name: Grunt /* Rocket Hideout #10*/
 Class: Team Rocket
 Pic: Rocket Grunt M
@@ -7504,86 +7583,117 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Haxorus @ Faulty Shield  
-Ability: Sharpness  
-Level: 61  
+Aerodactyl @ Hard Stone  
+Ability: Rock Head  
+Level: 62   
+Jolly Nature  
+- Roar  
+- Embargo  
+- Rock Tomb  
+- Double-Edge   
+
+Ariados @ Quick Claw  
+Ability: Sniper  
+Level: 61   
 Adamant Nature  
-- Dragon Claw  
-- Bitter Blade  
-- Dire Claw  
-- Metal Claw  
+- Megahorn  
+- Gunk Shot  
+- Knock Off  
+- Infestation  
 
-Pachirisu @ Air Balloon  
-Ability: Prankster  
-Level: 64    
-Calm Nature   
-- Swagger  
-- Thunder Wave  
-- Volt Switch  
-- Super Fang  
-
-Steelix @ Red Card  
-Ability: Sturdy  
-Level: 61  
+Abomasnow @ Faulty Shield  
+Ability: Thick Fat  
+Level: 65   
 Brave Nature  
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe  
-- Spin Out  
-- Gyro Ball  
-- Metal Burst  
-- Dragon Tail
+- Avalanche  
+- Giga Drain  
+- Ingrain  
+- Snap Trap 
 
-Cryogonal @ Ice Gem  
+Hydreigon @ Faulty Shield  
 Ability: Levitate  
+Level: 63   
+Timid Nature   
+- Fickle Beam  
+- Flash Cannon  
+- Fire Spin  
+- Nasty Plot  
+
+Sylveon @ Throat Spray  
+Ability: Pixilate  
+Level: 61    
+Bold Nature  
+- Relic Song  
+- Stored Power  
+- Double Team  
+- Moonlight 
+
+Magnezone @ Focus Band  
+Ability: Magnet Pull  
 Level: 62  
-Hasty Nature  
-- Freeze-Dry  
-- Ancient Power  
-- Explosion  
-- Confuse Ray  
+Rash Nature  
+- Body Press  
+- Earth Power  
+- Thunderbolt  
+- Thunder Cage  
 
-Sunflora @ Quick Claw  
-Ability: Filter  
-Level: 64  
-Quiet Nature  
-- Seed Flare  
-- Sacred Fire  
-- Sludge Bomb  
-- Dazzling Gleam   
-
-=== TRAINER_GRUNT_44 ===
+=== TRAINER_GRUNT_42 ===
 Name: Grunt /* Rocket Hideout #11*/
 Class: Team Rocket
-Pic: Rocket Grunt M
+Pic: Rocket Grunt F
 Gender: Male
 Music: Rocket
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Ditto @ Lum Berry  
-Ability: Imposter  
-Level: 65   
-- Transform  
-
-Meowstic-F @ Fairy Gem  
-Ability: Competitive  
-Level: 62    
-Timid Nature  
-- Psychic  
-- Dazzling Gleam  
-- Misty Explosion  
-- Nasty Plot
-
-Scrafty @ Focus Band  
-Ability: Intimidate  
-Level: 61   
+Avalugg @ Covert Cloak  
+Ability: Sturdy  
+Level: 63   
 Adamant Nature  
-- Focus Punch  
-- Drain Punch  
-- Knock Off  
-- Substitute  
+- Avalanche  
+- Stone Edge  
+- Body Press  
+- Mirror Coat  
 
-=== TRAINER_GRUNT_45 ===
+Slowking-Galar @ Bright Powder  
+Ability: Regenerator  
+Level: 62  
+Modest Nature   
+- Psychic  
+- Hydro Pump  
+- Focus Blast  
+- Teleport  
+
+Jolteon @ Bright Powder  
+Ability: Teravolt  
+Level: 62   
+Timid Nature  
+IVs: 31 HP / 30 Atk / 30 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt  
+- Hidden Power Ice
+- Substitute  
+- Baton Pass  
+
+Hitmonlee @ White Herb  
+Ability: Unburden  
+Level: 63    
+Adamant Nature  
+- Close Combat  
+- Headlong Rush  
+- Knock Off  
+- Stone Edge  
+
+Tyrantrum @ King's Rock  
+Ability: Sturdy  
+Level: 63   
+Adamant Nature  
+- Rock Blast  
+- Scale Shot  
+- Magnitude  
+- Rock Polish  
+
+=== TRAINER_GRUNT_43 ===
 Name: Grunt /* Rocket Hideout #12*/
 Class: Team Rocket
 Pic: Rocket Grunt M
@@ -7593,25 +7703,61 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Weavile @ Bright Powder  
-Ability: Technician  
-Level: 61   
+Blaziken @ Air Balloon  
+Ability: Speed Boost  
+Level: 62  
 Naive Nature  
-- Aerial Ace  
-- Pursuit  
-- Ice Shard  
-- Metal Claw  
+- Dynamic Punch  
+- Overheat  
+- Dragon Claw  
+- Protect  
 
-Crobat @ Black Sludge  
-Ability: Inner Focus  
-Level: 62    
-Timid Nature  
-- Giga Drain 
+Pachirisu @ Light Ball  
+Ability: Fur Coat  
+Level: 65  
+Naive Nature  
+- Swagger  
+- Nuzzle  
+- Volt Switch  
+- Knock Off  
+
+Wailord @ Faulty Shield  
+Ability: Thick Fat  
+Level: 61   
+Quiet Nature  
+- Explosion  
+- Water Spout  
+- Ice Beam  
+- Icy Wind  
+
+Skuntank @ Petaya Berry  
+Ability: Unburden  
+Level: 63  
+Modest Nature   
+- Belch  
+- Fire Blast  
+- Dark Pulse  
+- Endure  
+
+Sunflora @ Quick Claw  
+Ability: Filter  
+Level: 62   
+Quiet Nature    
+- Seed Flare  
 - Heat Wave  
-- Sludge Bomb 
-- Confuse Ray  
+- Sludge Bomb  
+- Earth Power  
 
-=== TRAINER_GRUNT_19 ===
+Cryogonal @ Rock Gem  
+Ability: Levitate  
+Level: 62  
+Naive Nature  
+- Freeze-Dry  
+- Ancient Power  
+- Explosion  
+- Confuse Ray       
+
+=== TRAINER_GRUNT_44 ===
 Name: Grunt /* Rocket Hideout #13*/
 Class: Team Rocket
 Pic: Rocket Grunt M
@@ -7621,26 +7767,97 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Talonflame @ Power Herb  
-Ability: Gale Wings  
-Level: 62   
-Hasty Nature  
-- Sky Attack  
-- Fire Blast  
-- Solar Beam  
-- U-turn  
+Ditto @ Faulty Shield  
+Ability: Imposter  
+Level: 65 
+Serious Nature  
+- Transform  
 
-Bellibolt @ Faulty Shield  
-Ability: Electromorphosis  
+Meowstic-F @ Fairy Gem  
+Ability: Competitive  
 Level: 62  
-Modest Nature   
-- Thunderbolt  
-- Muddy Water  
-- Acid Spray  
-- Slack Off  
+Timid Nature  
+- Psychic  
+- Dazzling Gleam  
+- Misty Explosion  
+- Nasty Plot  
+
+Scrafty @ Focus Band  
+Ability: Intimidate  
+Level: 61  
+Adamant Nature  
+- Focus Punch  
+- Drain Punch  
+- Knock Off  
+- Substitute    
+
+=== TRAINER_GRUNT_45 ===
+Name: Grunt /* Rocket Hideout #14*/
+Class: Team Rocket
+Pic: Rocket Grunt M
+Gender: Male
+Music: Rocket
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
+Starting Status: Spikes Player L1
+
+Golem-Alola @ Bright Powder  
+Ability: Magnet Pull  
+Level: 61   
+Jolly Nature  
+- Stone Edge  
+- Supercell Slam  
+- Stealth Rock  
+- Explosion  
+
+Sealeo @ Eviolite  
+Ability: Thick Fat  
+Level: 65  
+Modest Nature  
+- Freeze-Dry  
+- Scald  
+- Rest  
+- Sleep Talk  
+
+Crobat @ Choice Specs  
+Ability: Inner Focus  
+Level: 63  
+Timid Nature  
+- Giga Drain  
+- Heat Wave  
+- Dazzling Gleam  
+- Air Slash    
+
+=== TRAINER_GRUNT_19 ===
+Name: Grunt /* Rocket Hideout #15*/
+Class: Team Rocket
+Pic: Rocket Grunt M
+Gender: Male
+Music: Rocket
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
+Starting Status: Spikes Player L1
+
+Mabosstiff @ Liechi Berry  
+Ability: Stakeout  
+Level: 62    
+Adamant Nature  
+- Crunch  
+- Ice Fang  
+- Destiny Bond  
+- Roar  
+
+Gourgeist @ Quick Claw  
+Ability: Insomnia  
+Level: 62    
+Adamant Nature  
+- Phantom Force  
+- Seed Bomb  
+- Trick-or-Treat  
+- Hypnosis    
 
 === TRAINER_GRUNT_14 ===
-Name: Grunt /* Rocket Hideout #14*/
+Name: Grunt /* Rocket Hideout #16*/
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -7652,7 +7869,7 @@ Starting Status: Spikes Player L1
 Cursola @ Lum Berry  
 Ability: Perish Body  
 Level: 61  
-Modest Nature  
+Modest Nature   
 - Shadow Ball  
 - Blizzard  
 - Mirror Coat  
@@ -7660,51 +7877,51 @@ Modest Nature
 
 Wobbuffet @ Iapapa Berry  
 Ability: Shadow Tag  
-Level: 65   
-Bold Nature    
+Level: 65  
+Bold Nature   
 - Encore  
 - Destiny Bond  
 - Mirror Coat  
 - Counter  
 
-Absol @ Focus Sash  
-Ability: Sense Danger  
-Level: 62   
-Adamant Nature  
-- Perish Song  
-- Night Slash  
-- Sucker Punch  
-- Play Rough  
-
 Kricketune @ Quick Claw  
 Ability: Punk Rock  
-Level: 64   
-Modest Nature   
+Level: 65    
+Modest Nature  
 - Perish Song  
 - Bug Buzz  
 - Boomburst  
 - Torch Song  
 
-Politoed @ Quick Claw  
+Absol @ Faulty Shield  
+Ability: Nocturnal  
+Level: 62  
+Jolly Nature  
+- Perish Song  
+- Moonlight  
+- Knock Off  
+- Play Rough  
+
+Politoed @ Focus Sash  
 Ability: Liquid Voice  
 Level: 62  
-Modest Nature   
+Timid Nature   
 - Perish Song  
-- Hyper Voice  
+- Boomburst  
 - Ice Beam  
-- Earth Power  
+- Protect  
 
 Banette @ Quick Claw  
 Ability: Shadow Tag  
-Level: 60   
+Level: 61   
 Adamant Nature  
 - Astonish  
 - Substitute  
-- Knock Off  
-- Gunk Shot  
+- Phantom Force  
+- Gunk Shot   
 
 === TRAINER_GRUNT_15 ===
-Name: Grunt /* Rocket Hideout #15*/
+Name: Grunt /* Rocket Hideout #17*/
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -7713,53 +7930,53 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Flygon @ Life Orb  
-Ability: Bug Eyed  
-Level: 61    
-Hasty Nature  
-- First Impression  
-- Earthquake  
-- Dragon Pulse  
-- Fire Blast  
+Cradily @ Chople Berry  
+Ability: Solid Rock  
+Level: 63   
+Impish Nature  
+- Sappy Seed  
+- Tickle  
+- Recover  
+- Poison Jab  
 
 Flareon @ Berserk Gene  
 Ability: Flash Fire  
-Level: 62    
+Level: 63    
 Jolly Nature  
 - Flame Charge  
 - Fire Lash  
 - Extreme Speed  
 - Baton Pass  
 
-Dhelmise @ Bright Powder  
-Ability: Steelworker  
-Level: 61   
-Adamant Nature  
-- Anchor Shot  
-- Phantom Force  
-- Power Whip  
-- Earthquake  
-
-Crabominable @ Blunder Policy  
-Ability: Anger Point  
+Swampert @ Focus Band  
+Ability: Torrent  
 Level: 62   
-Jolly Nature  
-- Dynamic Punch  
-- Ice Shard  
-- Knock Off  
-- Endure  
-
-Pikachu @ Light Ball  
-Ability: Volt Absorb  
-Level: 65    
 Adamant Nature  
-- Volt Tackle  
-- Iron Tail  
-- Extreme Speed  
-- Play Rough  
+- Liquidation  
+- Stomping Tantrum  
+- Rest  
+- Sleep Talk  
+
+Dracozolt @ Bright Powder  
+Ability: Hustle  
+Level: 62  
+Adamant Nature  
+- Thunder Fang  
+- Fire Fang  
+- Breaking Swipe  
+- Sand Tomb  
+
+Oinkologne @ Starf Berry  
+Ability: Gluttony  
+Level: 65   
+Relaxed Nature  
+- Stockpile  
+- Body Slam  
+- Earth Power  
+- Play Rough    
 
 === TRAINER_GRUNT_46 ===
-Name: Grunt /* Rocket Hideout #16*/
+Name: Grunt /* Rocket Hideout #18*/
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -7786,7 +8003,7 @@ Bold Nature
 - Minimize  
 - Baton Pass  
 
-Pangoro @ Life Orb  
+Pangoro @ Dark Gem  
 Ability: Iron Fist  
 Level: 61  
 Adamant Nature  
@@ -7795,8 +8012,17 @@ Adamant Nature
 - Dynamic Punch  
 - Bullet Punch  
 
+Ursaring @ Focus Band  
+Ability: Unnerve  
+Level: 61  
+Adamant Nature  
+- Double-Edge  
+- Flail  
+- Payback  
+- Fire Punch
+
 Beartic @ Faulty Shield  
-Ability: Tough Claws  
+Ability: Thick Fat  
 Level: 61  
 Adamant Nature  
 - Ice Punch  
@@ -7814,54 +8040,54 @@ Modest Nature
 - Misty Explosion   
 
 === TRAINER_GRUNT_29 ===
-Name: Grunt /* Rocket Hideout #17*/
+Name: Grunt /* Rocket Hideout #19*/
 Class: Team Rocket
-Pic: Rocket Grunt M
+Pic: Rocket Grunt F
 Gender: Male
 Music: Rocket
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Vivillon @ Focus Sash  
-Ability: Shield Dust  
-Level: 64  
-Timid Nature   
+Araquanid @ King's Rock  
+Ability: Water Bubble  
+Level: 62    
+Adamant Nature  
 - Sticky Web  
-- Double Team  
-- Bug Buzz  
-- Hurricane  
+- Aqua Jet  
+- Leech Life  
+- Liquidation  
 
-Lycanroc-Dusk @ Rusted Shield  
+Lycanroc-Dusk @ Faulty Shield  
 Ability: Tough Claws  
-Level: 62   
+Level: 63   
 Adamant Nature  
 - Stealth Rock  
 - Rock Slide  
 - Crush Claw  
 - Pursuit  
 
-Donphan @ Custap Berry  
+Donphan @ Covert Cloak  
 Ability: Sturdy  
-Level: 62  
+Level: 65   
 Jolly Nature  
 - Magnitude  
 - Smack Down  
 - Endeavor  
 - Scary Face  
 
-Skeledirge @ Charcoal  
-Ability: Blaze  
+Volcarona @ Charti Berry  
+Ability: Compound Eyes  
 Level: 62  
-Timid Nature  
-- Torch Song  
-- Shadow Ball  
-- Earth Power  
-- Sing  
+Timid Nature   
+- Fiery Dance  
+- Seed Flare  
+- Hurricane  
+- Sleep Powder  
 
 Corviknight @ Bright Powder  
 Ability: Mirror Armor  
-Level: 62  
+Level: 63   
 Careful Nature  
 - Foul Play  
 - Body Press  
@@ -7869,7 +8095,7 @@ Careful Nature
 - Swagger  
 
 === TRAINER_GRUNT_16 ===
-Name: Grunt /* Rocket Hideout #18*/
+Name: Grunt /* Rocket Hideout #20*/
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -7878,27 +8104,27 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Archeops @ Rock Gem  
-Ability: Defeatist  
-Level: 61  
-Hasty Nature  
-- Ancient Power  
-- Air Slash  
-- U-turn  
-- Stealth Rock  
+Purugly @ Bright Powder  
+Ability: Defiant  
+Level: 63  
+Jolly Nature  
+- Body Slam  
+- Crunch  
+- Hypnosis  
+- Parting Shot 
 
-Fearow @ Rusted Shield  
+Fearow @ Faulty Shield  
 Ability: Sniper  
-Level: 60  
+Level: 64  
 Jolly Nature  
 - Secret Power  
-- Pluck  
+- Drill Peck  
 - Drill Run  
 - Roost  
 
 Shedinja @ Quick Claw  
 Ability: Wonder Guard  
-Level: 64  
+Level: 65  
 Brave Nature  
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe   
 - U-turn  
@@ -7917,7 +8143,7 @@ Modest Nature
 
 Grapploct @ Focus Band  
 Ability: Technician  
-Level: 62  
+Level: 63  
 Adamant Nature  
 - Octolock  
 - Protect  
@@ -7963,7 +8189,7 @@ Timid Nature
 - Dark Pulse  
 - Sludge Bomb  
 
-Magnezone @ Rocky Helmet  
+Magnezone @ Covert Cloak  
 Ability: Sturdy  
 Level: 65  
 Modest Nature  
@@ -7990,14 +8216,14 @@ Modest Nature
 - Sleep Powder  
 - Endure  
 
-Tyranitar @ Choice Scarf  
-Ability: Solid Rock  
-Level: 65    
+Silvally-Fire @ Fire Memory  
+Ability: RKS System  
+Level: 65  
 Jolly Nature  
-- Ice Fang  
-- Crunch  
-- Stone Edge  
-- Play Rough   
+- Multi-Attack  
+- Swords Dance  
+- Earthquake  
+- Fusion Bolt   
 
 === TRAINER_RIVAL_CHIKORITA_3 ===
 Name: Silver /*Rival Rocket Hideout Chikorita*/ 
@@ -8056,14 +8282,14 @@ Relaxed Nature
 - Magma Storm  
 - Dragon Tail  
 
-Tyranitar @ Choice Scarf  
-Ability: Solid Rock  
+Silvally-Water @ Water Memory  
+Ability: RKS System  
 Level: 65   
 Jolly Nature  
-- Ice Fang  
-- Crunch  
-- Stone Edge  
-- Play Rough   
+- Multi-Attack  
+- Swords Dance  
+- Mountain Gale  
+- Ivy Cudgel  
 
 === TRAINER_RIVAL_CYNDAQUIL_3 ===
 Name: Silver /*Rival Rocket Hideout Cyndaquil*/  
@@ -8122,14 +8348,14 @@ Adamant Nature
 - Agility  
 - Iron Head  
 
-Tyranitar @ Choice Scarf  
-Ability: Solid Rock  
-Level: 65   
+Silvally-Grass @ Grass Memory  
+Ability: RKS System  
+Level: 65    
 Jolly Nature  
-- Ice Fang  
-- Crunch  
-- Stone Edge  
-- Play Rough  
+- Multi-Attack  
+- Swords Dance  
+- Fusion Flare  
+- Dragon Rush 
 
 === TRAINER_PETREL_1 ===
 Name: Petrel /*1 Rocket Hideout*/
@@ -8138,11 +8364,11 @@ Pic: Petrel
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Mugshot: DarkRed
 Starting Status: Spikes Player L1
 
-Cofagrigus @ Iapapa Berry  
+Cofagrigus @ Enigma Berry  
 Ability: Mummy  
 Level: 65  
 Sassy Nature  
@@ -8150,57 +8376,57 @@ IVs: 0 Spe
 - Trick Room  
 - Body Press  
 - Dark Pulse  
-- Toxic Spikes
-
-Bronzong @ Occa Berry  
-Ability: Levitate  
-Level: 65   
-Sassy Nature  
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe   
-- Trick Room  
-- Stealth Rock  
-- Gyro Ball  
-- Future Sight  
+- Toxic Spikes  
 
 Umbreon @ Starf Berry  
 Ability: Magic Guard  
-Level: 65   
+Level: 65  
 Relaxed Nature  
-IVs: 28 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe  
+IVs: 28 HP / 0 Spe  
 - Mean Look  
 - Baton Pass  
 - Substitute  
-- Foul Play  
+- Knock Off  
 
-Aromatisse @ Electric Gem  
-Ability: Aroma Veil  
-Level: 65   
+Drampa @ Faulty Shield  
+Ability: Berserk  
+Level: 65  
 Quiet Nature  
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe   
+IVs: 0 Spe  
 - Trick Room  
-- Sparkly Swirl  
-- Thunder  
-- Misty Explosion 
+- Roost  
+- Fickle Beam  
+- Fire Blast  
 
-Trevenant @ Custap Berry  
-Ability: Harvest  
+Enamorus-Therian @ Room Service  
+Ability: White Smoke  
 Level: 65   
-Brave Nature  
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe   
+Sassy Nature  
+IVs: 0 Spe  
 - Trick Room  
-- Dynamic Punch  
-- Needle Arm  
-- Endure 
+- Acrobatics  
+- Springtide Storm  
+- Earth Power  
+
+Skeledirge @ Throat Spray  
+Ability: Blaze  
+Level: 65   
+Sassy Nature  
+IVs: 0 Spe  
+- Trick Room  
+- Torch Song  
+- Shadow Ball  
+- Sing  
 
 Regice @ Focus Band  
 Ability: Clear Body  
-Level: 65   
+Level: 65  
 Quiet Nature  
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe   
-- Freeze-Dry  
+IVs: 0 Spe  
+- Blizzard  
 - Ancient Power  
 - Zap Cannon  
-- Focus Blast  
+- Focus Blast    
 
 === TRAINER_ARIANA_1 ===
 Name: Ariana /*1 Rocket Hideout*/
@@ -9875,7 +10101,7 @@ Adamant Nature
 - Ice Hammer  
 - Jet Punch  
 
-Stakataka @ Rusted Shield  
+Stakataka @ Faulty Shield  
 Ability: Beast Boost  
 Level: 75  
 Tera Type: Steel  
@@ -21711,108 +21937,6 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Smog
 - Roar
 - Flamethrower
-
-=== TRAINER_ARCHER_4 ===
-Name: ARCHER
-Class: Rocket Admin
-Pic: Archer
-Gender: Male
-Music: Rocket
-Items: Full Restore / Full Restore
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
-Mugshot: DarkRed
-
-Porygon-Z
-Level: 39
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Tri Attack
-- Zap Cannon
-- Flamethrower
-- Ice Beam
-
-Tauros
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Headbutt
-- Rock Smash
-- Pursuit
-- Frustration
-
-Gyarados
-Level: 39
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Strength
-- Gust
-- Surf
-
-Houndoom
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Smog
-- Roar
-- Flamethrower
-
-Slowbro
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Confusion
-- Curse
-- Amnesia
-- Surf
-
-=== TRAINER_ARCHER_5 ===
-Name: ARCHER
-Class: Rocket Admin
-Pic: Archer
-Gender: Male
-Music: Rocket
-Items: Full Restore / Full Restore
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability
-Mugshot: DarkRed
-
-Porygon-Z
-Level: 39
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Tri Attack
-- Zap Cannon
-- Flamethrower
-- Ice Beam
-
-Tauros
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Headbutt
-- Rock Smash
-- Pursuit
-- Frustration
-
-Gyarados
-Level: 39
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Strength
-- Gust
-- Surf
-
-Houndoom
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Smog
-- Roar
-- Flamethrower
-
-Slowbro
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Confusion
-- Curse
-- Amnesia
-- Surf
 
 === TRAINER_SPENSER_1 ===
 Name: Spenser /* 1*/

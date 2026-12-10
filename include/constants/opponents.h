@@ -126,7 +126,7 @@
 #define TRAINER_GRUNT_20                   120
 #define TRAINER_GRUNT_21                   121
 #define TRAINER_GRUNT_22                   122
-#define TRAINER_ARCHER_TAG                   123
+#define TRAINER_ARCHER_TAG                 123
 #define TRAINER_MELISSA                    124 // UNUSED
 #define TRAINER_SHEILA                     125 // UNUSED
 #define TRAINER_SHIRLEY                    126
@@ -279,8 +279,8 @@
 #define TRAINER_ARCHER_1                   273 // UNUSED
 #define TRAINER_TED                        274
 #define TRAINER_PAUL                       275
-#define TRAINER_ARCHER_4                   276 // UNUSED
-#define TRAINER_ARCHER_5                   277 // UNUSED
+#define TRAINER_GRUNT_66                   276 
+#define TRAINER_GRUNT_67                   277 
 #define TRAINER_PETREL_2                   278
 #define TRAINER_PROTON_2                   279
 #define TRAINER_UNUSEDNAME_2               280 // UNUSED

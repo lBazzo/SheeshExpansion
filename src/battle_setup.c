@@ -749,6 +749,8 @@ enum BattleEnvironments BattleSetup_GetEnvironmentId(void)
     case MAP_TYPE_ROUTE:
         if (ShouldUseFishingEnvironmentInBattle())
             return BATTLE_ENVIRONMENT_POND;
+        if (MetatileBehavior_IsSurfableWaterOrUnderwater(tileBehavior))
+            return BATTLE_ENVIRONMENT_WATER;
         return BATTLE_ENVIRONMENT_GRASS;
     case MAP_TYPE_FOREST:
         if (ShouldUseFishingEnvironmentInBattle())

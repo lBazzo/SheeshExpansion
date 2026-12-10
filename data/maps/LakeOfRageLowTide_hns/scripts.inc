@@ -547,7 +547,7 @@ LakeOfRage_EventScript_AdjustRaymond::
 
 LakeOfRage_EventScript_B2B2::
     lock
-	playbgm MUS_HG_ENCOUNTER_SUSPICIOUS_1, TRUE
+	playbgm MUS_HG_ENCOUNTER_GIRL_1, TRUE
     playse SE_PIN
 	applymovement LOCALID_LAKEOFRAGE_SAM, Common_Movement_ExclamationMark
 	delay 60

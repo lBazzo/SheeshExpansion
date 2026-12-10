@@ -993,24 +993,28 @@ MahoganyTown_EventScript_GemGirl::
 	faceplayer
 	goto_if_set FLAG_GOT_MAHOGANY_GEMS, MahoganyTown_EventScript_GemGirlAlreadyGivenGems
 	msgbox MahoganyTown_Text_GemGirlBeforeGivingGems, MSGBOX_DEFAULT
-	giveitem ITEM_FIRE_GEM
-	giveitem ITEM_WATER_GEM
-	giveitem ITEM_ELECTRIC_GEM
-	giveitem ITEM_GRASS_GEM
-	giveitem ITEM_ICE_GEM
-	giveitem ITEM_FIGHTING_GEM
-	giveitem ITEM_POISON_GEM
-	giveitem ITEM_GROUND_GEM
-	giveitem ITEM_FLYING_GEM
-	giveitem ITEM_PSYCHIC_GEM
-	giveitem ITEM_BUG_GEM
-	giveitem ITEM_ROCK_GEM
-	giveitem ITEM_GHOST_GEM
-	giveitem ITEM_DRAGON_GEM
-	giveitem ITEM_DARK_GEM
-	giveitem ITEM_STEEL_GEM
-	giveitem ITEM_NORMAL_GEM
-	giveitem ITEM_FAIRY_GEM
+	closemessage
+	playfanfare  MUS_HG_OBTAIN_ITEM
+	msgbox MahoganyTown_Text_ObtainedGems
+	waitfanfare
+	additem ITEM_FIRE_GEM
+	additem ITEM_WATER_GEM
+	additem ITEM_ELECTRIC_GEM
+	additem ITEM_GRASS_GEM
+	additem ITEM_ICE_GEM
+	additem ITEM_FIGHTING_GEM
+	additem ITEM_POISON_GEM
+	additem ITEM_GROUND_GEM
+	additem ITEM_FLYING_GEM
+	additem ITEM_PSYCHIC_GEM
+	additem ITEM_BUG_GEM
+	additem ITEM_ROCK_GEM
+	additem ITEM_GHOST_GEM
+	additem ITEM_DRAGON_GEM
+	additem ITEM_DARK_GEM
+	additem ITEM_STEEL_GEM
+	additem ITEM_NORMAL_GEM
+	additem ITEM_FAIRY_GEM
 	setflag FLAG_GOT_MAHOGANY_GEMS
 	goto MahoganyTown_EventScript_GemGirlAlreadyGivenGems
 	end
@@ -1030,6 +1034,9 @@ MahoganyTown_EventScript_Drilbur::
 	closemessage
 	release
 	end
+
+MahoganyTown_Text_ObtainedGems:
+	.string "{PLAYER} obtained the Gem collection!$"
 
 MahoganyTown_Text_Drilbur:
 	.string "Drilbur: Buh.$"

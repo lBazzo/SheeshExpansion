@@ -212,7 +212,7 @@ CianwoodGym_EventScript_B2B::
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
 	waitmovement 0 
 	msgbox CianwoodGym_Text_BlackbeltYoshiSeen, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_BRIDGET, CianwoodGym_Text_BlackbeltYoshiBeaten
+	trainerbattle_no_intro TRAINER_RAPHAEL, CianwoodGym_Text_BlackbeltYoshiBeaten
 	setvar VAR_WHITNEY_GYM_B2B_STATE, 6
 	release
 	end

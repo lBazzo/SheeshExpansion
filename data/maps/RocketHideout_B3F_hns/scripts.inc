@@ -38,7 +38,7 @@ RocketHideout_B3F_EventScript_LancePassword::
 	delay 55
 	playse SE_PIN
 	applymovement LOCALID_ROCKETHIDEOUT3_LANCE, Common_Movement_ExclamationMark
-	delay 20
+	delay 60
 	applymovement LOCALID_ROCKETHIDEOUT3_LANCE, Common_Movement_WalkRight1
 	msgbox RocketHideout_B3F_Text_LanceGetPassword, MSGBOX_DEFAULT
 	closemessage

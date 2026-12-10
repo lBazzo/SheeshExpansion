@@ -2411,6 +2411,7 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
         // Check through current mon's moves
         for (j = 0; j < MAX_MON_MOVES; j++)
         {
+            gAiLogicData->switchInCalc = TRUE;
             // Check that move has PP remaining before running calcs
             if (gAiLogicData->switchinCandidate.battleMon.pp[j] < 1)
                 continue;
@@ -2543,6 +2544,7 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
         }
         if (monMaxDamage == 0)
             invalidMons |= 1u << i;
+        //gAiLogicData->switchInCalc = FALSE;
     }
     gAiLogicData->switchInCalc = FALSE;
         // Return Fast OHKO, slow OHKO, fast oudamage, slow outdamage/wobb/ditto, faster, default, ai gets fast OHKO'd

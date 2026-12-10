@@ -8,11 +8,16 @@ MahoganyTown_Shop_hns_MapScripts::
 	.byte 0
 
 MahoganyTown_Shop_OnLoad:
-	goto_if_ge VAR_MAHOGANY_TOWN_STATE, 5, MahoganyTown_Shop_SetStairs
+	call_if_ge VAR_MAHOGANY_TOWN_STATE, 5, MahoganyTown_Shop_SetStairs
+	goto_if_eq VAR_MAHOGANY_TOWN_STATE, 5, MahoganyTown_Shop_SetRocketMusic
 	end
 
 MahoganyTown_Shop_SetStairs::
 	setmetatile 8, 4, 0x28D, FALSE
+	return
+
+MahoganyTown_Shop_SetRocketMusic::
+	playbgm MUS_HG_TEAM_ROCKET_HQ, TRUE
 	end
 
 MahoganyTown_Shop_OnFrame::

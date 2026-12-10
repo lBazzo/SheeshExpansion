@@ -4275,13 +4275,23 @@ BattleScript_EffectCosmicPower::
 BattleScript_CosmicPowerDoMoveAnim::
 	attackanimation
 	waitanimation
+	jumpifweatheraffected B_WEATHER_SUN, BattleScript_CosmicPowerDef2
 	setstatchanger STAT_DEF, 1, FALSE
+	goto BattleScript_CosmicPowerDef1
+BattleScript_CosmicPowerDef2:
+	setstatchanger STAT_DEF, 2, FALSE
+BattleScript_CosmicPowerDef1:	
 	statbuffchange BS_ATTACKER, STAT_CHANGE_ALLOW_PTR, BattleScript_CosmicPowerTrySpDef, BIT_SPDEF
 	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, B_MSG_STAT_WONT_CHANGE, BattleScript_CosmicPowerTrySpDef
 	printfromtable gStatUpStringIds
 	waitmessage B_WAIT_TIME_LONG
 BattleScript_CosmicPowerTrySpDef::
+	jumpifweatheraffected B_WEATHER_SUN, BattleScript_CosmicPowerSpDef2
 	setstatchanger STAT_SPDEF, 1, FALSE
+	goto BattleScript_CosmicPowerSpDef1
+BattleScript_CosmicPowerSpDef2:
+	setstatchanger STAT_SPDEF, 2, FALSE
+BattleScript_CosmicPowerSpDef1:	
 	statbuffchange BS_ATTACKER, STAT_CHANGE_ALLOW_PTR, BattleScript_CosmicPowerEnd
 	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, B_MSG_STAT_WONT_CHANGE, BattleScript_CosmicPowerEnd
 	printfromtable gStatUpStringIds

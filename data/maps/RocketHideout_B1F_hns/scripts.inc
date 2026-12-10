@@ -2,6 +2,7 @@
 .set LOCALID_ROCKETHIDEOUT_GRUNTM2, 2
 .set LOCALID_ROCKETHIDEOUT_GRUNTM3, 3
 .set LOCALID_ROCKETHIDEOUT_GRUNTM4, 4
+.set LOCALID_ROCKETHIDEOUT_GRUNTF1, 16
 
 RocketHideout_B1F_hns_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, RocketHideout_B1F_OnLoad
@@ -23,7 +24,7 @@ RocketHideout_B1F_EventScript_SetStatue2::
 	setmetatile 27, 19, 0x2A9, TRUE
 	return
 RocketHideout_B1F_EventScript_SetStatue3::
-	setmetatile 45, 6, 0x2A9, TRUE
+	setmetatile 28, 1, 0x2A9, TRUE
 	return
 RocketHideout_B1F_EventScript_SetStatue4::
 	setmetatile 45, 19, 0x2A9, TRUE
@@ -110,22 +111,22 @@ RocketHideout_B1F_Trigger_Statue2::
 	end	
 
 RocketHideout_B1F_Trigger_SpawnGruntStatue3::
-	setvar VAR_TEMP_0, LOCALID_ROCKETHIDEOUT_GRUNTM3
+	setvar VAR_TEMP_0, LOCALID_ROCKETHIDEOUT_GRUNTF1
 	call RocketHideout_B1F_EventScript_SpawnGruntLeft
 	setvar VAR_ROCKET_HIDEOUT_STATUE_3, 1
 	end
 
 RocketHideout_B1F_Trigger_Statue3::
 	lock
-	setvar VAR_TEMP_0, LOCALID_ROCKETHIDEOUT_GRUNTM3
+	setvar VAR_TEMP_0, LOCALID_ROCKETHIDEOUT_GRUNTF1
 	call RocketHideout_B1F_EventScript_SpawnGruntLeft
 	call RocketHideout_B1F_EventScript_SpawnGruntRight
-	call RocketHideout_B1F_Trigger_StatueGruntLeft
+	call RocketHideout_B1F_Trigger_StatueGruntLeftFemale
 	setvar VAR_ROCKET_HIDEOUT_STATUE_3, 2
 	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject VAR_TEMP_0
 	fadescreenswapbuffers FADE_FROM_BLACK
-	setmetatile 45, 6, 0x2A9, TRUE
+	setmetatile 28, 1, 0x2A9, TRUE
 	special DrawWholeMapView
 	release
 	end	
@@ -198,6 +199,35 @@ RocketHideout_B1F_Trigger_StatueGruntLeft::
 	removeobject VAR_TEMP_0
 	removeobject LOCALID_ROCKETHIDEOUT_GRUNTM3
 	removeobject LOCALID_ROCKETHIDEOUT_GRUNTM1
+	removeobject LOCALID_ROCKETHIDEOUT_GRUNTF1
+	return
+
+RocketHideout_B1F_Trigger_StatueGruntLeftFemale::
+	playse SE_WARP_IN
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_ExclamationMark
+	getplayerxy VAR_TEMP_1, VAR_TEMP_2
+	call_if_eq VAR_TEMP_2, 4, RocketHideout_B1F_EventScript_HeightAdjust
+	call_if_eq VAR_TEMP_2, 9, RocketHideout_B1F_EventScript_HeightAdjust
+	call_if_eq VAR_TEMP_2, 22, RocketHideout_B1F_EventScript_HeightAdjust
+	applymovement VAR_TEMP_0, RocketHideout_B1F_Movement_GruntWalkRight
+	waitmovement 0
+	turnobject OBJ_EVENT_ID_PLAYER, DIR_WEST
+	msgbox RocketHideout_B1F_Text_FemaleCameraGrunt1Seen, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_66, RocketHideout_B1F_Text_FemaleCameraGrunt1Beaten
+	applymovement VAR_TEMP_0, RocketHideout_B1F_Movement_GruntWalkLeft
+	waitmovement 0
+	delay 55
+	applymovement VAR_TEMP_0, RocketHideout_B1F_Movement_GruntWalkRight
+	waitmovement 0
+	msgbox RocketHideout_B1F_Text_FemaleCameraGrunt2Seen, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_GRUNT_67, RocketHideout_B1F_Text_FemaleCameraGrunt2Beaten
+	applymovement VAR_TEMP_0, RocketHideout_B1F_Movement_GruntWalkLeft
+	waitmovement 0
+	setflag FLAG_HIDE_ROCKETHIDEOUT_ROCKETS
+	removeobject VAR_TEMP_0
+	removeobject LOCALID_ROCKETHIDEOUT_GRUNTM3
+	removeobject LOCALID_ROCKETHIDEOUT_GRUNTM1
+	removeobject LOCALID_ROCKETHIDEOUT_GRUNTF1
 	return
 
 RocketHideout_B1F_Trigger_StatueGruntRight::
@@ -232,6 +262,7 @@ RocketHideout_B1F_Trigger_StatueGruntRight::
 	removeobject VAR_TEMP_0
 	removeobject LOCALID_ROCKETHIDEOUT_GRUNTM3
 	removeobject LOCALID_ROCKETHIDEOUT_GRUNTM1
+	removeobject LOCALID_ROCKETHIDEOUT_GRUNTF1
 	return
 
 RocketHideout_B1F_Movement_GruntWalkRight:
@@ -350,6 +381,23 @@ RocketHideout_B1F_Text_CameraGrunt5Beaten:
 	.string "I wasn't ready to battle either.\p"
 	.string "My brothers are gonna yell at me again\n"
 	.string "when they get here...$"
+
+RocketHideout_B1F_Text_FemaleCameraGrunt1Seen:
+    .string "Aha! Caught you, little pest! Prepare to\n"
+	.string "be exterminated like the mouse you are!$"
+
+RocketHideout_B1F_Text_FemaleCameraGrunt2Seen:
+    .string "Whoa... You're not just any mouse...\n"
+	.string "You must be the big cheese!$"
+
+RocketHideout_B1F_Text_FemaleCameraGrunt1Beaten:
+    .string "Hah! I already watched you battle\n"
+	.string "through the statue camera earlier.\p"
+	.string "Now I know all your little tricks!$"
+
+RocketHideout_B1F_Text_FemaleCameraGrunt2Beaten:
+    .string "Wait, I messed up! Let's just reset and\n"
+	.string "do the fight again... Please?$"
 
 RocketHideout_B1F_EventScript_TrainerGrunt38::
 	trainerbattle_single TRAINER_GRUNT_38 RocketHideout_B1F_Text_Grunt38Seen, RocketHideout_B1F_Text_Grunt38Beaten
@@ -476,7 +524,7 @@ RocketHideout_B1F_Text_Grunt39Seen:
 	.string "Of course they give me the guard post\n"
 	.string "right next to the surveillance statue.\p"
 	.string "Now I can't even use my phone down\n"
-	.string "here.\p"
+	.string "here, even though the statue's busted.\p"
 	.string "Do you have any idea how boring it is\n"
 	.string "just sitting around waiting for an\l"
 	.string "intruder to show up?$"
@@ -488,8 +536,8 @@ RocketHideout_B1F_Text_Grunt39After:
 	.string "You know, I guess our boss doesn't care\n"
 	.string "about us enough to even get mad if I\l"
 	.string "slack off on company time.\p"
-	.string "That's it. Time to reignite my Words With\n"
-	.string "Friends rivalry with Grunt 8!$"
+	.string "That's it. Time to reignite my Words with\n"
+	.string "Friends rivalry with Grunt 10!$"
 
 RocketHideout_B1F_Text_Grunt41Seen:
 	.string "Man... can't you see I'm busy here?\n"

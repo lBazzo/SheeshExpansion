@@ -69,8 +69,7 @@ gbs_unioncave_Ch1.sub1:
 	note Gs, 2
 	octave 3
 	note Cs, 2
-	note E_, 4
-	rest 8
+	note E_, 12
 	sound_ret
 
 gbs_unioncave_Ch2:
@@ -172,8 +171,7 @@ gbs_unioncave_Ch2.sub2:
 	note Gs, 2
 	octave 3
 	note Cs, 2
-	note E_, 4
-	rest 8
+	note E_, 12
 	sound_ret
 
 gbs_unioncave_Ch3:

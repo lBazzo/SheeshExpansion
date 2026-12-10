@@ -602,7 +602,7 @@ static void UpdateCGBTone1(struct GBSTrack *track, u16 pitch)
             //*frequencyControl = (*frequencyControl & 0xFF00) | (pitch & 0xFF);
 
             *frequencyControl = pitch;
-            track->noteDutyOverride = TRUE;
+            //track->noteDutyOverride = TRUE;
         }
 
         if (track->noteDutyOverride)
@@ -638,7 +638,7 @@ static void UpdateCGBTone2(struct GBSTrack *track, u16 pitch)
             //control[2] = (control[2] & 0xFF00) | (pitch & 0xFF);
 
             *frequencyControl = pitch;
-            track->noteDutyOverride = TRUE;
+            //track->noteDutyOverride = TRUE;
         }
 
         if (track->noteDutyOverride)
