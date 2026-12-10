@@ -334,10 +334,11 @@ struct AiLogicData
     u8 aiPredictionInProgress:1; // Tracks whether the AI is in the middle of running prediction calculations
     u8 aiCalcInProgress:1;
     u8 predictingMove:1; // Determines whether AI will use move predictions this turn or not
-    u8 padding1:1;
+    u8 predictingMoveAstral:1; // Snatch AI testing
     u8 shouldSwitch:4; // Stores result of ShouldSwitch, which decides whether a mon should be switched out
     u8 padding2:4;
     u16 predictedMove[MAX_BATTLERS_COUNT];
+    u16 predictedMoveAstral[MAX_BATTLERS_COUNT];
     u32 switchInCalc:1; // Indicates if we're doing switch in calcs, this is purely for Retaliate damage calcs
     //u32 padding2:18;
 };

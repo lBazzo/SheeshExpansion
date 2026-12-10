@@ -205,6 +205,12 @@ bool32 CanAiPredictMove(void)
         || gAiThinkingStruct->aiFlags[B_POSITION_OPPONENT_RIGHT] & AI_FLAG_PREDICT_MOVE;
 }
 
+bool32 CanAiPredictMoveAstral(void)
+{
+    return gAiThinkingStruct->aiFlags[B_POSITION_OPPONENT_LEFT] & AI_FLAG_PREDICT_MOVE_ASTRAL
+        || gAiThinkingStruct->aiFlags[B_POSITION_OPPONENT_RIGHT] & AI_FLAG_PREDICT_MOVE_ASTRAL;
+}
+
 bool32 IsBattlerPredictedToSwitch(u32 battler)
 {
     // Check for prediction flag on AI, whether they're using those predictions this turn, and whether the AI thinks the player should switch
@@ -223,6 +229,13 @@ u32 GetIncomingMove(u32 battler, u32 opposingBattler, struct AiLogicData *aiData
     if (aiData->predictingMove && CanAiPredictMove())
         return aiData->predictedMove[opposingBattler];
     return aiData->lastUsedMove[opposingBattler];
+}
+
+u32 GetIncomingMoveAstral(u32 battler, u32 opposingBattler, struct AiLogicData *aiData)
+{
+    if (aiData->predictingMoveAstral && CanAiPredictMoveAstral())
+        return aiData->predictedMoveAstral[opposingBattler];
+    return MOVE_NONE;
 }
 
 // When not predicting, don't want to reference player's previous move; leads to weird behaviour for cases like Fake Out or Protect, especially in doubles
@@ -837,16 +850,16 @@ static inline void CalcDynamicMoveDamage(struct DamageContext *ctx, u16 *medianD
         }
         else if (ctx->holdEffectAtk == HOLD_EFFECT_LOADED_DICE)
         {
-            median *= 9;
+            median *= 8;
             median /= 2;
             minimum *= 4;
-            maximum *= 5;
+            maximum *= 4;
         }
         else
         {
             median *= 3;
-            minimum *= 2;
-            maximum *= 5;
+            minimum *= 3;
+            maximum *= 3;
         }
         break;
     case EFFECT_ENDEAVOR:
@@ -1655,6 +1668,10 @@ void GetBestDmgMoveFromBattler(u32 battlerAtk, u32 battlerDef, enum DamageCalcCo
             countBestMoves = 0;
             bestDmg = AI_GetDamage(battlerAtk, battlerDef, moveIndex, calcContext, aiData);
             *bestMoves = 0;
+            /*for (moveIndex = 0; moveIndex < MAX_MON_MOVES; moveIndex++)
+            {
+                bestMoves[moveIndex] = MAX_MON_MOVES;
+            }*/
             bestMoves[countBestMoves++] = moves[moveIndex];
         }
     else if (bestDmg == AI_GetDamage(battlerAtk, battlerDef, moveIndex, calcContext, aiData))
@@ -1815,6 +1832,72 @@ bool32 IsBestDmgMove(u32 battlerAtk, u32 battlerDef, enum DamageCalcContext calc
             return TRUE;    
     }
         return FALSE;
+}
+
+bool32 IsEligibleForAstralSnatch(u32 move)
+{
+    switch (move)
+    {
+        case MOVE_ACID_ARMOR:
+        case MOVE_ACUPRESSURE:
+        case MOVE_AGILITY:
+        case MOVE_AMNESIA:
+        case MOVE_AURORA_VEIL:
+        case MOVE_AUTOTOMIZE:
+        case MOVE_BARRIER:
+        case MOVE_BELLY_DRUM:
+        case MOVE_BULK_UP:
+        case MOVE_CALM_MIND:
+        case MOVE_CHARGE:
+        case MOVE_COIL:
+        case MOVE_COSMIC_POWER:
+        case MOVE_COTTON_GUARD:
+        case MOVE_DEFEND_ORDER:
+        case MOVE_DEFENSE_CURL:
+        case MOVE_DOUBLE_TEAM:
+        case MOVE_DRAGON_DANCE:
+        case MOVE_GEAR_UP:
+        case MOVE_GROWTH:
+        case MOVE_HARDEN:
+        case MOVE_HEAL_ORDER:
+        case MOVE_HONE_CLAWS:
+        case MOVE_HOWL:
+        case MOVE_IRON_DEFENSE:
+        case MOVE_LIGHT_SCREEN:
+        case MOVE_MEDITATE:
+        case MOVE_MILK_DRINK:
+        case MOVE_MINIMIZE:
+        case MOVE_MOONLIGHT:
+        case MOVE_MORNING_SUN:
+        case MOVE_NASTY_PLOT:
+        case MOVE_QUIVER_DANCE:
+        case MOVE_RECOVER:
+        case MOVE_REFLECT:
+        case MOVE_REST:
+        case MOVE_ROCK_POLISH:
+        case MOVE_ROOST:
+        case MOVE_SHARPEN:
+        case MOVE_SHELL_SMASH:
+        case MOVE_SHIFT_GEAR:
+        case MOVE_SHORE_UP:
+        case MOVE_SLACK_OFF:
+        case MOVE_SOFT_BOILED:
+        case MOVE_STOCKPILE:
+        case MOVE_SUBSTITUTE:
+        case MOVE_SWORDS_DANCE:
+        case MOVE_SYNTHESIS:
+        case MOVE_TAIL_GLOW:
+        case MOVE_TAILWIND:
+        case MOVE_WISH:
+        case MOVE_WITHDRAW:
+        case MOVE_WORK_UP:
+            return TRUE;
+            break;
+        default:
+            return FALSE;
+            break;
+    }
+    return FALSE;
 }
 
 u32 GetBestDmgFromBattler(u32 battler, u32 battlerTarget, enum DamageCalcContext calcContext)
@@ -2934,7 +3017,19 @@ u32 IncreaseStatDownScore(u32 battlerAtk, u32 battlerDef, enum StatChange statCh
             tempScore += BEST_DAMAGE_MOVE;
         break;
     case STAT_CHANGE_EVASION:
-        /*
+        if (AI_IsAbilityOnSide(battlerDef, ABILITY_NO_GUARD)
+         || AI_IsAbilityOnSide(battlerDef, ABILITY_MINDS_EYE))
+        {
+            tempScore += NO_INCREASE;
+            break;
+        }
+
+        if ((noOfHitsToFaint > 3 || noOfHitsToFaint == UNKNOWN_NO_OF_HITS))
+            tempScore += WEAK_EFFECT;
+        else    
+            tempScore += BEST_DAMAGE_MOVE;
+        break;
+            /*
         if (gBattleMons[battlerDef].status1 & STATUS1_PSN_ANY)
             tempScore += WEAK_EFFECT;
         if (gBattleMons[battlerDef].volatiles.leechSeed)
@@ -2944,7 +3039,6 @@ u32 IncreaseStatDownScore(u32 battlerAtk, u32 battlerDef, enum StatChange statCh
         if (gBattleMons[battlerDef].volatiles.cursed)
             tempScore += WEAK_EFFECT;
     */
-        break;
     }
     //Bazzo note: this should never actually do anything since BEST_EFFECT is some mickey score now, so just leaving it in
     return (tempScore > BEST_EFFECT) ? BEST_EFFECT : tempScore; // don't inflate score so only max +4

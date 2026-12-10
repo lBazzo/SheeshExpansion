@@ -107,7 +107,7 @@ static s32 (*const sBattleAiFuncTable[])(u32, u32, u32, s32) =
     [33] = AI_TagPartner,            // AI_FLAG_TAG_PARTNER
     [34] = NULL,                     // AI_FLAG_SPENCER_TERA
     [35] = AI_AstralTagPartner,      // AI_FLAG_ASTRAL_TAG_PARTNER
-    [36] = NULL,                     // Unused
+    [36] = NULL,                     // AI_FLAG_PREDICT_MOVE_ASTRAL
     [37] = NULL,                     // Unused
     [38] = NULL,                     // Unused
     [39] = NULL,                     // Unused
@@ -728,7 +728,7 @@ void SetAiLogicDataForTurn(struct AiLogicData *aiData)
     for (battlerAtk = 0; battlerAtk < battlersCount; battlerAtk++)
     {
         // Prediction limited to player side but can be expanded to read partners move in the future
-        if (!IsOnPlayerSide(battlerAtk) || !CanAiPredictMove())
+        if (/*!IsOnPlayerSide(battlerAtk) || */!CanAiPredictMoveAstral())
             continue;
 
         // This can potentially be cleaned up more
@@ -736,6 +736,8 @@ void SetAiLogicDataForTurn(struct AiLogicData *aiData)
         u32 chosenMoveIndex = ChooseMoveOrAction(battlerAtk);
         gAiLogicData->predictedMove[battlerAtk] = gBattleMons[battlerAtk].moves[chosenMoveIndex];
         aiData->predictingMove = RandomPercentage(RNG_AI_PREDICT_MOVE, PREDICT_MOVE_CHANCE);
+        gAiLogicData->predictedMoveAstral[battlerAtk] = gBattleMons[battlerAtk].moves[chosenMoveIndex];
+        aiData->predictingMoveAstral = RandomPercentage(RNG_AI_PREDICT_MOVE, ASTRAL_PREDICT_MOVE_CHANCE);
     }
 
     if (DEBUG_AI_DELAY_TIMER)
@@ -1972,6 +1974,7 @@ static s32 AI_CheckBadMove(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
                 ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);    // if mon will wake up, is not asleep, or is not comatose
             break;
         case EFFECT_MEAN_LOOK:
+        case EFFECT_OCTOLOCK:
             if (AI_CanBattlerEscape(battlerDef)
                 || IsBattlerTrapped(battlerAtk, battlerDef)
                 || DoesPartnerHaveSameMoveEffect(BATTLE_PARTNER(battlerAtk), battlerDef, move, aiData->partnerMove))
@@ -3602,7 +3605,11 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
     } // global move effect check
 
 */
-
+    if (moveTarget == MOVE_TARGET_BOTH)
+    {
+        if (CanIndexMoveFaintTarget(battlerAtk, battlerDef, gAiThinkingStruct->movesetIndex, AI_ATTACKING))
+            ADJUST_SCORE(+3);
+    }
     // Specific logic for spread moves.
     if (moveTarget == MOVE_TARGET_FOES_AND_ALLY)
     {
@@ -3682,6 +3689,8 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
         // Partner will not faint.
         else {
 
+            if (CanIndexMoveFaintTarget(battlerAtk, battlerDef, gAiThinkingStruct->movesetIndex, AI_ATTACKING))
+                ADJUST_SCORE(+3);
             // Triggering your ally's hold item should only be done deliberately with a spread move.
             switch (atkPartnerHoldEffect)
             {
@@ -4847,7 +4856,7 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
                 if (RandomPercentage(RNG_AI_CUSTOM_AI_TEN_PERCENT, CUSTOM_AI_TEN_PERCENT))
                     {
                     DebugPrintf("boom above 70");
-                    ADJUST_SCORE(GOOD_EFFECT);
+                    ADJUST_SCORE(WEAK_EFFECT);
                     }
             }
         else if (aiData ->hpPercents[battlerAtk] >= 40
@@ -4856,7 +4865,7 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
                 if (RandomPercentage(RNG_AI_CUSTOM_AI_THIRTY_PERCENT, CUSTOM_AI_THIRTY_PERCENT))
                     {
                     DebugPrintf("boom above 40");
-                    ADJUST_SCORE(GOOD_EFFECT);
+                    ADJUST_SCORE(WEAK_EFFECT);
                     }
             }
         else if (aiData ->hpPercents[battlerAtk] >= 10
@@ -4865,13 +4874,13 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
                 if (RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT))
                     {
                     DebugPrintf("boom above 10");
-                    ADJUST_SCORE(GOOD_EFFECT);
+                    ADJUST_SCORE(WEAK_EFFECT);
                     }
             }
         else
             {
                 if (RandomPercentage(RNG_AI_CUSTOM_AI_SEVENTY_PERCENT, CUSTOM_AI_SEVENTY_PERCENT))
-                    ADJUST_SCORE(GOOD_EFFECT);
+                    ADJUST_SCORE(WEAK_EFFECT);
             }
         break;
     }
@@ -5317,6 +5326,7 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
             ADJUST_SCORE(BEST_DAMAGE_MOVE);
         break;
     case EFFECT_MEAN_LOOK:
+    case EFFECT_OCTOLOCK:
         if (ShouldTrap(battlerAtk, battlerDef, move))
             ADJUST_SCORE(BEST_DAMAGE_MOVE);
         break;
@@ -5372,7 +5382,8 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
     case EFFECT_TELEPORT: // Either remove or add better logic
         //if (!(gBattleTypeFlags & BATTLE_TYPE_TRAINER) || !IsOnPlayerSide(battlerAtk))
         //    ADJUST_SCORE(BEST_DAMAGE_MOVE);
-        if (CanTargetFaintAi(battlerDef, battlerAtk))
+        if (CanTargetFaintAi(battlerDef, battlerAtk)
+        && (AI_IsFaster(battlerAtk, battlerDef, move, predictedMoveSpeedCheck, DONT_CONSIDER_PRIORITY)))
             ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
         else if (!gDisableStructs[battlerAtk].isFirstTurn)
             {
@@ -6795,7 +6806,7 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
         if (!(gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_POWERFUL_STATUS))
         {
             if (!(gFieldStatuses & STATUS_FIELD_TRICK_ROOM) && ShouldSetFieldStatus(battlerAtk, STATUS_FIELD_TRICK_ROOM))
-                ADJUST_SCORE(GOOD_EFFECT + 2);
+                ADJUST_SCORE(GOOD_EFFECT + 1);
             // Set it for next pokemon in singles.
             //else if (!(gFieldStatuses & STATUS_FIELD_TRICK_ROOM) && !hasPartner && (CountUsablePartyMons(battlerAtk) != 0))
             //    ADJUST_SCORE(DECENT_EFFECT);
@@ -6969,7 +6980,7 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
         {
             if (!AI_IsSlower(battlerAtk, battlerDef, aiData->partnerMove, predictedMoveSpeedCheck, DONT_CONSIDER_PRIORITY)
             || (!IS_BATTLER_OF_TYPE(battlerDef, TYPE_DARK) && aiData->abilities[battlerAtk] == ABILITY_PRANKSTER))
-                ADJUST_SCORE(WEAK_EFFECT);
+                ADJUST_SCORE(BEST_DAMAGE_MOVE);
         }
         else
             ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
@@ -7041,8 +7052,8 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
             ADJUST_SCORE(BEST_DAMAGE_MOVE);
         break;
     case EFFECT_LUCKY_CHANT:
-        if (isBattle1v1 && CountUsablePartyMons(battlerDef) > 0)
-            ADJUST_SCORE(GOOD_EFFECT);
+        if (!(gSideStatuses[GetBattlerSide(battlerAtk)] & SIDE_STATUS_LUCKY_CHANT))
+            ADJUST_SCORE(BEST_DAMAGE_MOVE);
         break;
     case EFFECT_MAGNET_RISE:
     /*
@@ -7861,6 +7872,15 @@ static s32 AI_CheckViability(u32 battlerAtk, u32 battlerDef, u32 move, s32 score
             enum BattleMoveEffects effect = GetMoveEffect(move);
             if (gAiThinkingStruct->aiFlags[battlerAtk] & (AI_FLAG_RISKY | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE) 
                     && IsBestDmgMove(battlerAtk, battlerDef, AI_ATTACKING, move)
+                    && effect == EFFECT_HIT_ESCAPE
+                    && (CountUsablePartyMons(battlerAtk) == 0))
+            {
+                ADJUST_SCORE(BEST_DAMAGE_MOVE);
+                    if (RandomPercentage(RNG_AI_CUSTOM_AI_TWENTY_PERCENT, CUSTOM_AI_TWENTY_PERCENT)) // newly added rnb +2
+                        ADJUST_SCORE(2);
+            }
+            else if (gAiThinkingStruct->aiFlags[battlerAtk] & (AI_FLAG_RISKY | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE) 
+                    && IsBestDmgMove(battlerAtk, battlerDef, AI_ATTACKING, move)
                     && effect != EFFECT_FINAL_GAMBIT
                     && effect != EFFECT_EXPLOSION
                     && effect != EFFECT_MISTY_EXPLOSION
@@ -7874,15 +7894,7 @@ static s32 AI_CheckViability(u32 battlerAtk, u32 battlerDef, u32 move, s32 score
                     && effect != EFFECT_METAL_BURST
                     && effect != EFFECT_SHELL_TRAP)
             {
-                ADJUST_SCORE(BEST_DAMAGE_MOVE);
-                    if (RandomPercentage(RNG_AI_CUSTOM_AI_TWENTY_PERCENT, CUSTOM_AI_TWENTY_PERCENT)) // newly added rnb +2
-                        ADJUST_SCORE(2);
-            }
-            else if (gAiThinkingStruct->aiFlags[battlerAtk] & (AI_FLAG_RISKY | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE) 
-                    && IsBestDmgMove(battlerAtk, battlerDef, AI_ATTACKING, move)
-                    && effect == EFFECT_HIT_ESCAPE
-                    && (CountUsablePartyMons(battlerAtk) == 0))
-            {
+                DebugPrintf("move %d", move);
                 ADJUST_SCORE(BEST_DAMAGE_MOVE);
                     if (RandomPercentage(RNG_AI_CUSTOM_AI_TWENTY_PERCENT, CUSTOM_AI_TWENTY_PERCENT)) // newly added rnb +2
                         ADJUST_SCORE(2);
@@ -8947,6 +8959,7 @@ static s32 AI_AstralTagPartner(u32 battlerAtk, u32 battlerDef, u32 move, s32 sco
     u32 battlerAtkPartner = GetPartnerBattler(battlerAtk);
     //u32 i;
     bool32 hasPartner = HasPartner(battlerAtk);
+    u32 predictedMove = GetIncomingMoveAstral(battlerAtk, battlerDef, gAiLogicData);
 
     switch (moveEffect)
     {
@@ -9070,6 +9083,40 @@ static s32 AI_AstralTagPartner(u32 battlerAtk, u32 battlerDef, u32 move, s32 sco
         }
         case EFFECT_SNATCH:
         {
+            u32 lastUsedMove = gLastMoves[battlerAtk];
+
+            //if (lastUsedMove == MOVE_SNATCH)
+            if (GetMoveCategory(lastUsedMove) == DAMAGE_CATEGORY_STATUS)
+            {
+                ADJUST_SCORE(-10);
+                    break;
+            }
+            else if (predictedMove != MOVE_NONE && IsEligibleForAstralSnatch(predictedMove))
+            {
+                switch (predictedMove)
+                {
+                    case MOVE_AURORA_VEIL:
+                    case MOVE_TAILWIND:
+                    case MOVE_SUBSTITUTE:
+                    case MOVE_REFLECT:
+                    case MOVE_LIGHT_SCREEN:
+                        ADJUST_SCORE(+15);
+                        break;
+                    default:
+                        if (gDisableStructs[battlerAtk].isFirstTurn)
+                        {
+                            ADJUST_SCORE(+2);
+                            break;
+                        }
+                        else 
+                        {
+                            ADJUST_SCORE(+3);
+                            break;
+                        }
+                        break;
+                }
+            }
+            DebugPrintf("predictedMove %d, lastUsedMove %d", predictedMove, lastUsedMove);
             break;   
         }
         case EFFECT_KNOCK_OFF:

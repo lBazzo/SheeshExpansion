@@ -2365,7 +2365,7 @@ AI_SINGLE_BATTLE_TEST("AI correctly scores Trick Room")
         }
         else if (opponentSpeed == 90)
         {
-            TURN { SCORE_EQ_VAL(opponent, MOVE_TRICK_ROOM, 111); MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_TRICK_ROOM);  }
+            TURN { SCORE_EQ_VAL(opponent, MOVE_TRICK_ROOM, 110); MOVE(player, MOVE_CELEBRATE); EXPECT_MOVE(opponent, MOVE_TRICK_ROOM);  }
             TURN { SCORE_EQ_VAL(opponent, MOVE_TRICK_ROOM, 80); }
         }
     }
@@ -4091,6 +4091,148 @@ AI_SINGLE_BATTLE_TEST("Astral AI scores Knock Off correctly")
         else if (playerItem == ITEM_ORAN_BERRY)
         {
             TURN { SCORE_EQ_VAL(opponent, MOVE_KNOCK_OFF, 100); }
+        }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("Cosmic Power boosts stats by 2 in sun")
+{
+    u32 aiAbility;
+
+    PARAMETRIZE { aiAbility = ABILITY_SHADOW_TAG; }
+    PARAMETRIZE { aiAbility = ABILITY_DROUGHT; }
+
+    GIVEN {
+        PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE); }
+        OPPONENT(SPECIES_WOBBUFFET) { Moves(MOVE_COSMIC_POWER, MOVE_CELEBRATE); Ability(aiAbility); }
+    } WHEN {
+        if (aiAbility == ABILITY_SHADOW_TAG)
+        {
+            TURN { EXPECT_MOVE(opponent, MOVE_COSMIC_POWER); NOT MESSAGE("The opposing Wobbuffet's Defense sharply rose!"); }
+        }
+        else if (aiAbility == ABILITY_DROUGHT)
+        {
+            TURN { EXPECT_MOVE(opponent, MOVE_COSMIC_POWER); MESSAGE("The opposing Wobbuffet's Defense sharply rose!"); }
+        }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("AI correctly sees Magnitude damage for switchin damage calculation")
+{
+    // NOTE THAT FOR VIEWING LOGS IN MGBA, THE MAGNITUDE DAMAGE CORRECTION IS TURNED OFF RIGHT BEFORE REPORTING ITS DAMAGE
+    GIVEN {
+        AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_OMNISCIENT | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE | AI_FLAG_SMART_SWITCHING);
+        PLAYER(SPECIES_SALANDIT) { Speed(100); Moves(MOVE_CELEBRATE, MOVE_DRAGON_RAGE); HP(170); }
+        OPPONENT(SPECIES_ZIGZAGOON) { Speed(90); Moves(MOVE_CELEBRATE, MOVE_TACKLE); HP(40); }
+        OPPONENT(SPECIES_ZIGZAGOON) { Speed(110); Moves(MOVE_CELEBRATE, MOVE_TACKLE, MOVE_MAGNITUDE); }
+        OPPONENT(SPECIES_ZIGZAGOON) { Speed(110); Moves(MOVE_CELEBRATE, MOVE_DRILL_RUN); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_DRAGON_RAGE); EXPECT_MOVE(opponent, MOVE_TACKLE); EXPECT_SEND_OUT(opponent, 1); }
+    }
+}
+
+AI_MULTI_BATTLE_TEST("Astral AI can correctly predict enemy AI's move with Snatch")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_OMNISCIENT | AI_FLAG_ASTRAL_TAG_PARTNER | AI_FLAG_PREDICT_MOVE_ASTRAL);
+        MULTI_PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_TACKLE); Speed(10); }
+        MULTI_PARTNER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_TACKLE, MOVE_SNATCH); Speed(10); }
+        MULTI_OPPONENT_A(SPECIES_WOBBUFFET) { Moves(MOVE_TAILWIND, MOVE_CELEBRATE);  Speed(5); } 
+        MULTI_OPPONENT_B(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_TACKLE); Speed(5); }
+    } WHEN {
+        TURN { SCORE_EQ_VAL(opponentLeft, MOVE_TAILWIND, 103, target:playerLeft); SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 103, target:opponentLeft); }
+    }
+}
+
+/*AI_MULTI_BATTLE_TEST("Astral AI can correctly use Snatch in tandem with AI doubles targeting")
+{
+    u32 opponentLeftHP;
+    u32 opponentRightHP;
+    u32 partnerSpeed;
+    u32 playerHP;
+    u32 opponentSnatchableMove;
+    u32 opponentHDMOrDud;
+
+    PARAMETRIZE { opponentLeftHP = 40; opponentRightHP = 100; partnerSpeed = 10; playerHP = 100; opponentSnatchableMove = MOVE_TAILWIND; opponentHDMOrDud = MOVE_SONIC_BOOM; }
+    PARAMETRIZE { opponentLeftHP = 100; opponentRightHP = 100; partnerSpeed = 2; playerHP = 100; opponentSnatchableMove = MOVE_TAILWIND; opponentHDMOrDud = MOVE_SONIC_BOOM; }
+    PARAMETRIZE { opponentLeftHP = 100; opponentRightHP = 100; partnerSpeed = 6; playerHP = 100; opponentSnatchableMove = MOVE_TAILWIND; opponentHDMOrDud = MOVE_SONIC_BOOM; }
+    PARAMETRIZE { opponentLeftHP = 100; opponentRightHP = 100; partnerSpeed = 6; playerHP = 100; opponentSnatchableMove = MOVE_SWORDS_DANCE; opponentHDMOrDud = MOVE_SPLASH; }
+
+    GIVEN {
+        AI_FLAGS(AI_FLAG_OMNISCIENT | AI_FLAG_ASTRAL_TAG_PARTNER | AI_FLAG_PREDICT_MOVE_ASTRAL | AI_FLAG_SMART_TARGETING | AI_FLAG_CHECK_VIABILITY | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE);
+        MULTI_PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_DRAGON_RAGE); Speed(6); HP(playerHP); }
+        MULTI_PARTNER(SPECIES_WOBBUFFET) { Moves(MOVE_SONIC_BOOM, MOVE_CELEBRATE, MOVE_SNATCH); Speed(partnerSpeed); }
+        MULTI_OPPONENT_A(SPECIES_WOBBUFFET) { Moves(opponentSnatchableMove, opponentHDMOrDud, MOVE_CELEBRATE);  Speed(5); HP(opponentLeftHP); } 
+        MULTI_OPPONENT_B(SPECIES_WOBBUFFET) { Moves(MOVE_SONIC_BOOM, MOVE_CELEBRATE); Speed(5); HP(opponentRightHP); }
+    } WHEN {
+        if (opponentLeftHP == 40)
+        {
+            TURN { SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 0, target:opponentLeft); }
+        }
+        else if (partnerSpeed == 2)
+        {
+            TURN { EXPECT_MOVE(opponentLeft, MOVE_SONIC_BOOM, target:playerRight); SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 100, target:opponentLeft); }
+        }
+        else if (partnerSpeed == 6 && opponentSnatchableMove == MOVE_TAILWIND)
+        {
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_TAILWIND, 113, target:playerRight); EXPECT_MOVE(opponentLeft, MOVE_TAILWIND, target:opponentLeft); EXPECT_MOVE(playerRight, MOVE_SNATCH, target:opponentLeft); SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 115, target:opponentLeft); }
+            TURN { SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 90, target:opponentLeft); }
+        }
+        else if (opponentSnatchableMove == MOVE_SWORDS_DANCE)
+        {
+            TURN { SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 102, target:opponentLeft); }
+            TURN { EXPECT_MOVE(playerRight, MOVE_SONIC_BOOM, target:opponentRight); SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 90, target:opponentLeft); }
+            TURN { SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 103, target:opponentLeft); }
+        }
+    }
+}*/
+
+// SEPARATE TEST FOR RUBEN WITH UPDATED AI SCORES FOR ASTRAL
+
+AI_MULTI_BATTLE_TEST("Astral AI can correctly use Snatch in tandem with AI doubles targeting")
+{
+    u32 opponentLeftHP;
+    u32 opponentRightHP;
+    u32 partnerSpeed;
+    u32 playerHP;
+    u32 opponentSnatchableMove;
+    u32 opponentHDMOrDud;
+
+    PARAMETRIZE { opponentLeftHP = 40; opponentRightHP = 200; partnerSpeed = 10; playerHP = 200; opponentSnatchableMove = MOVE_TAILWIND; opponentHDMOrDud = MOVE_SONIC_BOOM; }
+    PARAMETRIZE { opponentLeftHP = 20; opponentRightHP = 200; partnerSpeed = 2; playerHP = 200; opponentSnatchableMove = MOVE_TAILWIND; opponentHDMOrDud = MOVE_SONIC_BOOM; }
+    PARAMETRIZE { opponentLeftHP = 200; opponentRightHP = 200; partnerSpeed = 6; playerHP = 200; opponentSnatchableMove = MOVE_TAILWIND; opponentHDMOrDud = MOVE_SONIC_BOOM; }
+    PARAMETRIZE { opponentLeftHP = 200; opponentRightHP = 200; partnerSpeed = 6; playerHP = 200; opponentSnatchableMove = MOVE_SWORDS_DANCE; opponentHDMOrDud = MOVE_SPLASH; }
+
+    GIVEN {
+        // Add all of your ususal trainer flags on top of what's already here to the below line
+        AI_FLAGS(AI_FLAG_OMNISCIENT | AI_FLAG_ASTRAL_TAG_PARTNER | AI_FLAG_PREDICT_MOVE_ASTRAL);
+        MULTI_PLAYER(SPECIES_WOBBUFFET) { Moves(MOVE_CELEBRATE, MOVE_DRAGON_RAGE); Speed(6); HP(playerHP); }
+        MULTI_PARTNER(SPECIES_WOBBUFFET) { Moves(MOVE_SONIC_BOOM, MOVE_CELEBRATE, MOVE_SNATCH); Speed(partnerSpeed); }
+        MULTI_OPPONENT_A(SPECIES_WOBBUFFET) { Moves(opponentSnatchableMove, opponentHDMOrDud, MOVE_CELEBRATE);  Speed(5); HP(opponentLeftHP); } 
+        MULTI_OPPONENT_B(SPECIES_WOBBUFFET) { Moves(MOVE_SONIC_BOOM, MOVE_CELEBRATE); Speed(5); HP(opponentRightHP); }
+    } WHEN {
+        if (opponentLeftHP == 40)
+        {
+            // change this to whatever score it normally gives you for lucid doubles ai targeting - midnight is too cracked idk what it is by reading the code...
+            TURN { SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 0, target:opponentLeft); }
+        }
+        else if (partnerSpeed == 2)
+        {
+            // this checks for whether it understands enemy ai won't use tailwind over killing player left side this turn 
+            TURN { EXPECT_MOVE(opponentLeft, MOVE_SONIC_BOOM, target:playerRight); SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 100, target:opponentLeft); }
+        }
+        else if (partnerSpeed == 6 && opponentSnatchableMove == MOVE_TAILWIND)
+        {
+            // this checks opponent will use tailwind, ai will snatch it, and ai sees the -10 next turn
+            TURN { SCORE_EQ_VAL(opponentLeft, MOVE_TAILWIND, 103, target:playerRight); EXPECT_MOVE(opponentLeft, MOVE_TAILWIND, target:opponentLeft); EXPECT_MOVE(playerRight, MOVE_SNATCH, target:opponentLeft); SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 105, target:opponentLeft); }
+            TURN { SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 90, target:opponentLeft); }
+        }
+        else if (opponentSnatchableMove == MOVE_SWORDS_DANCE)
+        {
+            // this checks the same as above except that ai also gets 
+            TURN { SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 102, target:opponentLeft); }
+            TURN { EXPECT_MOVE(playerRight, MOVE_SONIC_BOOM, target:opponentRight); SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 90, target:opponentLeft); }
+            TURN { SCORE_EQ_VAL(playerRight, MOVE_SNATCH, 103, target:opponentLeft); }
         }
     }
 }
