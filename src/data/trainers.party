@@ -2919,7 +2919,7 @@ Hasty Nature
 - Protect  
 
 Lucario @ Lum Berry  
-Ability: Steadfast  
+Ability: Inner Focus  
 Level: 46    
 Hasty Nature  
 - Dark Pulse  
@@ -8321,14 +8321,14 @@ Timid Nature
 - Grass Knot  
 - Hypnosis  
 
-Lucario @ Focus Sash  
+Kingambit @ Focus Sash  
 Ability: Inner Focus  
-Level: 65  
-Jolly Nature  
-- Reversal  
-- Trailblaze  
-- Cross Chop  
-- Meteor Mash  
+Level: 65   
+Adamant Nature  
+- Swords Dance  
+- Sucker Punch  
+- Zen Headbutt  
+- Iron Head  
 
 Tornadus @ Wacan Berry  
 Ability: Defiant  
@@ -8419,51 +8419,14 @@ IVs: 0 Spe
 - Sing  
 
 Regice @ Focus Band  
-Ability: Clear Body  
-Level: 65  
+Ability: No Guard  
+Level: 67  
 Quiet Nature  
 IVs: 0 Spe  
-- Blizzard  
+- Freeze-Dry  
 - Ancient Power  
 - Zap Cannon  
 - Focus Blast    
-
-=== TRAINER_ARIANA_1 ===
-Name: Ariana /*1 Rocket Hideout*/
-Class: Rocket Admin
-Pic: Ariana
-Gender: Male
-Music: Rocket
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
-Mugshot: DarkRed
-
-Wigglytuff @ Focus Sash  
-Ability: Competitive  
-Level: 65   
-Mild Nature   
-- Dazzling Gleam  
-- Thunderbolt  
-- Misty Explosion  
-- Flamethrower  
-
-Nidoqueen @ Life Orb  
-Ability: Sheer Force  
-Level: 65   
-Modest Nature  
-- Earth Power  
-- Moonblast  
-- Thunderbolt  
-- Sludge Bomb  
-
-Jirachi @ Iapapa Berry  
-Ability: Serene Grace  
-Level: 67  
-Jolly Nature  
-- Meteor Mash  
-- Drain Punch  
-- Psycho Cut  
-- Helping Hand  
 
 === TRAINER_ARCHER_TAG ===
 Name: Archer /*1 Rocket Hideout*/
@@ -8471,7 +8434,7 @@ Class: Rocket Admin
 Pic: Archer
 Gender: Male
 Music: Rocket
-Double Battle: No
+Battle Type: Doubles /*2*/
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 Mugshot: DarkRed
 Starting Status: Spikes Player L1
@@ -8500,15 +8463,53 @@ Level: 67
 Adamant Nature  
 - Wood Hammer 
 - Ivy Cudgel  
-- Low Kick  
+- Hammer Arm  
 - Spiky Shield 
 
-=== PARTNER_LANCE ===
+=== TRAINER_ARIANA_1 ===
+Name: Ariana /*1 Rocket Hideout*/
+Class: Rocket Admin
+Pic: Ariana
+Gender: Male
+Music: Rocket
+Battle Type: Doubles /*2*/
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
+Mugshot: DarkRed
+
+Wigglytuff @ Focus Sash  
+Ability: Competitive  
+Level: 65   
+Mild Nature   
+- Dazzling Gleam  
+- Thunderbolt  
+- Misty Explosion  
+- Flamethrower  
+
+Nidoqueen @ Life Orb  
+Ability: Sheer Force  
+Level: 65   
+Modest Nature  
+- Earth Power  
+- Moonblast  
+- Thunderbolt  
+- Sludge Bomb  
+
+Jirachi @ Iapapa Berry  
+Ability: Serene Grace  
+Level: 67  
+Jolly Nature  
+- Meteor Mash  
+- Drain Punch  
+- Zen Headbutt  
+- Cosmic Power  
+
+=== TRAINER_LANCE_PARTNER ===
 Name: Lance /*1 Rocket Hideout*/
 Class: Rival
 Pic: Champion Lance
 Gender: Male
 Music: Male
+Double Battle: No
 Back Pic: Lance
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING / AI_FLAG_TAG_PARTNER
 
@@ -8517,9 +8518,9 @@ Ability: Regenerator
 Level: 65    
 Hasty Nature  
 - Rapid Spin  
-- Iron Tail  
+- Spin Out  
 - Draco Meteor  
-- Knock Off  
+- Super Fang  
 
 Tyrantrum @ Focus Sash  
 Ability: Strong Jaw  
@@ -8549,60 +8550,60 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING / AI_FLAG_SMART_TERA
 Mugshot: Pink
 
-Empoleon @ Air Balloon  
-Ability: Competitive  
+Iron Treads @ Assault Vest  
+Ability: Soundproof  
 Level: 70   
-Relaxed Nature  
-- Scald  
+Adamant Nature  
 - Earthquake  
-- Ice Beam  
-- Protect  
+- Ice Spinner  
+- Supercell Slam  
+- Stone Edge 
 
-Togekiss @ Silk Scarf  
+Togekiss @ Covert Cloak  
 Ability: Super Luck  
-Level: 70    
-Modest Nature  
+Level: 70  
+Bold Nature    
 - Boomburst  
 - Aura Sphere  
-- Dazzling Gleam  
-- Tailwind  
+- Shadow Ball  
+- Tailwind 
 
-Gothitelle @ Eject Button  
-Ability: Shadow Tag  
-Level: 70    
-Modest Nature  
-- Fake Out  
-- Psychic  
-- Thunderbolt  
-- Focus Blast  
-
-Gallade @ Focus Sash  
-Ability: Steadfast  
-Level: 70    
-Jolly Nature  
+Hoopa-Unbound @ Tanga Berry  
+Ability: Telepathy  
+Level: 70   
+Naive Nature  
 - Helping Hand  
-- Drain Punch  
-- Psycho Cut  
-- Shadow Claw  
+- Hyperspace Fury  
+- Hyperspace Hole  
+- Skitter Smack  
 
-Sinistcha @ Kasib Berry  
+Lucario @ Focus Sash  
+Ability: Prankster  
+Level: 70  
+Jolly Nature  
+- Mat Block  
+- Iron Head  
+- Drain Punch  
+- Wicked Blow 
+
+Sinistcha @ Sitrus Berry  
 Ability: Hospitality  
-Level: 70    
-Modest Nature  
+Level: 70  
+Calm Nature  
 - Matcha Gotcha  
 - Shadow Ball  
-- Scald  
-- Life Dew  
+- Rage Powder  
+- Heal Pulse  
 
 Entei @ Iapapa Berry  
 Ability: Inner Focus  
 Level: 70  
 Tera Type: Fire  
-Hasty Nature  
+Timid Nature  
 IVs: 31 HP / 30 Atk / 31 Def / 30 SpA / 31 SpD / 31 Spe 
 - Eruption  
-- Sacred Fire  
-- Stone Edge  
+- Ancient Power  
+- Burning Bulwark 
 - Hidden Power Grass
 
 === TRAINER_DARACH ===
@@ -8616,37 +8617,37 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 Mugshot: Blue
 
 Empoleon @ Quick Claw  
-Ability: Torrent  
+Ability: Mirror Armor  
 Level: 70    
 Modest Nature  
 - Stealth Rock  
-- Surf  
+- Scald  
 - Flash Cannon  
 - Ice Beam  
 
-Hydrapple @ Eject Pack  
-Ability: Regenerator  
-Level: 70  
-Modest Nature  
-- Draco Meteor  
-- Leaf Storm  
-- Hydro Pump  
-- Earth Power  
-
-Staraptor @ Life Orb  
-Ability: Reckless  
+Gliscor @ Flying Gem  
+Ability: Bug Eyed 
 Level: 70   
+Adamant Nature  
+- U-turn  
+- Earthquake  
+- Acrobatics  
+- Tailwind  
+
+Lilligant-Hisui @ Coba Berry  
+Ability: Sharpness  
+Level: 70  
 Jolly Nature  
-- Brave Bird  
-- Superpower  
-- Double-Edge  
-- Final Gambit  
+- Leaf Blade  
+- Sacred Sword  
+- Psycho Cut  
+- Victory Dance    
 
 Entei @ Sitrus Berry  
 Ability: Inner Focus  
 Level: 70  
 Tera Type: Normal  
-Adamant Nature  
+Jolly Nature  
 - Sacred Fire  
 - Extreme Speed  
 - Stone Edge  
@@ -8665,17 +8666,17 @@ Mugshot: Pink
 Gothitelle @ Focus Sash  
 Ability: Shadow Tag  
 Level: 70  
-Timid Nature    
+Modest Nature    
 - Psychic  
 - Thunderbolt  
-- Focus Blast  
-- Foul Play  
+- Dark Pulse 
+- Mirror Coat  
 
-Togekiss @ Sharp Beak  
-Ability: Super Luck  
-Level: 70   
-Modest Nature   
-- Air Slash  
+Togekiss @ Enigma Berry  
+Ability: Serene Grace  
+Level: 70  
+Bold Nature   
+- Roost  
 - Fire Blast  
 - Moonblast  
 - Thunder Wave  
@@ -8689,15 +8690,15 @@ Impish Nature
 - Body Press  
 - Ruination  
 
-Hoopa @ Power Herb  
+Hoopa @ Ghost Gem  
 Ability: Magician  
 Level: 70  
-Tera Type: Dark  
+Tera Type: Fairy  
 Adamant Nature  
-- Phantom Force  
-- Knock Off  
-- Drain Punch  
-- Shadow Sneak  
+- Shadow Punch  
+- Circle Throw  
+- Tera Blast  
+- Shadow Sneak   
 
 === TRAINER_RONALD ===
 Name: Ronald
@@ -8710,48 +8711,57 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Slowbro-Galar @ Icy Rock  
 Ability: Quick Draw  
-Level: 67  
-Quiet Nature  
+Level: 66   
+Sassy Nature  
 - Chilly Reception  
 - Shell Side Arm  
 - Surf  
 - Flamethrower  
 
-Abomasnow @ Enigma Berry  
-Ability: Thick Fat  
-Level: 68   
-Sassy Nature  
-- Snowscape  
-- Blizzard  
-- Sappy Seed  
-- Focus Blast  
-
 Mamoswine @ Clear Amulet  
 Ability: Snow Cloak  
-Level: 67  
+Level: 68  
 Adamant Nature  
 - Snowscape  
 - Sand Tomb  
 - Avalanche  
-- Knock Off 
+- Knock Off  
 
-Glaceon @ Rocky Helmet  
-Ability: Ice Scales  
-Level: 67   
-Modest Nature   
-- Snowscape  
-- Icy Wind  
-- Moonblast  
-- Earth Power  
+Vanilluxe @ Petaya Berry  
+Ability: Slush Rush  
+Level: 68  
+Modest Nature  
+- Aurora Veil  
+- Ice Beam  
+- Dazzling Gleam  
+- Dark Pulse  
 
-Baxcalibur @ Leftovers  
+Walrein @ Leftovers  
 Ability: Ice Body  
-Level: 66   
+Level: 68  
+Bold Nature   
+- Snowscape  
+- Captivate  
+- Hydro Pump  
+- Blizzard 
+
+Weavile @ Red Card  
+Ability: Inner Focus  
+Level: 67   
 Jolly Nature  
-- Dragon Dance  
-- Dragon Rush  
-- Earthquake  
-- Icicle Crash  
+- Snowscape  
+- Aurora Veil  
+- Ice Punch  
+- Knock Off  
+
+Mr. Mime-Galar @ Weakness Policy  
+Ability: Filter  
+Level: 69  
+Timid Nature   
+- Stored Power  
+- Charge Beam  
+- Aurora Beam  
+- Calm Mind      
 
 === TRAINER_BRAD ===
 Name: Brad
@@ -8760,12 +8770,12 @@ Pic: Expert M
 Gender: Male
 Music: Rich
 Battle Type: Doubles /*2*/
-Starting Status: Snow
+Starting Status: Snow 
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
 Mr. Rime @ Focus Sash  
 Ability: Ice Body  
-Level: 66   
+Level: 68   
 Modest Nature  
 - Fake Out  
 - Protect  
@@ -8774,7 +8784,7 @@ Modest Nature
 
 Rotom-Frost @ Assault Vest  
 Ability: Levitate  
-Level: 66  
+Level: 68  
 Timid Nature  
 - Blizzard  
 - Thunderbolt  
@@ -8783,11 +8793,11 @@ Timid Nature
 
 Rapidash @ Expert Belt  
 Ability: Flame Body  
-Level: 66   
+Level: 68   
 Naive Nature  
 - Overheat  
 - Triple Axel  
-- High Jump Kick  
+- Headlong Rush  
 - Megahorn
 
 === TRAINER_ROXANNE ===
@@ -8797,12 +8807,12 @@ Pic: Expert F
 Gender: Male
 Music: Intense
 Battle Type: Doubles /*2*/
-Starting Status: Snow
+Starting Status: Snow 
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
-Frosmoth @ Silver Powder  
+Frosmoth @ Charti Berry  
 Ability: Ice Scales  
-Level: 66   
+Level: 68   
 Modest Nature   
 - Blizzard  
 - Bug Buzz  
@@ -8811,7 +8821,7 @@ Modest Nature
 
 Sandslash-Alola @ Life Orb  
 Ability: Slush Rush  
-Level: 66    
+Level: 68    
 Jolly Nature  
 - Spin Out  
 - Icicle Crash  
@@ -8820,7 +8830,7 @@ Jolly Nature
 
 Iron Thorns @ Blunder Policy  
 Ability: Quark Drive  
-Level: 66   
+Level: 68   
 Adamant Nature  
 - Stone Edge  
 - Supercell Slam  
@@ -8855,27 +8865,27 @@ Adamant Nature
 - Stealth Rock  
 - Focus Punch  
 
-Weavile @ Chople Berry  
-Ability: Inner Focus  
-Level: 66   
-Jolly Nature  
-- Ice Punch  
-- Knock Off  
-- Low Kick  
-- Counter  
+Baxcalibur @ Leftovers  
+Ability: Ice Body  
+Level: 68   
+Careful Nature  
+- Protect  
+- Stockpile  
+- Dragon Tail  
+- Iron Tail  
 
 Arctozolt @ Lum Berry  
 Ability: Slush Rush  
-Level: 65   
-Hasty Nature  
+Level: 67   
+Jolly Nature  
 - Bolt Beak  
-- Freeze-Dry  
-- Hydro Pump  
+- Icicle Crash  
+- Aqua Tail  
 - Stomping Tantrum  
 
 Castform @ Assault Vest  
 Ability: Forecast  
-Level: 67   
+Level: 69   
 Modest Nature   
 - Blizzard  
 - Fire Blast  
@@ -8892,50 +8902,59 @@ Double Battle: No
 Starting Status: Hail
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
-Eiscue @ Focus Sash  
+Eiscue @ Assault Vest  
 Ability: Ice Face  
-Level: 69   
+Level: 69  
 Hasty Nature  
-- Aurora Veil  
+- Mirror Coat  
 - Zen Headbutt  
 - Flip Turn  
 - Icy Wind  
 
 Kabutops @ Safety Goggles  
 Ability: Sharpness  
-Level: 68    
+Level: 68  
 Adamant Nature  
 - Stone Axe  
 - Razor Shell  
 - X-Scissor  
-- Rock Polish  
+- Aqua Jet  
 
-Mandibuzz @ Enigma Berry  
+Ninetales-Alola @ Babiri Berry  
+Ability: Snow Cloak  
+Level: 67  
+Timid Nature   
+- Freezy Frost  
+- Aurora Veil  
+- Hypnosis  
+- Nasty Plot  
+
+Mandibuzz @ Leftovers  
 Ability: Overcoat  
 Level: 68   
-Calm Nature   
-- Tailwind  
+Timid Nature   
+- Will-O-Wisp  
 - Parting Shot  
 - Dark Pulse  
-- Hurricane  
+- Bleakwind Storm  
 
-Nidoking @ Life Orb  
-Ability: Sheer Force  
-Level: 67   
-Naive Nature  
-- Earth Power  
-- Sludge Wave  
-- Blizzard  
-- Sucker Punch  
+Espeon @ Enigma Berry  
+Ability: Magic Guard  
+Level: 69   
+Timid Nature    
+- Psybeam  
+- Weather Ball  
+- Barrier  
+- Thunder Wave  
 
 Darmanitan-Galar @ Choice Scarf  
 Ability: Gorilla Tactics  
-Level: 67    
-Adamant Nature  
+Level: 68  
+Jolly Nature  
 - Ice Punch  
 - Earthquake  
 - Cross Chop  
-- Stone Edge
+- Stone Edge  
 
 === TRAINER_DEAN ===
 Name: Dean
@@ -8947,59 +8966,59 @@ Double Battle: No
 Starting Status: Hail
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
-Delphox @ Rocky Helmet  
+Delphox @ Colbur Berry  
 Ability: Magic Guard  
-Level: 68  
-Timid Nature  
+Level: 68   
+Timid Nature    
 - Future Sight  
 - Freezing Glare  
-- Flamethrower  
-- Psywave  
+- Fire Blast  
+- Hypnosis  
 
 Leavanny @ Eject Pack  
 Ability: Overcoat  
-Level: 69  
+Level: 69    
 Hasty Nature  
 - Leaf Storm  
 - X-Scissor  
 - Silk Trap  
-- Leaf Blade  
+- Sappy Seed  
 
 Glastrier @ Leftovers  
 Ability: Chilling Neigh  
-Level: 67  
+Level: 67   
 Careful Nature  
 - Avalanche  
 - High Horsepower  
 - Body Press  
 - Curse  
 
+Revavroom @ Air Balloon  
+Ability: Overcoat  
+Level: 68  
+Adamant Nature  
+- Shift Gear  
+- Iron Head  
+- Noxious Torque  
+- Combat Torque  
+
 Cloyster @ Focus Sash  
 Ability: Skill Link  
-Level: 67   
+Level: 67    
 Careful Nature  
 - Icicle Spear  
 - Rock Blast  
 - Shell Smash  
 - Explosion  
 
-Primarina @ Safety Goggles  
-Ability: Torrent  
-Level: 69   
-Bold Nature   
-- Bouncy Bubble  
-- Draining Kiss  
-- Psychic  
-- Calm Mind  
-
 Cetitan @ Sitrus Berry  
 Ability: Slush Rush  
-Level: 68  
+Level: 68   
 Impish Nature  
 - Ice Fang  
 - Belly Drum  
 - Heavy Slam  
-- High Horsepower    
+- High Horsepower      
 
 === TRAINER_PRYCE_1 ===
 Name: Pryce
@@ -9015,38 +9034,29 @@ Mugshot: LightBlue
 Froslass @ Focus Sash  
 Ability: Snow Cloak  
 Level: 70  
-Timid Nature   
+Timid Nature    
 - Blizzard  
-- Astral Barrage  
+- Shadow Ball  
 - Spikes  
-- Protect  
+- Powder Snow  
 
-Chi-Yu @ Covert Cloak  
+Chi-Yu @ Eject Pack  
 Ability: Beads of Ruin  
 Level: 70  
-Timid Nature   
-- Dark Pulse  
-- Fire Blast  
-- Psychic  
-- Heat Wave  
+Timid Nature  
+- Fiery Wrath  
+- Overheat  
+- Ruination  
+- Ember  
 
 Clefable @ Life Orb  
 Ability: Magic Guard  
 Level: 70  
-Bold Nature  
+Bold Nature   
 - Follow Me  
 - Flamethrower  
 - Blizzard  
 - Thunderbolt  
-
-Chien-Pao @ Chople Berry  
-Ability: Sword of Ruin  
-Level: 70  
-Jolly Nature  
-- Crunch  
-- Mountain Gale  
-- Pursuit  
-- Swords Dance  
 
 Arctovish @ Choice Band  
 Ability: Slush Rush  
@@ -9055,6 +9065,15 @@ Jolly Nature
 - Fishious Rend  
 - Icicle Crash  
 
+Chien-Pao @ Chople Berry  
+Ability: Sword of Ruin  
+Level: 70  
+Jolly Nature  
+- Crunch  
+- Ice Punch  
+- Pursuit  
+- Play Rough  
+
 Urshifu-Rapid-Strike @ Safety Goggles  
 Ability: Unseen Fist  
 Level: 70  
@@ -9062,7 +9081,7 @@ Jolly Nature
 - Jet Punch  
 - Surging Strikes  
 - Close Combat  
-- Ice Punch  
+- Stone Edge   
 
 === TRAINER_WHEELER ===
 Name: Wheeler
@@ -10876,7 +10895,7 @@ Jolly Nature
 - Fire Lash  
 
 Empoleon @ Blunder Policy  
-Ability: Torrent  
+Ability: Mirror Armor  
 Level: 75  
 Adamant Nature  
 - Liquidation  
@@ -11652,7 +11671,7 @@ Timid Nature
 - Freeze-Dry  
 
 Lucario @ Life Orb  
-Ability: Steadfast  
+Ability: Inner Focus  
 Level: 75   
 Timid Nature   
 - Focus Blast  
@@ -18305,7 +18324,7 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TERA
 Mugshot: Pink
 
-Indeedee (M) @ Focus Sash  
+Indeedee @ Focus Sash  
 Ability: Psychic Surge    
 Modest Nature  
 IVs: 31 HP / 30 Atk / 31 Def / 30 SpA / 31 SpD / 30 Spe
@@ -18755,7 +18774,7 @@ Adamant Nature
 - Shift Gear  
 - King's Shield  
 
-Basculegion (M) @ Mystic Water  
+Basculegion @ Mystic Water  
 Ability: Adaptability  
 Adamant Nature  
 - Aqua Jet  
@@ -19829,19 +19848,6 @@ AI: Check Bad Move
 
 Dewgong
 Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-=== TRAINER_MARY ===
-Name: MARY
-Class: Swimmer F
-Pic: Swimmer F
-Gender: Male
-Music: Hg Girl 2
-Double Battle: No
-AI: Check Bad Move
-
-Seaking
-Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KATIE ===

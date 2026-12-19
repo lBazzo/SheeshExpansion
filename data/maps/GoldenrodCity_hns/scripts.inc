@@ -749,7 +749,6 @@ GoldenrodCity_EventScript_PunchTutor::
 @TEMPLATE
 @GoldenrodCity_EventScript_Tutor::
 @	msgbox GoldenrodCity_Text_TutorWhichMon, MSGBOX_DEFAULT
-@	setvar VAR_0x8005, MOVE_
 @	call MoveTutor_EventScript_OpenPartyMenu
 @	goto_if_eq VAR_RESULT, 0, GoldenrodCity_EventScript_TutorDeclined
 @	applymovement LOCALID_GOLDENROD_CITY_TUTOR, Common_Movement_FaceRight
@@ -1376,7 +1375,9 @@ GoldenrodCity_EventScript_NeverMissTutor::
 	case 10, GoldenrodCity_EventScript_NeverMissTutorMiracleEye
 	case 11, GoldenrodCity_EventScript_NeverMissTutorSweetScent
 	case 12, GoldenrodCity_EventScript_NeverMissTutorLockOn
-	case 13, GoldenrodCity_EventScript_NeverMissTutorDeclined
+	case 13, GoldenrodCity_EventScript_NeverMissTutorBubblebeam
+	case 14, GoldenrodCity_EventScript_NeverMissTutorAuroraBeam
+	case 15, GoldenrodCity_EventScript_NeverMissTutorDeclined
 	case MULTI_B_PRESSED, GoldenrodCity_EventScript_NeverMissTutorDeclined
 	end
 
@@ -1627,6 +1628,44 @@ GoldenrodCity_EventScript_NeverMissTutorLockOn::
 	release
 	end
 
+GoldenrodCity_EventScript_NeverMissTutorBubblebeam::
+	msgbox GoldenrodCity_Text_NeverMissTutorBubblebeamWhichMon, MSGBOX_DEFAULT
+	setvar VAR_0x8005, MOVE_BUBBLEBEAM
+	call MoveTutor_EventScript_OpenPartyMenu
+	goto_if_eq VAR_RESULT, 0, GoldenrodCity_EventScript_NeverMissTutorDeclined
+	applymovement LOCALID_GOLDENROD_CITY_NEVERMISSTUTOR, Common_Movement_FaceRight
+	msgbox GoldenrodCity_Text_NeverMissTutorTeachingMove, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_GOLDENROD_CITY_NEVERMISSTUTOR, Common_Movement_FacePlayer
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 14, GoldenrodCity_EventScript_NeverMissTutorTeachPlayerBelow
+	call_if_eq VAR_TEMP_1, 13, GoldenrodCity_EventScript_NeverMissTutorTeachPlayerLeft
+	goto_if_set FLAG_TALKED_GOLDENROD_CITY_NEVER_MISS_TUTOR, GoldenrodCity_EventScript_NeverMissTutorFriend
+	msgbox GoldenrodCity_Text_NeverMissTutorMoveTaught, MSGBOX_DEFAULT
+	setflag FLAG_TALKED_GOLDENROD_CITY_NEVER_MISS_TUTOR
+	closemessage
+	release
+	end
+
+GoldenrodCity_EventScript_NeverMissTutorAuroraBeam::
+	msgbox GoldenrodCity_Text_NeverMissTutorAuroraBeamWhichMon, MSGBOX_DEFAULT
+	setvar VAR_0x8005, MOVE_AURORA_BEAM
+	call MoveTutor_EventScript_OpenPartyMenu
+	goto_if_eq VAR_RESULT, 0, GoldenrodCity_EventScript_NeverMissTutorDeclined
+	applymovement LOCALID_GOLDENROD_CITY_NEVERMISSTUTOR, Common_Movement_FaceRight
+	msgbox GoldenrodCity_Text_NeverMissTutorTeachingMove, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_GOLDENROD_CITY_NEVERMISSTUTOR, Common_Movement_FacePlayer
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_1, 14, GoldenrodCity_EventScript_NeverMissTutorTeachPlayerBelow
+	call_if_eq VAR_TEMP_1, 13, GoldenrodCity_EventScript_NeverMissTutorTeachPlayerLeft
+	goto_if_set FLAG_TALKED_GOLDENROD_CITY_NEVER_MISS_TUTOR, GoldenrodCity_EventScript_NeverMissTutorFriend
+	msgbox GoldenrodCity_Text_NeverMissTutorMoveTaught, MSGBOX_DEFAULT
+	setflag FLAG_TALKED_GOLDENROD_CITY_NEVER_MISS_TUTOR
+	closemessage
+	release
+	end
+
 GoldenrodCity_EventScript_NeverMissTutorFriend::
 	msgbox GoldenrodCity_Text_NeverMissTutorFriend, MSGBOX_DEFAULT
 	closemessage
@@ -1741,6 +1780,14 @@ GoldenrodCity_Text_NeverMissTutorSweetScentWhichMon:
 
 GoldenrodCity_Text_NeverMissTutorLockOnWhichMon:
 	.string "Lock-On. And which Pokémon will be\n"
+	.string "participating in our experiment?$"	
+
+GoldenrodCity_Text_NeverMissTutorBubblebeamWhichMon:
+	.string "Bubble Beam. And which Pokémon will be\n"
+	.string "participating in our experiment?$"	
+
+GoldenrodCity_Text_NeverMissTutorAuroraBeamWhichMon:
+	.string "Aurora Beam. And which Pokémon will be\n"
 	.string "participating in our experiment?$"	
 
 GoldenrodCity_Text_NeverMissTutorTeachingMove:

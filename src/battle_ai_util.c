@@ -1701,7 +1701,9 @@ bool32 IsEligibleForBestDmgMove(u32 move, u32 battlerAtk)
     switch (GetMoveEffect(move))
     {
     case EFFECT_HIT_ESCAPE:
-        if (CountUsablePartyMons(battlerAtk) == 0)
+        if (IsOnPlayerSide(battlerAtk))
+            return TRUE;
+        else if (CountUsablePartyMons(battlerAtk) == 0)
             return TRUE;
         else 
             return FALSE;
@@ -1731,8 +1733,10 @@ bool32 IsEligibleForBestDmgMove(u32 move, u32 battlerAtk)
             return FALSE;
         break;
     case EFFECT_FOCUS_PUNCH:
-        if (!gBattleMons[battlerAtk].volatiles.substitute
-            && (!(CanAIFaintTarget(battlerAtk, battlerDef, 1))))
+        if (IsOnPlayerSide(battlerAtk))
+            return TRUE;
+        else if (!gBattleMons[battlerAtk].volatiles.substitute
+             && (!(CanAIFaintTarget(battlerAtk, battlerDef, 1))))
             {
                 if (RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT)
                 && (HasDamagingMove(battlerDef)))
@@ -1757,6 +1761,8 @@ bool32 IsEligibleForBestDmgMove(u32 move, u32 battlerAtk)
             return TRUE;
         break;    
     case EFFECT_SUCKER_PUNCH:
+        if (IsOnPlayerSide(battlerAtk))
+            return TRUE;
         if ((gLastMoves[battlerAtk] == MOVE_SUCKER_PUNCH) 
         && (gBattleStruct->battlerState[battlerAtk].suckerPunchTimer > 0) 
         && RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT))
@@ -3012,6 +3018,13 @@ u32 IncreaseStatDownScore(u32 battlerAtk, u32 battlerDef, enum StatChange statCh
         if (gBattleMons[battlerDef].volatiles.cursed)
             tempScore += WEAK_EFFECT;
     */
+        if (AI_IsAbilityOnSide(battlerDef, ABILITY_NO_GUARD)
+         || AI_IsAbilityOnSide(battlerDef, ABILITY_MINDS_EYE))
+        {
+            tempScore += NO_INCREASE;
+            break;
+        }
+    
         if (!IsBestDmgMove(battlerAtk, battlerDef, AI_ATTACKING, move)
         && (gBattleMons[battlerAtk].statStages[STAT_ACC] < MAX_STAT_STAGE))
             tempScore += BEST_DAMAGE_MOVE;
@@ -5848,6 +5861,12 @@ u32 IncreaseStatUpScore(u32 battlerAtk, u32 battlerDef, enum StatChange statChan
             tempScore += DECENT_EFFECT;
         break;
     case STAT_EVASION:
+        if (AI_IsAbilityOnSide(battlerDef, ABILITY_NO_GUARD)
+         || AI_IsAbilityOnSide(battlerDef, ABILITY_MINDS_EYE))
+        {
+            tempScore += NO_INCREASE;
+            break;
+        }
         if (noOfHitsToFaint > 3 || noOfHitsToFaint == UNKNOWN_NO_OF_HITS)
             tempScore += WEAK_EFFECT;
         else

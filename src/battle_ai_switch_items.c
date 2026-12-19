@@ -1870,11 +1870,16 @@ static u32 GetSwitchinHitsToKO(s32 damageTaken, u32 battler)
 
         // Take attack damage for the turn
         currentHP = currentHP - damageTaken;
-
+        //DebugPrintf("GOING IN");
+        //DebugPrintf("damageTaken %d, maxHP %d, currentHP %d, heldItemEffect %d, hitsToKO %d", damageTaken, maxHP, currentHP, heldItemEffect, hitsToKO);
         // One shot prevention effects
         if (damageTaken >= maxHP && startingHP == maxHP && (heldItemEffect == HOLD_EFFECT_FOCUS_SASH || (!opponentCanBreakMold && GetConfig(CONFIG_STURDY) >= GEN_5 && ability == ABILITY_STURDY)) && hitsToKO < 1)
-            currentHP = 1;
-
+            {
+                //DebugPrintf("ADDING ONE HIT TO HITS TO KO HERE");
+                currentHP = 1;
+            }
+        //DebugPrintf("GOING OUT");
+        //DebugPrintf("damageTaken %d, maxHP %d, currentHP %d, heldItemEffect %d, hitsToKO %d", damageTaken, maxHP, currentHP, heldItemEffect, hitsToKO);
         // If mon is still alive, apply weather impact first, as it might KO the mon before it can heal with its item (order is weather -> item -> status)
         //if (currentHP > 0)
         //    currentHP = currentHP - weatherImpact;
@@ -2090,8 +2095,8 @@ static inline bool32 IsFreeSwitch(enum SwitchType switchType, u32 battlerSwitchi
     bool32 movedSecond = GetBattlerTurnOrderNum(battlerSwitchingOut) > GetBattlerTurnOrderNum(opposingBattler) ? TRUE : FALSE;
 
     // Switch out effects
-    if (!IsDoubleBattle()) // Not handling doubles' additional complexity
-    {
+    //if (!IsDoubleBattle()) // Not handling doubles' additional complexity
+    //{
         if (IsSwitchOutEffect(GetMoveEffect(gCurrentMove)) && movedSecond)
             return TRUE;
         if (gAiLogicData->ejectButtonSwitch)
@@ -2105,7 +2110,7 @@ static inline bool32 IsFreeSwitch(enum SwitchType switchType, u32 battlerSwitchi
             // Otherwise, free switch
             return TRUE;
         }
-    }
+    //}
 
     // Post KO check has to be last because the GetMostSuitableMonToSwitchInto call in OpponentHandleChoosePokemon assumes a KO rather than a forced switch choice
     if (switchType == SWITCH_AFTER_KO)
@@ -2427,6 +2432,16 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
             //    AIDamagePercentToPlayer = 1;
             //else damageDealt
                 //AIDamagePercentToPlayer = AIRawDamageToPlayer * 1000 / playerMonHP;
+            if (hitsToKOPlayer == 1
+            && (gBattleMons[opposingBattler].hp == gBattleMons[opposingBattler].maxHP))
+            {
+                if (gItemsInfo[gBattleMons[opposingBattler].item].holdEffect == HOLD_EFFECT_FOCUS_SASH)
+                    hitsToKOPlayer++;
+                else if (!IsMoldBreakerTypeAbility(battler, gAiLogicData->abilities[battler])
+                     && (GetConfig(CONFIG_STURDY) >= GEN_5)
+                     && (gBattleMons[opposingBattler].ability == ABILITY_STURDY))
+                    hitsToKOPlayer++; 
+            }
 
             canSwitchinWin1v1 = CanSwitchinWin1v1(hitsToKOAI, hitsToKOPlayer, isSwitchinFirst, isFreeSwitch);
 

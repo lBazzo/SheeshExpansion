@@ -22,7 +22,7 @@
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "1",
       "script": "MahoganyTown_Gym_EventScript_Clarissa",
       "flag": "0"
@@ -35,7 +35,7 @@
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "1",
       "script": "MahoganyTown_Gym_EventScript_Brad",
       "flag": "0"
@@ -48,8 +48,8 @@
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "1",
       "script": "MahoganyTown_Gym_EventScript_Ronald",
       "flag": "0"
     },
@@ -61,7 +61,7 @@
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "1",
       "script": "MahoganyTown_Gym_EventScript_Douglas",
       "flag": "0"
@@ -74,7 +74,7 @@
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "1",
       "script": "MahoganyTown_Gym_EventScript_Roxanne",
       "flag": "0"
@@ -126,7 +126,7 @@
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "1",
       "script": "MahoganyTown_Gym_EventScript_Dean",
       "flag": "0"
@@ -172,7 +172,7 @@
     {
       "type": "trigger",
       "x": 17,
-      "y": 21,
+      "y": 19,
       "elevation": 0,
       "var": "VAR_GYM_WEATHER_STATE",
       "var_value": "1",
@@ -180,16 +180,7 @@
     },
     {
       "type": "trigger",
-      "x": 12,
-      "y": 25,
-      "elevation": 0,
-      "var": "VAR_GYM_WEATHER_STATE",
-      "var_value": "2",
-      "script": "MahoganyTown_Gym_EventScript_RoxanneAndBrad"
-    },
-    {
-      "type": "trigger",
-      "x": 7,
+      "x": 1,
       "y": 1,
       "elevation": 0,
       "var": "VAR_GYM_WEATHER_STATE",
@@ -198,7 +189,7 @@
     },
     {
       "type": "trigger",
-      "x": 16,
+      "x": 23,
       "y": 1,
       "elevation": 0,
       "var": "VAR_GYM_WEATHER_STATE",
@@ -207,8 +198,8 @@
     },
     {
       "type": "trigger",
-      "x": 12,
-      "y": 10,
+      "x": 0,
+      "y": 13,
       "elevation": 0,
       "var": "VAR_GYM_WEATHER_STATE",
       "var_value": "5",

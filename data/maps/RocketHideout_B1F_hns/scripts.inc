@@ -593,21 +593,20 @@ RocketHideout_B1F_EventScript_Grunt40::
 	end
 
 RocketHideout_B1F_Text_ScientistGrunt40Seen:
-    .string "I used to work for Silph, but now\n"
-    .string "I run research for Team Rocket.\p"
-    .string "A meddlesome child like you needs\n"
-    .string "to be punished.$"
+    .string "Argh! How could this happen?\p"
+    .string "I got so excited after stealing a level\n"
+    .string "100 Pokémon, thinking it'd be super\l"
+    .string "powerful, but it's just a dumb baby!\p"
+	.string "Why would anyone train a baby so much?$"
 
 RocketHideout_B1F_Text_ScientistGrunt40Beaten:
-    .string "A mere tactical error cost me…$"
+    .string "This Pokémon is worthless…$"
 
 RocketHideout_B1F_Text_ScientistGrunt40After:
-    .string "A radio signal that drives\n"
-    .string "Pokémon mad…\p"
-    .string "My experiment is a complete\n"
-    .string "success.\p"
-    .string "My promotion is assured. This\n"
-    .string "loss means absolutely nothing.$"
+    .string "This Togepi reminds me of myself, in a\n"
+    .string "way.\p"
+    .string "It can't evolve, and I can't evolve past\n"
+    .string "being a Rocket Grunt.$"
 
 RocketHideout_B1F_EventScript_Grunt42::
 	trainerbattle_single TRAINER_GRUNT_42 RocketHideout_B1F_Text_ScientistGrunt42Seen, RocketHideout_B1F_Text_ScientistGrunt42Beaten
@@ -615,15 +614,15 @@ RocketHideout_B1F_EventScript_Grunt42::
 	end
 
 RocketHideout_B1F_Text_ScientistGrunt42Seen:
-    .string "I don't care that Pokémon are hurt\n"
-    .string "by our experiment.$"
+    .string "I'm kind of scared. What if the radio\n"
+    .string "waves we're making frying my brain?\p"
+	.string "Especially since Ariana says I probably\n"
+	.string "don't have many brain cells left...$"
 
 RocketHideout_B1F_Text_ScientistGrunt42Beaten:
-    .string "Thinking is my strong suit, not\n"
-    .string "battling.$"
+    .string "Ah! My brain is mush! I can't think\n"
+    .string "straight in this battle!$"
 
 RocketHideout_B1F_Text_ScientistGrunt42After:
-    .string "If we turn up the power of our\n"
-    .string "radio signal for broadcast\l"
-    .string "nationwide…\p"
-    .string "The very thought excites me!$"
+    .string "Mind going blank...\p"
+    .string "Thoughts fading...$"

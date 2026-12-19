@@ -44,3 +44,40 @@ EVs: 252 Atk / 252 SpA / 6 SpD
 - Protect
 - Solar Beam
 - Dragon Claw
+
+=== PARTNER_LANCE ===
+Name: Lance /*1 Rocket Hideout*/
+Class: Rival
+Pic: Champion Lance
+Gender: Male
+Music: Male
+Double Battle: No
+Back Pic: Lance
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING / AI_FLAG_TAG_PARTNER
+
+Cyclizar @ Expert Belt  
+Ability: Regenerator  
+Level: 65    
+Hasty Nature  
+- Rapid Spin  
+- Spin Out  
+- Draco Meteor  
+- Super Fang  
+
+Tyrantrum @ Focus Sash  
+Ability: Strong Jaw  
+Level: 67  
+Adamant Nature  
+- Psychic Fangs  
+- Heavy Slam  
+- Ice Fang  
+- Crunch  
+
+Goodra-Hisui @ Sitrus Berry  
+Ability: Shell Armor  
+Level: 65   
+Sassy Nature   
+- Flash Cannon  
+- Ice Beam  
+- Flamethrower  
+- Protect 

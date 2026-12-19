@@ -19,7 +19,7 @@
     F(FACADE) \
     F(FLAMETHROWER) \
     F(FLASH_CANNON) \
-    F(FLIP_TURN) \
+    F(AVALANCHE) \
     F(FOCUS_BLAST) \
     F(FOCUS_PUNCH) \
     F(GIGA_DRAIN) \
@@ -58,7 +58,7 @@
     F(THUNDERBOLT) \
     F(TOXIC) \
     F(TRIPLE_AXEL) \
-    F(U_TURN) \
+    F(REVENGE) \
     F(WILD_CHARGE) \
     F(VOLT_TACKLE) \
     F(WATER_PULSE) \

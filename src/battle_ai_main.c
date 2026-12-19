@@ -2329,7 +2329,8 @@ static s32 AI_CheckBadMove(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
             break;
         case EFFECT_HIT_SWITCH_TARGET:
             if (AI_IsFaster(battlerAtk, battlerDef, move, predictedMoveSpeedCheck, DONT_CONSIDER_PRIORITY)
-            && (CanTargetFaintAi(battlerDef, battlerAtk)))
+            && (CanTargetFaintAi(battlerDef, battlerAtk))
+            && (!IsBestDmgMove(battlerAtk, battlerDef, AI_ATTACKING, move)))
                 ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
             break;
             /**/
@@ -2502,6 +2503,7 @@ static s32 AI_CheckBadMove(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
                 case PROTECT_MAT_BLOCK:
                     if (!gDisableStructs[battlerAtk].isFirstTurn)
                     {
+                        DebugPrintf("going into failing matblock effect");
                         ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
                         //decreased = TRUE;
                     }
@@ -3322,7 +3324,7 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
     bool32 isFriendlyFireOK = !wouldPartnerFaint && (noOfHitsToKOPartner == 0 || noOfHitsToKOPartner > friendlyFireThreshold);
 
     // check what effect partner is using
-    if (aiData->partnerMove != 0 && hasPartner)
+    if (aiData->partnerMove != 0 && aiData->partnerMove != MOVE_NONE && hasPartner)
     {
         // This catches weather, terrain, screens, etc
         if (AreMovesEquivalent(battlerAtk, battlerAtkPartner, move, aiData->partnerMove))
@@ -3330,10 +3332,10 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
 
         switch (partnerEffect)
         {
-        case EFFECT_HELPING_HAND:
-            if (IsBattleMoveStatus(move))
-                ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
-            break;
+        //case EFFECT_HELPING_HAND:
+            //if (IsBattleMoveStatus(move))
+            //    ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
+            //break;
         case EFFECT_PERISH_SONG:
             if (!(gBattleMons[battlerDef].volatiles.escapePrevention || gBattleMons[battlerDef].volatiles.wrapped))
             {
@@ -3400,55 +3402,61 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
          || (aiData->partnerMove != MOVE_NONE && IsBattleMoveStatus(aiData->partnerMove)))
         {
             ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
+            break;
         }
         else
         {
-            u32 ownHitsToKOFoe1 = GetBestNoOfHitsToKO(battlerAtk, LEFT_FOE(battlerAtk), AI_ATTACKING);
-            u32 partnerHitsToKOFoe1 = GetBestNoOfHitsToKO(battlerAtkPartner, LEFT_FOE(battlerAtk), AI_ATTACKING);
-            u32 ownHitsToKOFoe2 = GetBestNoOfHitsToKO(battlerAtk, RIGHT_FOE(battlerAtk), AI_ATTACKING);
-            u32 partnerHitsToKOFoe2 = GetBestNoOfHitsToKO(battlerAtkPartner, RIGHT_FOE(battlerAtk), AI_ATTACKING);
-
-            if (hasTwoOpponents)
+            if (IsTargetingPartner(battlerAtk, battlerDef))
             {
-                // Might be about to die
-                if (CanTargetFaintAi(LEFT_FOE(battlerAtk), battlerAtk) && CanTargetFaintAi(RIGHT_FOE(battlerAtk), battlerAtk)
-                 && AI_IsSlower(battlerAtk, LEFT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY)
-                 && AI_IsSlower(battlerAtk, RIGHT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY))
-                { 
-                    if (RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT))
-                        ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL + 2); // Bazzo note: this should make it score the same as last chance ai
+                u32 ownHitsToKOFoe1 = GetBestNoOfHitsToKO(battlerAtk, LEFT_FOE(battlerAtk), AI_ATTACKING);
+                u32 partnerHitsToKOFoe1 = GetBestNoOfHitsToKO(battlerAtkPartner, LEFT_FOE(battlerAtk), AI_ATTACKING);
+                u32 ownHitsToKOFoe2 = GetBestNoOfHitsToKO(battlerAtk, RIGHT_FOE(battlerAtk), AI_ATTACKING);
+                u32 partnerHitsToKOFoe2 = GetBestNoOfHitsToKO(battlerAtkPartner, RIGHT_FOE(battlerAtk), AI_ATTACKING);
+
+                if (hasTwoOpponents)
+                {
+                    // Might be about to die
+                    if (CanTargetFaintAi(LEFT_FOE(battlerAtk), battlerAtk) && CanTargetFaintAi(RIGHT_FOE(battlerAtk), battlerAtk)
+                    && AI_IsSlower(battlerAtk, LEFT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY)
+                    && AI_IsSlower(battlerAtk, RIGHT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY))
+                    { 
+                        if (RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT))
+                            ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL + 2); // Bazzo note: this should make it score the same as last chance ai
+                    }
+                    else if (ownHitsToKOFoe1 > partnerHitsToKOFoe1 && partnerHitsToKOFoe1 > 1
+                    && ownHitsToKOFoe2 > partnerHitsToKOFoe2 && partnerHitsToKOFoe2 > 1)
+                        ADJUST_SCORE(BEST_DAMAGE_MOVE + 1);
+
+                    else ADJUST_SCORE(BEST_DAMAGE_MOVE);
                 }
-                else if (ownHitsToKOFoe1 > partnerHitsToKOFoe1 && partnerHitsToKOFoe1 > 1
-                 && ownHitsToKOFoe2 > partnerHitsToKOFoe2 && partnerHitsToKOFoe2 > 1)
-                    ADJUST_SCORE(BEST_DAMAGE_MOVE + 1);
+                else if (IsBattlerAlive(LEFT_FOE(battlerAtk)))
+                {
+                    // Might be about to die
+                    if (CanTargetFaintAi(LEFT_FOE(battlerAtk), battlerAtk)
+                    && AI_IsSlower(battlerAtk, LEFT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY))
+                        ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL + 2);
 
-                else ADJUST_SCORE(BEST_DAMAGE_MOVE);
+                    else if (ownHitsToKOFoe1 > partnerHitsToKOFoe1 && partnerHitsToKOFoe1 > 1)
+                        ADJUST_SCORE(BEST_DAMAGE_MOVE + 1);
+
+                    else ADJUST_SCORE(BEST_DAMAGE_MOVE);
+                }
+                else if (IsBattlerAlive(RIGHT_FOE(battlerAtk)))
+                {
+                    // Might be about to die
+                    if (CanTargetFaintAi(RIGHT_FOE(battlerAtk), battlerAtk)
+                    && AI_IsSlower(battlerAtk, RIGHT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY))
+                        ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL + 2);
+
+                    else if (ownHitsToKOFoe2 > partnerHitsToKOFoe2 && partnerHitsToKOFoe2 > 1)
+                        ADJUST_SCORE(BEST_DAMAGE_MOVE + 1);
+
+                    else ADJUST_SCORE(BEST_DAMAGE_MOVE);
+
+                }
             }
-            else if (IsBattlerAlive(LEFT_FOE(battlerAtk)))
-            {
-                // Might be about to die
-                if (CanTargetFaintAi(LEFT_FOE(battlerAtk), battlerAtk)
-                 && AI_IsSlower(battlerAtk, LEFT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY))
-                    ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL + 2);
-
-                else if (ownHitsToKOFoe1 > partnerHitsToKOFoe1 && partnerHitsToKOFoe1 > 1)
-                    ADJUST_SCORE(BEST_DAMAGE_MOVE + 1);
-
-                else ADJUST_SCORE(BEST_DAMAGE_MOVE);
-            }
-            else if (IsBattlerAlive(RIGHT_FOE(battlerAtk)))
-            {
-                // Might be about to die
-                if (CanTargetFaintAi(RIGHT_FOE(battlerAtk), battlerAtk)
-                 && AI_IsSlower(battlerAtk, RIGHT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY))
-                    ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL + 2);
-
-                else if (ownHitsToKOFoe2 > partnerHitsToKOFoe2 && partnerHitsToKOFoe2 > 1)
-                    ADJUST_SCORE(BEST_DAMAGE_MOVE + 1);
-
-                else ADJUST_SCORE(BEST_DAMAGE_MOVE);
-
-            }
+            else
+                ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
         }
         break;
     case EFFECT_PERISH_SONG:
@@ -3494,20 +3502,22 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
         }
         break;
     */
-    if (IsTargetingPartner(battlerAtk, battlerDef))
-    {
-        if (!hasPartner
-         || !HasMoveWithCategory(battlerAtkPartner, DAMAGE_CATEGORY_PHYSICAL)
-         || CanTargetFaintAi(BATTLE_OPPOSITE(battlerAtk), battlerAtkPartner)
-         || CanTargetFaintAi(BATTLE_OPPOSITE(battlerAtkPartner), battlerAtkPartner)
-         || gBattleMons[battlerAtkPartner].statStages[STAT_ATK] >= DEFAULT_STAT_STAGE + 2
-         || gBattleMons[battlerAtkPartner].statStages[STAT_DEF] >= DEFAULT_STAT_STAGE + 2)
+        if (IsTargetingPartner(battlerAtk, battlerDef))
         {
-            ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
+            if (!hasPartner
+            || !HasMoveWithCategory(battlerAtkPartner, DAMAGE_CATEGORY_PHYSICAL)
+            || CanTargetFaintAi(BATTLE_OPPOSITE(battlerAtk), battlerAtkPartner)
+            || CanTargetFaintAi(BATTLE_OPPOSITE(battlerAtkPartner), battlerAtkPartner)
+            || gBattleMons[battlerAtkPartner].statStages[STAT_ATK] >= DEFAULT_STAT_STAGE + 2
+            || gBattleMons[battlerAtkPartner].statStages[STAT_DEF] >= DEFAULT_STAT_STAGE + 2)
+            {
+                ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
+            }
+            else
+                ADJUST_SCORE(WEAK_EFFECT);
         }
         else
-            ADJUST_SCORE(WEAK_EFFECT);
-    }
+            ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
         break;
     /*case EFFECT_SKILL_SWAP:
         if (IsTargetingPartner(battlerAtk, battlerDef))
@@ -3548,18 +3558,55 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
             ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL);
         break;
     case EFFECT_MAT_BLOCK:
+        DebugPrintf("going into doubles effect");
         u32 blockerSpeed = aiData->speedStats[battlerAtk];
         u32 blockerFoe1Speed = aiData->speedStats[LEFT_FOE(battlerAtk)];
         u32 blockerFoe2Speed = aiData->speedStats[RIGHT_FOE(battlerAtk)];
         if (gDisableStructs[battlerAtk].isFirstTurn
         && (blockerSpeed >= blockerFoe1Speed || blockerSpeed >= blockerFoe2Speed))
-            ADJUST_SCORE(+13);
+            {
+                DebugPrintf("faster than an opponent doubles matblock");
+                ADJUST_SCORE(+13);
+            }
+        else if (gDisableStructs[battlerAtk].isFirstTurn
+        && (aiData->abilities[battlerAtk] == ABILITY_PRANKSTER))
+            {
+                DebugPrintf("has prankster doubles matblock");
+                ADJUST_SCORE(+13);
+            }
         else
-            ADJUST_SCORE(-20); 
+            {
+                DebugPrintf("else case, failed");
+                ADJUST_SCORE(-20); 
+            }
         break;
-        /*
-    case EFFECT_PROTECT:
-	    if (predictedMove == MOVE_UNAVAILABLE)
+        
+    /*case EFFECT_PROTECT:
+        enum ProtectMethod protectMethod = GetMoveProtectMethod(move);
+        DebugPrintf("going into doubles protect effect");
+        switch (protectMethod)
+        {
+            case PROTECT_MAT_BLOCK:
+                DebugPrintf("going into doubles matblock effect");
+                u32 blockerSpeed = aiData->speedStats[battlerAtk];
+                u32 blockerFoe1Speed = aiData->speedStats[LEFT_FOE(battlerAtk)];
+                u32 blockerFoe2Speed = aiData->speedStats[RIGHT_FOE(battlerAtk)];
+                if (gDisableStructs[battlerAtk].isFirstTurn
+                && (blockerSpeed >= blockerFoe1Speed || blockerSpeed >= blockerFoe2Speed))
+                    ADJUST_SCORE(+13);
+                else if (gDisableStructs[battlerAtk].isFirstTurn
+                && (aiData->abilities[battlerAtk] == ABILITY_PRANKSTER))
+                    ADJUST_SCORE(+13);
+                else
+                    DebugPrintf("else case, failed");
+                    ADJUST_SCORE(-20); 
+                break;
+            default:
+                ADJUST_SCORE(ProtectChecks(battlerAtk, battlerDef, move, predictedMove));
+                break;
+        }
+        break;*/
+	    /*if (predictedMove == MOVE_UNAVAILABLE)
         predictedMove = MOVE_NONE;
         enum ProtectMethod protectMethod = GetMoveProtectMethod(move);
         //DebugPrintf("going through doubles ai");
@@ -5150,6 +5197,10 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
           //    && (!AnyStatIsLowered(battlerAtk)))
             //    ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
             break;
+    case EFFECT_MIST:
+        if (!(gSideStatuses[GetBattlerSide(battlerAtk)] & SIDE_STATUS_MIST))
+            ADJUST_SCORE(BEST_DAMAGE_MOVE);
+            break;
     case EFFECT_ROAR:
         if ((IsSoundMove(move) && aiData->abilities[battlerDef] == ABILITY_SOUNDPROOF)
           || aiData->abilities[battlerDef] == ABILITY_SUCTION_CUPS)
@@ -5741,9 +5792,12 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
                 ADJUST_SCORE(ProtectChecks(battlerAtk, battlerDef, move, predictedMove));
             break;
         case PROTECT_MAT_BLOCK:
+            DebugPrintf("going into singles matblock protect");
             if (gDisableStructs[battlerAtk].isFirstTurn)
             //  && !IsBattleMoveStatus(predictedMove) && !(GetBattlerMoveTargetType(battlerDef, predictedMove) & MOVE_TARGET_USER))
             //    ADJUST_SCORE(ProtectChecks(battlerAtk, battlerDef, move, predictedMove));
+                ADJUST_SCORE(+13);
+            else if (aiData->abilities[battlerAtk] == ABILITY_PRANKSTER)
                 ADJUST_SCORE(+13);
             else
                 ADJUST_SCORE(-20); 
@@ -5781,6 +5835,29 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
 
         }
         break;
+    /*case EFFECT_MAT_BLOCK:
+        DebugPrintf("going into doubles effect");
+        u32 blockerSpeed = aiData->speedStats[battlerAtk];
+        u32 blockerFoe1Speed = aiData->speedStats[LEFT_FOE(battlerAtk)];
+        u32 blockerFoe2Speed = aiData->speedStats[RIGHT_FOE(battlerAtk)];
+        if (gDisableStructs[battlerAtk].isFirstTurn
+        && (blockerSpeed >= blockerFoe1Speed || blockerSpeed >= blockerFoe2Speed))
+            {
+                DebugPrintf("faster than an opponent doubles matblock");
+                ADJUST_SCORE(+13);
+            }
+        else if (gDisableStructs[battlerAtk].isFirstTurn
+        && (aiData->abilities[battlerAtk] == ABILITY_PRANKSTER))
+            {
+                DebugPrintf("has prankster doubles matblock");
+                ADJUST_SCORE(+13);
+            }
+        else
+            {
+                DebugPrintf("else case, failed");
+                ADJUST_SCORE(-20); 
+            }
+        break;*/
     case EFFECT_ENDURE:
         u32 endureUses = gDisableStructs[battlerAtk].protectUses;
         if (endureUses == 1
@@ -6031,18 +6108,22 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
     */
         if (!CanTargetFaintAi(battlerDef, battlerAtk))
         {
-            if (aiData->items[battlerAtk] == ITEM_SITRUS_BERRY)
+            if (aiData->items[battlerAtk] == ITEM_SITRUS_BERRY
+            && (aiData->abilities[battlerDef] != ABILITY_UNNERVE)
+            && (!(gFieldStatuses & STATUS_FIELD_MAGIC_ROOM)))
             {
                 if (gBattleMons[battlerAtk].hp + (gBattleMons[battlerAtk].maxHP / 4) > (gBattleMons[battlerAtk].maxHP / 2) + GetBestDmgFromBattler(battlerDef, battlerAtk, AI_DEFENDING))
                     ADJUST_SCORE(DECENT_EFFECT);
                 else 
                     ADJUST_SCORE(NO_INCREASE);
             }
-            else if (aiData->items[battlerAtk] == ITEM_IAPAPA_BERRY
+            else if ((aiData->items[battlerAtk] == ITEM_IAPAPA_BERRY
                   || aiData->items[battlerAtk] == ITEM_FIGY_BERRY
                   || aiData->items[battlerAtk] == ITEM_WIKI_BERRY
                   || aiData->items[battlerAtk] == ITEM_MAGO_BERRY
-                  || aiData->items[battlerAtk] == ITEM_AGUAV_BERRY)
+                  || aiData->items[battlerAtk] == ITEM_AGUAV_BERRY)            
+                  && (aiData->abilities[battlerDef] != ABILITY_UNNERVE)
+                  && (!(gFieldStatuses & STATUS_FIELD_MAGIC_ROOM)))
             {
                     if (gBattleMons[battlerAtk].hp > GetBestDmgFromBattler(battlerDef, battlerAtk, AI_DEFENDING))
                             ADJUST_SCORE(DECENT_EFFECT);
@@ -7865,9 +7946,9 @@ static s32 AI_CheckViability(u32 battlerAtk, u32 battlerDef, u32 move, s32 score
 
     if (GetMovePower(move) != 0)
     {
-        if (GetNoOfHitsToKOBattler(battlerAtk, battlerDef, gAiThinkingStruct->movesetIndex, AI_ATTACKING) == 0)
-            ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS); // No point in checking the move further so return early
-        else
+        //if (GetNoOfHitsToKOBattler(battlerAtk, battlerDef, gAiThinkingStruct->movesetIndex, AI_ATTACKING) == 0)
+        //    ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS); // No point in checking the move further so return early
+        //else
         {
             enum BattleMoveEffects effect = GetMoveEffect(move);
             if (gAiThinkingStruct->aiFlags[battlerAtk] & (AI_FLAG_RISKY | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE) 
@@ -8774,9 +8855,10 @@ static s32 AI_SmartTargeting (u32 battlerAtk, u32 battlerDef, u32 move, s32 scor
     bool32 partnerFaintsBoth            = (partnerFaintsOpposite && partnerFaintsOppositePartner);
     bool32 bothFaintBoth                = (battlerFaintsBoth && partnerFaintsBoth);
 
-    // If only one opponent make no adjustments
+    // If only one opponent, or if its partner isn't alive anymore, make no adjustments
     if ((!IsBattlerAlive(BATTLE_OPPOSITE(battlerAtk))) 
     || (!IsBattlerAlive(BATTLE_PARTNER(BATTLE_OPPOSITE(battlerAtk))))
+    || (!IsBattlerAlive(BATTLE_PARTNER(battlerAtk)))
     || (!IsDoubleBattle()))
     {
         return score;
@@ -9083,10 +9165,11 @@ static s32 AI_AstralTagPartner(u32 battlerAtk, u32 battlerDef, u32 move, s32 sco
         }
         case EFFECT_SNATCH:
         {
-            u32 lastUsedMove = gLastMoves[battlerAtk];
+            //u32 lastUsedMove = gLastMoves[battlerAtk];
+            u32 lastUsedMove = gBattleMons[battlerAtk].moves[gBattleStruct->chosenMovePositions[battlerAtk]];
 
-            //if (lastUsedMove == MOVE_SNATCH)
-            if (GetMoveCategory(lastUsedMove) == DAMAGE_CATEGORY_STATUS)
+            if (lastUsedMove == MOVE_SNATCH)
+            //if (GetMoveCategory(lastUsedMove) == DAMAGE_CATEGORY_STATUS)
             {
                 ADJUST_SCORE(-10);
                     break;

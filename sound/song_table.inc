@@ -914,7 +914,7 @@ gGBSSongTable:: @ "gbs_hg_" tracks are new tracks that were transcribed from HGS
 	song_gbs MUS_HG_VS_GYM_LEADER_KANTO, gbs_kantogymbattle_Header, 0, 0	@ BGM during battles with Kanto Gym Leaders
 	song_gbs MUS_HG_VS_RIVAL, gbs_rivalbattle_Header, 0, 0	@ BGM during battles with the player's Rival
 	song_gbs MUS_HG_VS_CHAMPION, gbs_championbattle_Header, 0, 0	@ BGM during battles with Champion Lance & Red (TRAINER_CLASS_CHAMPION & TRAINER_CLASS_PKMN_TRAINER_1)
-	song_gbs MUS_HG_VS_FRONTIER_BRAIN, gbs_championbattle_Header, 0, 0	@ BGM during battles with Frontier Brains @ TODO: GBS CONVERSION
+	@song_gbs MUS_HG_VS_FRONTIER_BRAIN, gbs_championbattle_Header, 0, 0	@ BGM during battles with Frontier Brains @ TODO: GBS CONVERSION
 	
 	@ ---------------------------------- @
 
@@ -938,7 +938,7 @@ gGBSSongTable:: @ "gbs_hg_" tracks are new tracks that were transcribed from HGS
 	song_gbs MUS_HG_VICTORY_WILD, gbs_wildpokemonvictory_Header, 0, 0	@ BGM when winning a wild Pokémon battle
 	song_gbs MUS_HG_VICTORY_TRAINER, gbs_trainervictory_Header, 0, 0	@ BGM when winning a trainer battle
 	song_gbs MUS_HG_VICTORY_GYM_LEADER, gbs_gymleadervictory_Header, 0, 0	@ BGM when winning a battle with Gym Leaders, Elite Four, and Champion
-	song_gbs MUS_HG_VICTORY_FRONTIER_BRAIN, gbs_gymleadervictory_Header, 0, 0	@ BGM when winning a battle with a Frontier Brain
+	@song_gbs MUS_HG_VICTORY_FRONTIER_BRAIN, gbs_gymleadervictory_Header, 0, 0	@ BGM when winning a battle with a Frontier Brain
 
 	@ ---------------------------------- @
 

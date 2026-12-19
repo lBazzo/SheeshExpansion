@@ -299,22 +299,22 @@ static u32 ChooseWildMonIndex_Fishing(u8 rod)
 {
     u8 wildMonIndex = 0;
     bool8 swap = FALSE;
-    u8 rand = Random() % max(max(ENCOUNTER_CHANCE_FISHING_MONS_OLD_ROD_TOTAL, ENCOUNTER_CHANCE_FISHING_MONS_GOOD_ROD_TOTAL),
-                             ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_TOTAL);
+    u8 rand = Random() % /*max(max(ENCOUNTER_CHANCE_FISHING_MONS_OLD_ROD_TOTAL, ENCOUNTER_CHANCE_FISHING_MONS_GOOD_ROD_TOTAL),*/
+                             ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_TOTAL/*)*/;
 
     if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
         swap = TRUE;
 
     switch (rod)
     {
-    case OLD_ROD: /*
+    /*case OLD_ROD: 
         if (rand < ENCOUNTER_CHANCE_FISHING_MONS_OLD_ROD_SLOT_0)
             wildMonIndex = 0;
         else
             wildMonIndex = 1;
 
         if (swap)
-            wildMonIndex = 1 - wildMonIndex; */
+            wildMonIndex = 1 - wildMonIndex; 
         break;
     case GOOD_ROD: /*
         if (rand < ENCOUNTER_CHANCE_FISHING_MONS_GOOD_ROD_SLOT_2)
@@ -325,8 +325,8 @@ static u32 ChooseWildMonIndex_Fishing(u8 rod)
             wildMonIndex = 4;
 
         if (swap)
-            wildMonIndex = 6 - wildMonIndex; */
-        break;
+            wildMonIndex = 6 - wildMonIndex; 
+        break;*/
     case SUPER_ROD:
         if (rand < ENCOUNTER_CHANCE_FISHING_MONS_SUPER_ROD_SLOT_0)
             wildMonIndex = 0;

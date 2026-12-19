@@ -53,17 +53,9 @@
             10,
             5,
             4,
-            1,
-            100,
-            100
+            1
           ],
           "groups": {
-            "old_rod": [
-              10
-            ],
-            "good_rod": [
-              11
-            ],
             "super_rod": [
               0,
               1,
@@ -1164,7 +1156,7 @@
         },
         {
           "map": "MAP_DARK_CAVE_SOUTH_SIDE",
-          "base_label": "gDarkCave_1",
+          "base_label": "gDarkCaveSouth",
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
@@ -1328,7 +1320,7 @@
         },
         {
           "map": "MAP_SPROUT_TOWER_2F",
-          "base_label": "gSproutTower_2",
+          "base_label": "gSproutTower2F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -1466,7 +1458,7 @@
         },
         {
           "map": "MAP_SPROUT_TOWER_3F",
-          "base_label": "gSproutTower_3",
+          "base_label": "gSproutTower3F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -1772,7 +1764,7 @@
         },
         {
           "map": "MAP_RUINS_OF_ALPH_B1F",
-          "base_label": "gRuinsOfAlph_1",
+          "base_label": "gLowerRuins",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -2557,7 +2549,7 @@
         },
         {
           "map": "MAP_UNION_CAVE_1F",
-          "base_label": "gUnionCave1",
+          "base_label": "gUnionCave",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -2721,7 +2713,7 @@
         },
         {
           "map": "MAP_UNION_CAVE_B1F",
-          "base_label": "gUnionCave2",
+          "base_label": "gInnerUnionCave",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -3247,7 +3239,7 @@
         },
         {
           "map": "MAP_SLOWPOKE_WELL_B2F",
-          "base_label": "gSlowpokeWell2",
+          "base_label": "gWellDepths",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -4911,7 +4903,7 @@
         },
         {
           "map": "MAP_BURNED_TOWER_1F",
-          "base_label": "gBurnedTower1",
+          "base_label": "gBurnedTower",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -5079,7 +5071,7 @@
         },
         {
           "map": "MAP_BURNED_TOWER_B1F",
-          "base_label": "gBurnedTower2",
+          "base_label": "gAshenCrypt",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -6031,7 +6023,7 @@
         },
         {
           "map": "MAP_WHIRL_ISLANDS_1F",
-          "base_label": "gWhirlIslands1",
+          "base_label": "gWhirlIslands1F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -6359,7 +6351,7 @@
         },
         {
           "map": "MAP_WHIRL_ISLANDS_B1F",
-          "base_label": "gWhirlIslands2",
+          "base_label": "gWhirlIslandsB1F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -6687,7 +6679,7 @@
         },
         {
           "map": "MAP_WHIRL_ISLANDS_B2F",
-          "base_label": "gWhirlIslands3",
+          "base_label": "gWhirlIslandsB2F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -7899,7 +7891,7 @@
         },
         {
           "map": "MAP_MT_MORTAR_1F_SOUTH",
-          "base_label": "gMtMortar1",
+          "base_label": "gMtMortar1F",
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
@@ -8257,7 +8249,7 @@
         },
         {
           "map": "MAP_MT_MORTAR_1F_NORTH",
-          "base_label": "gMtMortar2",
+          "base_label": "gMtMortar2F",
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
@@ -8585,7 +8577,7 @@
         },
         {
           "map": "MAP_MT_MORTAR_B1F",
-          "base_label": "gMtMortar4",
+          "base_label": "gMtMortar4F",
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
@@ -8913,7 +8905,7 @@
         },
         {
           "map": "MAP_MT_MORTAR_2F",
-          "base_label": "gMtMortar3",
+          "base_label": "gMtMortar3F",
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
@@ -9957,7 +9949,7 @@
         },
         {
           "map": "MAP_ICE_PATH_1F",
-          "base_label": "gIcePath1",
+          "base_label": "gIcePath1F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -10095,7 +10087,7 @@
         },
         {
           "map": "MAP_ICE_PATH_B1F",
-          "base_label": "gIcePath2",
+          "base_label": "gIcePathB1F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -10233,7 +10225,7 @@
         },
         {
           "map": "MAP_ICE_PATH_B2F",
-          "base_label": "gIcePath3",
+          "base_label": "gIcePathB2F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -10371,7 +10363,7 @@
         },
         {
           "map": "MAP_ICE_PATH_B3F",
-          "base_label": "gIcePath4",
+          "base_label": "gIcePathB3F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -10509,7 +10501,7 @@
         },
         {
           "map": "MAP_ICE_PATH_B4F",
-          "base_label": "gIcePath5",
+          "base_label": "gIcePathB4F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -10647,7 +10639,7 @@
         },
         {
           "map": "MAP_DRAGONS_DEN_CAVERN",
-          "base_label": "gDragonsDen2",
+          "base_label": "gDragonsDenCavern",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -11074,7 +11066,7 @@
         },
         {
           "map": "MAP_DARK_CAVE_NORTH_SIDE",
-          "base_label": "gDarkCave2",
+          "base_label": "gDarkCaveNorth",
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
@@ -11238,7 +11230,7 @@
         },
         {
           "map": "MAP_MT_SILVER_OUTSIDE",
-          "base_label": "gMtSilver",
+          "base_label": "gMtSilverOutside",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -11596,7 +11588,7 @@
         },
         {
           "map": "MAP_MT_SILVER_1F_WATERFALL_ROOM",
-          "base_label": "gMtSilver2",
+          "base_label": "gMtSilverInside",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -12515,7 +12507,7 @@
         },
         {
           "map": "MAP_VICTORY_ROAD_KANTO_B2F",
-          "base_label": "gVictoryRoad1",
+          "base_label": "gVictoryRoadB2F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -12679,7 +12671,7 @@
         },
         {
           "map": "MAP_VICTORY_ROAD_KANTO_B1F",
-          "base_label": "gVictoryRoad2",
+          "base_label": "gVictoryRoadB1F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -12748,7 +12740,7 @@
         },
         {
           "map": "MAP_VICTORY_ROAD_KANTO_1F",
-          "base_label": "gVictoryRoad3",
+          "base_label": "gVictoryRoad1F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -15553,7 +15545,7 @@
         },
         {
           "map": "MAP_TIN_TOWER_3F",
-          "base_label": "gTinTower3",
+          "base_label": "gTinTower3F",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -15622,7 +15614,7 @@
         },
         {
           "map": "MAP_TIN_TOWER_4F",
-          "base_label": "gTinTower4",
+          "base_label": "gTinTower4F",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -15691,7 +15683,7 @@
         },
         {
           "map": "MAP_TIN_TOWER_5F",
-          "base_label": "gTinTower5",
+          "base_label": "gTinTower5F",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -15760,7 +15752,7 @@
         },
         {
           "map": "MAP_TIN_TOWER_6F",
-          "base_label": "gTinTower6",
+          "base_label": "gTinTower6F",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -15829,7 +15821,7 @@
         },
         {
           "map": "MAP_TIN_TOWER_7F",
-          "base_label": "gTinTower7",
+          "base_label": "gTinTower7F",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -15898,7 +15890,7 @@
         },
         {
           "map": "MAP_TIN_TOWER_8F",
-          "base_label": "gTinTower8",
+          "base_label": "gTinTower8F",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -15971,7 +15963,7 @@
         },
         {
           "map": "MAP_SAFARI_ZONE_TOP_MID",
-          "base_label": "gSafariZone_Top_Mid0",
+          "base_label": "gSafariZoneNorth",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -16135,7 +16127,7 @@
         },
         {
           "map": "MAP_SAFARI_ZONE_LOW_MID",
-          "base_label": "gSafariZone_Low_Mid0",
+          "base_label": "gSafariZoneSouth",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -16204,7 +16196,7 @@
         },
         {
           "map": "MAP_SAFARI_ZONE_LOW_LEFT",
-          "base_label": "gSafariZone_Low_Left0",
+          "base_label": "gSafariZoneWest",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -16273,7 +16265,7 @@
         },
         {
           "map": "MAP_SAFARI_ZONE_LOW_RIGHT",
-          "base_label": "gSafariZone_Low_Right0",
+          "base_label": "gSafariZoneEast",
           "land_mons": {
             "encounter_rate": 5,
             "mons": [
@@ -16480,7 +16472,7 @@
         },
         {
           "map": "MAP_DARK_CAVE_INNER",
-          "base_label": "gDarkCave_Inner",
+          "base_label": "gInnerDarkCave",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -16549,7 +16541,7 @@
         },
         {
           "map": "MAP_VIOLET_CITY_POND",
-          "base_label": "gVioletCity_Pond",
+          "base_label": "gVioletCityPond",
           "water_mons": {
             "encounter_rate": 7,
             "mons": [
@@ -16678,7 +16670,7 @@
         },
         {
           "map": "MAP_SPROUT_TOWER_1F",
-          "base_label": "gSproutTower_1F",
+          "base_label": "gSproutTower1F",
           "land_mons": {
             "encounter_rate": 10,
             "mons": [
@@ -16941,7 +16933,7 @@
         },
         {
           "map": "MAP_ILEX_FOREST_INNER",
-          "base_label": "gIlexForest_Inner",
+          "base_label": "gInnerIlexForest",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -17303,7 +17295,7 @@
         },
         {
           "map": "MAP_TOHJO_FALLS_GIOVANNI_ROOM",
-          "base_label": "gTohjoFalls_GiovanniRoom",
+          "base_label": "gTohjoFallsGiovanniRoom",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -17402,7 +17394,7 @@
         },
         {
           "map": "MAP_BATTLE_TOWER_OUTSIDE",
-          "base_label": "gBattleTower_Outside",
+          "base_label": "gBattleTower",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -17803,7 +17795,7 @@
         },
         {
           "map": "MAP_DRAGONS_DEN_ENTRANCE",
-          "base_label": "gDragonsDen_Entrance",
+          "base_label": "gDragonsDenEntrance",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -17967,7 +17959,7 @@
         },
         {
           "map": "MAP_TIN_TOWER_2F",
-          "base_label": "gTinTower_2F",
+          "base_label": "gTinTower2F",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [

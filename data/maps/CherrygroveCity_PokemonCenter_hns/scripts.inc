@@ -434,6 +434,7 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantRelearnMove::
 	checkitem ITEM_HEART_SCALE
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantComeBackWithHeartScale
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantChooseRelearnMon, MSGBOX_DEFAULT
+	setmoverelearnerstate MOVE_RELEARNER_LEVEL_UP_MOVES
 	special ChooseMonForMoveRelearner
 	waitstate
 	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
@@ -2788,8 +2789,8 @@ CherryGrove_Pokecenter_EventScript_TMClerkGlacierBadge::
 	case 6, CherryGrove_Pokecenter_EventScript_TMClerkBodyPress
 	case 7, CherryGrove_Pokecenter_EventScript_TMClerkWeatherBall
 	case 8, CherryGrove_Pokecenter_EventScript_TMClerkTripleAxel
-	case 9, CherryGrove_Pokecenter_EventScript_TMClerkUTurn
-	case 10, CherryGrove_Pokecenter_EventScript_TMClerkFlipTurn
+	case 9, CherryGrove_Pokecenter_EventScript_TMClerkRevenge
+	case 10, CherryGrove_Pokecenter_EventScript_TMClerkAvalanche
 	case 11, CherryGrove_Pokecenter_EventScript_TMClerkExit
 	case MULTI_B_PRESSED, CherryGrove_Pokecenter_EventScript_TMClerkExit
 	end
@@ -2970,32 +2971,32 @@ CherryGrove_Pokecenter_EventScript_TMClerkGiveAromatherapy::
 	release
 	end
 
-CherryGrove_Pokecenter_EventScript_TMClerkUTurn::
-	msgbox CherryGrove_Pokecenter_Text_TMClerkWantUTurn, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, CherryGrove_Pokecenter_EventScript_TMClerkGiveUTurn
+CherryGrove_Pokecenter_EventScript_TMClerkRevenge::
+	msgbox CherryGrove_Pokecenter_Text_TMClerkWantRevenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, CherryGrove_Pokecenter_EventScript_TMClerkGiveRevenge
 	goto_if_eq VAR_RESULT, NO, CherryGrove_Pokecenter_EventScript_TMClerkExit
 	end
 
-CherryGrove_Pokecenter_EventScript_TMClerkGiveUTurn::
+CherryGrove_Pokecenter_EventScript_TMClerkGiveRevenge::
 	checkitem ITEM_HEART_SCALE, 1
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_TMClerkNotEnoughHeartScales
-	giveitem ITEM_TM_U_TURN
+	giveitem ITEM_TM_REVENGE
 	removeitem ITEM_HEART_SCALE
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverHeartScale, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
 
-CherryGrove_Pokecenter_EventScript_TMClerkFlipTurn::
-	msgbox CherryGrove_Pokecenter_Text_TMClerkWantFlipTurn, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, YES, CherryGrove_Pokecenter_EventScript_TMClerkGiveFlipTurn
+CherryGrove_Pokecenter_EventScript_TMClerkAvalanche::
+	msgbox CherryGrove_Pokecenter_Text_TMClerkWantAvalanche, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, CherryGrove_Pokecenter_EventScript_TMClerkGiveAvalanche
 	goto_if_eq VAR_RESULT, NO, CherryGrove_Pokecenter_EventScript_TMClerkExit
 	end
 
-CherryGrove_Pokecenter_EventScript_TMClerkGiveFlipTurn::
+CherryGrove_Pokecenter_EventScript_TMClerkGiveAvalanche::
 	checkitem ITEM_HEART_SCALE, 1
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_TMClerkNotEnoughHeartScales
-	giveitem ITEM_TM_FLIP_TURN
+	giveitem ITEM_TM_AVALANCHE
 	removeitem ITEM_HEART_SCALE
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverHeartScale, MSGBOX_DEFAULT
 	closemessage
@@ -3156,8 +3157,8 @@ CherryGrove_Pokecenter_EventScript_TMClerkGivePostPryceTMs::
 	additem ITEM_TM_BODY_PRESS
 	additem ITEM_TM_HEAL_BELL
 	additem ITEM_TM_AROMATHERAPY
-	additem ITEM_TM_FLIP_TURN
-	additem ITEM_TM_U_TURN
+	additem ITEM_TM_AVALANCHE
+	additem ITEM_TM_REVENGE
 	clearflag FLAG_TM_CLERK_COLLECTION_POST_PRYCE
 	closemessage
 	releaseall
@@ -3351,8 +3352,8 @@ CherryGrove_Pokecenter_Text_TMClerkWantDefog::
 	.string "You want the Defog TM?\n"
 	.string "It'll cost you one Heart Scale, okay?$"
 
-CherryGrove_Pokecenter_Text_TMClerkWantUTurn::
-	.string "You want the U-Turn TM?\n"
+CherryGrove_Pokecenter_Text_TMClerkWantRevenge::
+	.string "You want the Revenge TM?\n"
 	.string "It'll cost you one Heart Scale, okay?$"
 
 CherryGrove_Pokecenter_Text_TMClerkWantSignalBeam::
@@ -3371,8 +3372,8 @@ CherryGrove_Pokecenter_Text_TMClerkWantScald::
 	.string "You want the Scald TM?\n"
 	.string "It'll cost you one Heart Scale, okay?$"
 
-CherryGrove_Pokecenter_Text_TMClerkWantFlipTurn::
-	.string "You want the Flip Turn TM?\n"
+CherryGrove_Pokecenter_Text_TMClerkWantAvalanche::
+	.string "You want the Avalanche TM?\n"
 	.string "It'll cost you one Heart Scale, okay?$"
 
 CherryGrove_Pokecenter_Text_TMClerkWantExtrasensory::

@@ -5665,7 +5665,11 @@ bool8 TryIncrementMonLevel(struct Pokemon *mon)
 
 static const u16 sUniversalMoves[] =
 {
-    MOVE_AFTER_YOU,
+    MOVE_HIDDEN_POWER,
+};
+
+//OLD UNIVERSAL MOVES
+/*MOVE_AFTER_YOU,
     MOVE_ENDURE,
     MOVE_HELPING_HAND,
     MOVE_HIDDEN_POWER,
@@ -5675,8 +5679,7 @@ static const u16 sUniversalMoves[] =
     MOVE_TERA_BLAST,
     MOVE_REST,
     MOVE_SLEEP_TALK,
-    MOVE_SWIFT,
-};
+    MOVE_SWIFT,*/
 
 u8 CanLearnTeachableMove(u16 species, u16 move)
 {

@@ -615,7 +615,7 @@ MahoganyTown_EventScript_CaitlinIntro::
 MahoganyTown_EventScript_DarachIntro::
 	lock
 	faceplayer
-	playbgm MUS_HG_B_CASTLE, TRUE
+	playbgm MUS_HG_B_CASTLE, FALSE
 	goto_if_eq VAR_DAHLIA_STATE, 4, MahoganyTown_EventScript_DarachPostIntro
 	msgbox MahoganyTown_Text_DarachIntro, MSGBOX_DEFAULT
 	closemessage
@@ -670,7 +670,7 @@ MahoganyTown_EventScript_DarachCaitlinBattleNormal::
 	waitmovement 0
 	waitmovement 0
 	trainerbattle_no_intro TRAINER_DARACH_CAIT, MahoganyTown_Text_DarachCaitlinWin
-	@playbgm MUS_HG_B_CASTLE, TRUE
+	playbgm MUS_HG_B_CASTLE, FALSE
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
 	applymovement LOCALID_MAHOGANY_DARACH, Common_Movement_WalkInPlaceRight
 	waitmovement 0
@@ -714,7 +714,7 @@ MahoganyTown_EventScript_DarachCaitlinBattleHard::
 	msgbox MahoganyTown_Text_DarachPreBattleHard, MSGBOX_DEFAULT
 	closemessage
 	trainerbattle_no_intro TRAINER_DARACH, MahoganyTown_Text_DarachWin
-	@playbgm MUS_HG_B_CASTLE, TRUE
+	playbgm MUS_HG_B_CASTLE, FALSE
 	goto MahoganyTown_EventScript_DarachCaitlinBattleHardChooseCastleOption
 	end
 

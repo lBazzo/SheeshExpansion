@@ -2737,8 +2737,8 @@ extern const u8 gText_FocusPunch[];
 extern const u8 gText_BodyPress[];
 extern const u8 gText_WeatherBall[];
 extern const u8 gText_TripleAxel[];
-extern const u8 gText_UTurn[];
-extern const u8 gText_FlipTurn[];
+extern const u8 gText_Revenge[];
+extern const u8 gText_Avalanche[];
 
 // Punch tutor
 // extern const u8 gText_[];
@@ -2775,6 +2775,8 @@ extern const u8 gText_Foresight[];
 extern const u8 gText_MiracleEye[];
 extern const u8 gText_SweetScent[];
 extern const u8 gText_LockOn[];
+extern const u8 gText_Bubblebeam[];
+extern const u8 gText_AuroraBeam[];
 
 // Fang tutor
 

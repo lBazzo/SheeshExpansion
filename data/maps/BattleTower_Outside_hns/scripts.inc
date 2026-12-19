@@ -82,19 +82,20 @@ BattleTower_Outside_EventScript_Sailor::
 	end
 
 BattleTowerOutsideYoungsterText:
-	.string "Wow, the Battle Tower is huge!\p"
-	.string "There must be many kinds of\n"
-	.string "Pokémon in there!$"
+	.string "Wow, the Battle Tower is huge!$"
 
 BattleTowerOutsideBeautyText:
-	.string "You can use only three Pokémon.\p"
-	.string "It's so hard to decide which\n"
-	.string "three should go into battle…$"
+	.string "I can't believe the Battle Tower isn't\n"
+	.string "even open yet.\p"
+	.string "I heard Dahlia's announcement and\n"
+	.string "booked time off work without hearing\l"
+	.string "the full details."
+	.string "Sigh…$"
 
 BattleTowerOutsideSailorText:
-	.string "Hehehe, I snuck out from work.\p"
-	.string "I can't bail out until I've won!\p"
-	.string "I have to win it all. That I must!$"
+	.string "Hehehe, I'm gonna start queueing now so\n"
+	.string "I'm the first trainer allowed in when\l"
+	.string "this bad boy opens up. You just wait!$"
 
 BattleTowerOutsideSignText:
 	.string "Battle Tower\p"

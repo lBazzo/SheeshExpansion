@@ -1460,7 +1460,8 @@ bool32 IsBelchPreventingMove(u32 battler, u32 move)
         return FALSE;
 
     if ((gBattleMons[battler].item == ITEM_CUSTAP_BERRY)
-    && (!IsUnnerveAbilityOnOpposingSide(battler)))
+    && (!IsUnnerveAbilityOnOpposingSide(battler))
+    && (!(gFieldStatuses & STATUS_FIELD_MAGIC_ROOM)))
     {
         if ((belcherAbility == ABILITY_GLUTTONY)
         && (gBattleMons[battler].hp <= (gBattleMons[battler].maxHP / 2)))
@@ -3836,7 +3837,7 @@ static bool32 SetStartingWeatherStatus(u32 battleWeatherId, u16 time)
     if (!TryChangeBattleWeather(0, battleWeatherId, ABILITY_NONE))
         return FALSE;
     //DebugPrintf("starting weather here");
-    gBattleStruct->weatherDuration = time;
+    gWishFutureKnock.weatherDuration = time;
     gBattleScripting.animArg1 = sBattleWeatherInfo[battleWeatherId].animation;
     return TRUE;
 }
@@ -11339,6 +11340,10 @@ bool32 CanMoveSkipAccuracyCalc(u32 battlerAtk, u32 battlerDef, enum Ability abil
         effect = TRUE;
     }
     else if (GetMoveAccuracy(move) == 0)
+    {
+        effect = TRUE;
+    }
+    else if (GetBattlerHoldEffect(battlerDef) == HOLD_EFFECT_RING_TARGET)
     {
         effect = TRUE;
     }

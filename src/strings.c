@@ -2482,8 +2482,8 @@ const u8 gText_FocusPunch[]       = _("Focus Punch");
 const u8 gText_BodyPress[]       = _("Body Press");
 const u8 gText_WeatherBall[]      = _("Weather Ball");
 const u8 gText_TripleAxel[]       = _("Triple Axel");
-const u8 gText_UTurn[]       = _("U-Turn");
-const u8 gText_FlipTurn[]       = _("Flip Turn");
+const u8 gText_Revenge[]       = _("Revenge");
+const u8 gText_Avalanche[]       = _("Avalanche");
 
 // Well tutor
 
@@ -2526,6 +2526,8 @@ const u8 gText_Foresight[]         = _("Foresight");
 const u8 gText_MiracleEye[]         = _("Miracle Eye");
 const u8 gText_SweetScent[]         = _("Sweet Scent");
 const u8 gText_LockOn[]         = _("Lock-On");
+const u8 gText_Bubblebeam[]         = _("Bubble Beam");
+const u8 gText_AuroraBeam[]         = _("Aurora Beam");
 
 // Fang tutor
 

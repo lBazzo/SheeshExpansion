@@ -2657,7 +2657,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_NEVER_MISS_TUTOR:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 14;
+        task->tNumItems = 16;
         task->tLeft = 18;
         task->tTop = 1;
         task->tWidth = 15;
@@ -3151,8 +3151,8 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         gText_BodyPress,
         gText_WeatherBall,
         gText_TripleAxel,
-        gText_UTurn,
-        gText_FlipTurn,
+        gText_Revenge,
+        gText_Avalanche,
         gText_Exit
     },
     [SCROLL_MULTI_PUNCH_TUTOR] =
@@ -3191,6 +3191,8 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         gText_MiracleEye,
         gText_SweetScent,
         gText_LockOn,
+        gText_Bubblebeam,
+        gText_AuroraBeam,
         gText_Exit
     },
     [SCROLL_MULTI_FANG_TUTOR] =

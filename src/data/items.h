@@ -11673,7 +11673,7 @@ const struct Item gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM_FLIP_TURN] =
+    [ITEM_TM_AVALANCHE] =
     {
         .name = ITEM_NAME("TM18"),
         .price = 2000,
@@ -12219,7 +12219,7 @@ const struct Item gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_TMHM,
     },
 
-    [ITEM_TM_U_TURN] =
+    [ITEM_TM_REVENGE] =
     {
         .name = ITEM_NAME("TM57"),
         .price = 3000,

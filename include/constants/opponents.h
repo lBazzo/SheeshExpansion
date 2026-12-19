@@ -92,7 +92,7 @@
 #define TRAINER_WILTON_4                   86 // UNUSED
 #define TRAINER_WILTON_5                   87 // UNUSED
 #define TRAINER_WARREN                     88
-#define TRAINER_MARY                       89 // UNUSED
+#define TRAINER_LANCE_PARTNER                       89 // UNUSED
 #define TRAINER_BARNEY                     90
 #define TRAINER_JODY                       91 // UNUSED
 #define TRAINER_WENDY                      92

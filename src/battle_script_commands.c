@@ -6455,7 +6455,14 @@ static void Cmd_moveend(void)
                 {
                     if (!gSpecialStatuses[gBattlerAttacker].dancerUsedMove)
                     {
-                        gLastMoves[gBattlerAttacker] = gChosenMove;
+                        if (gBattleMons[gBattlerAttacker].moves[gBattleStruct->chosenMovePositions[gBattlerAttacker]] == EFFECT_SNATCH)
+                        {
+                            gLastMoves[gBattlerAttacker] = gBattleMons[gBattlerAttacker].moves[gBattleStruct->chosenMovePositions[gBattlerAttacker]];
+                        }
+                        else
+                        {
+                            gLastMoves[gBattlerAttacker] = gChosenMove;
+                        }
                         RecordKnownMove(gBattlerAttacker, gChosenMove);
                         gLastResultingMoves[gBattlerAttacker] = gCurrentMove;
                         gLastUsedMoveType[gBattlerAttacker] = GetBattleMoveType(gCurrentMove);

@@ -747,6 +747,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -862,6 +864,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -949,6 +953,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -1473,6 +1479,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -1590,6 +1597,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -1671,6 +1679,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -1748,6 +1758,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -1825,6 +1837,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -1901,6 +1915,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -1975,6 +1991,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -2049,6 +2067,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -2225,6 +2245,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -2336,6 +2357,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -2365,6 +2387,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -2898,6 +2921,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -2935,6 +2959,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -3030,6 +3056,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -3067,6 +3094,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -3162,6 +3191,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -3275,6 +3305,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -3384,6 +3415,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -3496,6 +3528,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -3584,6 +3617,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -3613,6 +3648,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -3682,6 +3719,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -3711,6 +3750,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -3788,6 +3829,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -3817,6 +3860,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -3994,6 +4039,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -4038,6 +4084,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -4082,6 +4129,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -4230,6 +4278,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -4341,6 +4391,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -4498,6 +4550,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -4629,6 +4683,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -4962,6 +5018,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -4980,6 +5037,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -5073,6 +5132,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -5091,6 +5151,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -5747,6 +5809,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -5788,6 +5851,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -5843,6 +5907,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -5889,6 +5954,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -6206,6 +6273,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -6314,6 +6382,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -6421,6 +6490,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -6559,6 +6629,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -6658,6 +6730,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -6719,6 +6793,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -6766,6 +6842,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -6850,6 +6928,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -6913,6 +6992,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -6996,6 +7076,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -7101,6 +7182,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -7157,6 +7239,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -7258,6 +7341,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -7401,6 +7485,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -7420,13 +7505,14 @@
       "MOVE_THUNDERBOLT",
       "MOVE_WATER_PULSE",
       "MOVE_SCALD",
-      "MOVE_FLY",
       "MOVE_SURF",
       "MOVE_WATERFALL",
       "MOVE_WHIRLPOOL"
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -7519,6 +7605,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -7547,6 +7634,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -7771,6 +7860,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -7912,6 +8003,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -8024,6 +8116,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -8150,6 +8243,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -8191,6 +8285,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -8228,6 +8324,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -8247,6 +8345,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -8268,6 +8367,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -8296,6 +8396,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -8317,6 +8418,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -8609,6 +8711,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -8641,6 +8744,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -8974,6 +9078,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -9077,6 +9183,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -9181,6 +9289,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -9911,6 +10021,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -9938,6 +10050,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -10029,6 +10143,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -10056,6 +10172,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -10151,6 +10269,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -10180,6 +10300,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -11010,6 +11132,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -11129,6 +11253,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -11288,6 +11414,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -12060,6 +12187,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -12089,6 +12217,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -12178,6 +12308,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -12207,6 +12338,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -12295,6 +12428,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -12330,6 +12465,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -12779,6 +12916,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -13220,6 +13358,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -13322,6 +13462,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -13847,6 +13989,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -13942,6 +14086,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -14154,6 +14299,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -14271,6 +14417,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -14376,6 +14523,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -14661,6 +14809,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -14796,6 +14945,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -14938,6 +15088,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -15046,6 +15197,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -15135,6 +15287,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -15152,6 +15305,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -15237,6 +15391,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -15347,6 +15502,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -15451,6 +15607,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -15470,6 +15627,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -15552,6 +15710,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -15571,6 +15730,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -15623,6 +15783,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -15680,6 +15842,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -15737,6 +15901,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -15775,6 +15941,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -15803,6 +15970,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -15868,6 +16036,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -15956,6 +16126,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -16311,6 +16482,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -16383,6 +16556,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -16493,6 +16668,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -16624,6 +16801,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -16708,6 +16886,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -16787,6 +16966,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -16888,6 +17068,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -17068,6 +17249,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -17176,6 +17359,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -17305,6 +17489,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -17339,6 +17524,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -17674,6 +17861,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -18256,6 +18444,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -18369,6 +18558,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -18506,6 +18696,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -18623,6 +18814,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -18642,6 +18834,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -18731,6 +18925,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -18760,6 +18955,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -18867,6 +19064,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -18896,6 +19094,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -19062,6 +19262,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -19174,6 +19376,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -19285,6 +19489,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -19477,6 +19683,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -19601,6 +19809,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -19713,6 +19923,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -19829,6 +20040,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -19969,6 +20181,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -20624,6 +20837,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -20928,6 +21142,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -20981,6 +21196,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -21021,6 +21237,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -21061,6 +21278,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -21182,6 +21400,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -21311,6 +21530,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -21581,6 +21801,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -21635,6 +21857,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -21663,6 +21887,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -21688,6 +21913,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -21711,6 +21938,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -21736,6 +21964,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -22168,6 +22398,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -22285,6 +22516,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -22789,6 +23021,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -22911,6 +23144,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -23048,6 +23282,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -23174,6 +23409,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -23313,6 +23549,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -23435,6 +23672,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -23523,6 +23761,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -23628,9 +23867,68 @@
       }
     ],
     "PreEvoMoves": [],
-    "TMMoves": [],
+    "TMMoves": [
+      "MOVE_DARK_PULSE",
+      "MOVE_DRAIN_PUNCH",
+      "MOVE_FACADE",
+      "MOVE_AVALANCHE",
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_GIGA_IMPACT",
+      "MOVE_ICE_BEAM",
+      "MOVE_IRON_TAIL",
+      "MOVE_PAYBACK",
+      "MOVE_PROTECT",
+      "MOVE_REST",
+      "MOVE_RETURN",
+      "MOVE_ROCK_SLIDE",
+      "MOVE_SLEEP_TALK",
+      "MOVE_REVENGE",
+      "MOVE_WATER_PULSE",
+      "MOVE_WEATHER_BALL",
+      "MOVE_SCALD",
+      "MOVE_ENDURE",
+      "MOVE_CUT",
+      "MOVE_SURF",
+      "MOVE_STRENGTH",
+      "MOVE_ROCK_SMASH",
+      "MOVE_WATERFALL",
+      "MOVE_WHIRLPOOL"
+    ],
     "EggMoves": [],
-    "TutorMoves": []
+    "TutorMoves": [
+      "MOVE_AERIAL_ACE",
+      "MOVE_AFTER_YOU",
+      "MOVE_AQUA_CUTTER",
+      "MOVE_AURORA_BEAM",
+      "MOVE_BLIZZARD",
+      "MOVE_BRICK_BREAK",
+      "MOVE_BUBBLE_BEAM",
+      "MOVE_CRUNCH",
+      "MOVE_DRAGON_CLAW",
+      "MOVE_FAKE_TEARS",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_HELPING_HAND",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_HYDRO_PUMP",
+      "MOVE_ICE_FANG",
+      "MOVE_ICE_PUNCH",
+      "MOVE_ICY_WIND",
+      "MOVE_INFESTATION",
+      "MOVE_LASER_FOCUS",
+      "MOVE_MUD_SHOT",
+      "MOVE_NATURAL_GIFT",
+      "MOVE_NATURE_POWER",
+      "MOVE_POISON_JAB",
+      "MOVE_ROCK_TOMB",
+      "MOVE_SHADOW_CLAW",
+      "MOVE_SHADOW_PUNCH",
+      "MOVE_SMART_STRIKE",
+      "MOVE_SNAP_TRAP",
+      "MOVE_SNIPE_SHOT",
+      "MOVE_SWIFT",
+      "MOVE_TERA_BLAST",
+      "MOVE_WHIRLPOOL"
+    ]
   },
   "CRAWDAUNT": {
     "LevelMoves": [
@@ -23700,9 +23998,68 @@
       }
     ],
     "PreEvoMoves": [],
-    "TMMoves": [],
+    "TMMoves": [
+      "MOVE_DARK_PULSE",
+      "MOVE_DRAIN_PUNCH",
+      "MOVE_FACADE",
+      "MOVE_AVALANCHE",
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_GIGA_IMPACT",
+      "MOVE_ICE_BEAM",
+      "MOVE_IRON_TAIL",
+      "MOVE_PAYBACK",
+      "MOVE_PROTECT",
+      "MOVE_REST",
+      "MOVE_RETURN",
+      "MOVE_ROCK_SLIDE",
+      "MOVE_SLEEP_TALK",
+      "MOVE_REVENGE",
+      "MOVE_WATER_PULSE",
+      "MOVE_WEATHER_BALL",
+      "MOVE_SCALD",
+      "MOVE_ENDURE",
+      "MOVE_CUT",
+      "MOVE_SURF",
+      "MOVE_STRENGTH",
+      "MOVE_ROCK_SMASH",
+      "MOVE_WATERFALL",
+      "MOVE_WHIRLPOOL"
+    ],
     "EggMoves": [],
-    "TutorMoves": []
+    "TutorMoves": [
+      "MOVE_AERIAL_ACE",
+      "MOVE_AFTER_YOU",
+      "MOVE_AQUA_CUTTER",
+      "MOVE_AURORA_BEAM",
+      "MOVE_BLIZZARD",
+      "MOVE_BRICK_BREAK",
+      "MOVE_BUBBLE_BEAM",
+      "MOVE_CRUNCH",
+      "MOVE_DRAGON_CLAW",
+      "MOVE_FAKE_TEARS",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_HELPING_HAND",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_HYDRO_PUMP",
+      "MOVE_ICE_FANG",
+      "MOVE_ICE_PUNCH",
+      "MOVE_ICY_WIND",
+      "MOVE_INFESTATION",
+      "MOVE_LASER_FOCUS",
+      "MOVE_MUD_SHOT",
+      "MOVE_NATURAL_GIFT",
+      "MOVE_NATURE_POWER",
+      "MOVE_POISON_JAB",
+      "MOVE_ROCK_TOMB",
+      "MOVE_SHADOW_CLAW",
+      "MOVE_SHADOW_PUNCH",
+      "MOVE_SMART_STRIKE",
+      "MOVE_SNAP_TRAP",
+      "MOVE_SNIPE_SHOT",
+      "MOVE_SWIFT",
+      "MOVE_TERA_BLAST",
+      "MOVE_WHIRLPOOL"
+    ]
   },
   "BALTOY": {
     "LevelMoves": [],
@@ -23738,6 +24095,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -23798,6 +24156,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -23930,6 +24289,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -23952,6 +24312,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -23978,6 +24339,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -24000,6 +24362,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -24150,6 +24513,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -24257,6 +24622,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -24360,6 +24726,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -24461,6 +24828,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -24557,6 +24925,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -24584,6 +24953,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -24744,6 +25114,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -24759,6 +25130,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -24850,6 +25222,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -24877,6 +25250,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -24928,6 +25302,8 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -24951,6 +25327,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -25016,6 +25394,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -25061,6 +25441,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -25485,6 +25867,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -25525,6 +25908,7 @@
       "MOVE_PSYCHO_CUT",
       "MOVE_ROCK_TOMB",
       "MOVE_SHADOW_PUNCH",
+      "MOVE_SMART_STRIKE",
       "MOVE_THUNDER_PUNCH"
     ]
   },
@@ -25601,6 +25985,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -25641,6 +26026,7 @@
       "MOVE_PSYCHO_CUT",
       "MOVE_ROCK_TOMB",
       "MOVE_SHADOW_PUNCH",
+      "MOVE_SMART_STRIKE",
       "MOVE_THUNDER_PUNCH"
     ]
   },
@@ -25709,6 +26095,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -25846,6 +26233,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -25940,6 +26328,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -26090,6 +26479,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -26221,6 +26612,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -26370,6 +26763,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -26740,6 +27134,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -26838,6 +27233,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -26954,6 +27350,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -27083,6 +27480,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -27183,6 +27582,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -27302,6 +27703,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -27550,6 +27953,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -27675,6 +28079,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -27779,6 +28184,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -27887,6 +28293,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -28069,6 +28476,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -28179,6 +28587,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -28704,6 +29113,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -28824,6 +29235,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -28938,6 +29351,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -29077,6 +29491,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -29214,6 +29629,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -29397,6 +29813,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -29597,6 +30014,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -29715,6 +30133,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -29821,6 +30240,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -29941,6 +30361,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -30106,6 +30527,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -30177,6 +30599,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -30276,6 +30699,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -30391,6 +30815,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -30625,6 +31050,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -30776,6 +31202,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -31227,6 +31654,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -31248,6 +31676,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -31333,6 +31762,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -31356,6 +31786,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -31440,6 +31871,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -31516,6 +31949,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -31537,6 +31972,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -31618,6 +32054,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -31650,6 +32088,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -31749,6 +32188,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -31904,6 +32344,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -31950,6 +32391,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -32047,6 +32490,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -32208,6 +32652,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -32313,6 +32758,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -32656,7 +33102,6 @@
       "MOVE_FAKE_TEARS",
       "MOVE_FEINT_ATTACK",
       "MOVE_LASER_FOCUS",
-      "MOVE_LEAF_BLADE",
       "MOVE_LUCKY_CHANT",
       "MOVE_MAGICAL_LEAF",
       "MOVE_POUNCE",
@@ -32761,6 +33206,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -32784,6 +33230,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -32988,6 +33436,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -33007,6 +33456,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -33126,6 +33576,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -33282,6 +33733,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -33540,6 +33992,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -33677,6 +34130,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -33702,6 +34156,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -34000,6 +34455,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -34117,6 +34573,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -34706,6 +35164,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -34802,6 +35261,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -34918,6 +35378,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -35027,6 +35488,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -35045,6 +35508,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -35130,6 +35595,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -35148,6 +35615,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -35241,6 +35710,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -35270,6 +35741,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -35514,6 +35987,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -35551,6 +36025,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -35588,6 +36063,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -35696,6 +36172,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -35798,6 +36275,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -36373,6 +36851,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -36434,6 +36913,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -36517,6 +36998,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -36620,6 +37102,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -36737,6 +37220,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -36789,6 +37273,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -36836,6 +37321,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -36890,6 +37376,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -36931,6 +37418,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -37034,6 +37522,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -37138,6 +37627,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -37628,6 +38118,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -37672,6 +38164,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -37716,6 +38210,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -37763,6 +38259,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -37842,6 +38339,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -37882,6 +38381,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -38108,6 +38609,7 @@
       "MOVE_PROTECT",
       "MOVE_RETURN",
       "MOVE_REST",
+      "MOVE_REVENGE",
       "MOVE_SLEEP_TALK",
       "MOVE_BODY_PRESS",
       "MOVE_EARTHQUAKE",
@@ -38148,6 +38650,7 @@
       "MOVE_PROTECT",
       "MOVE_RETURN",
       "MOVE_REST",
+      "MOVE_REVENGE",
       "MOVE_SLEEP_TALK",
       "MOVE_BODY_PRESS",
       "MOVE_EARTHQUAKE",
@@ -38627,6 +39130,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -38664,7 +39168,6 @@
       "MOVE_BRICK_BREAK",
       "MOVE_BULLDOZE",
       "MOVE_CRUNCH",
-      "MOVE_DRAGON_CLAW",
       "MOVE_FEINT_ATTACK",
       "MOVE_FIRE_BLAST",
       "MOVE_FIRE_FANG",
@@ -38759,6 +39262,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -38796,7 +39300,6 @@
       "MOVE_BRICK_BREAK",
       "MOVE_BULLDOZE",
       "MOVE_CRUNCH",
-      "MOVE_DRAGON_CLAW",
       "MOVE_FEINT_ATTACK",
       "MOVE_FIRE_BLAST",
       "MOVE_FIRE_FANG",
@@ -38891,6 +39394,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -38931,7 +39435,6 @@
       "MOVE_BULLDOZE",
       "MOVE_CROSS_POISON",
       "MOVE_CRUNCH",
-      "MOVE_DRAGON_CLAW",
       "MOVE_FEINT_ATTACK",
       "MOVE_FIRE_BLAST",
       "MOVE_FIRE_FANG",
@@ -39024,6 +39527,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -39111,6 +39616,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -39217,6 +39723,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -39262,6 +39769,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -39386,6 +39894,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -39504,6 +40013,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -39610,6 +40120,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -39718,6 +40229,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -40593,6 +41105,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -40695,6 +41208,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -40799,9 +41313,61 @@
       }
     ],
     "PreEvoMoves": [],
-    "TMMoves": [],
+    "TMMoves": [
+      "MOVE_BODY_PRESS",
+      "MOVE_DAZZLING_GLEAM",
+      "MOVE_EARTH_POWER",
+      "MOVE_EARTHQUAKE",
+      "MOVE_ENERGY_BALL",
+      "MOVE_FACADE",
+      "MOVE_FOCUS_BLAST",
+      "MOVE_GIGA_DRAIN",
+      "MOVE_GIGA_IMPACT",
+      "MOVE_GRASS_KNOT",
+      "MOVE_IRON_TAIL",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_LOW_KICK",
+      "MOVE_PROTECT",
+      "MOVE_REFLECT",
+      "MOVE_REST",
+      "MOVE_RETURN",
+      "MOVE_SLEEP_TALK",
+      "MOVE_SOLAR_BEAM",
+      "MOVE_SOLAR_BLADE",
+      "MOVE_STONE_EDGE",
+      "MOVE_TRIPLE_AXEL",
+      "MOVE_REVENGE",
+      "MOVE_WEATHER_BALL",
+      "MOVE_AROMATHERAPY",
+      "MOVE_SIGNAL_BEAM",
+      "MOVE_ENDURE",
+      "MOVE_CUT",
+      "MOVE_STRENGTH",
+      "MOVE_ROCK_SMASH"
+    ],
     "EggMoves": [],
-    "TutorMoves": []
+    "TutorMoves": [
+      "MOVE_AFTER_YOU",
+      "MOVE_AURA_SPHERE",
+      "MOVE_BRICK_BREAK",
+      "MOVE_BULLDOZE",
+      "MOVE_FAKE_TEARS",
+      "MOVE_FORESIGHT",
+      "MOVE_HEAL_PULSE",
+      "MOVE_HELPING_HAND",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_LEAF_BLADE",
+      "MOVE_LOW_SWEEP",
+      "MOVE_MAGICAL_LEAF",
+      "MOVE_NATURAL_GIFT",
+      "MOVE_NATURE_POWER",
+      "MOVE_POUNCE",
+      "MOVE_ROAR",
+      "MOVE_ROCK_TOMB",
+      "MOVE_SWEET_SCENT",
+      "MOVE_SWIFT",
+      "MOVE_TERA_BLAST"
+    ]
   },
   "TORNADUS": {
     "LevelMoves": [],
@@ -40910,6 +41476,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -40939,6 +41506,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -41023,6 +41592,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -41130,6 +41700,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -41219,6 +41790,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -41337,6 +41909,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -41772,6 +42345,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -41876,6 +42451,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -42000,6 +42577,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -42920,6 +43499,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -42960,6 +43540,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -43000,6 +43581,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -43165,6 +43747,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -43262,6 +43846,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -43354,6 +43940,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -43467,6 +44055,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -43510,6 +44100,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -43554,6 +44145,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -43624,6 +44216,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -43681,6 +44274,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -43906,6 +44500,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -44051,6 +44646,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -44160,6 +44757,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -44288,6 +44887,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -44420,6 +45021,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -44433,6 +45035,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -44530,6 +45133,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -44547,6 +45151,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -44858,6 +45463,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -45272,6 +45878,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -45370,6 +45977,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -45484,6 +46092,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -45615,6 +46224,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -45712,6 +46323,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -45817,6 +46430,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -46224,6 +46839,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -46319,6 +46936,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -46338,6 +46957,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -46784,6 +47405,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -46805,6 +47427,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -46930,6 +47554,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -47033,6 +47659,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -47105,6 +47733,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -47199,6 +47828,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -47652,6 +48282,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -47706,6 +48337,8 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -47727,6 +48360,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -48112,6 +48746,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -48186,6 +48821,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -48302,6 +48938,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -48434,6 +49071,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -48612,6 +49250,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -48736,6 +49375,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -48818,6 +49458,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -48914,6 +49555,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -49000,6 +49642,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -49102,6 +49745,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -49195,6 +49839,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -49282,6 +49927,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -49381,6 +50027,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -49489,6 +50136,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -49573,6 +50222,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -49673,6 +50324,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -49791,6 +50444,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -50915,6 +51569,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -51028,6 +51683,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -51153,6 +51809,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -51283,6 +51940,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -51405,6 +52063,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -51519,6 +52179,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -51621,6 +52283,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -51724,6 +52387,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -52271,6 +52935,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -52375,6 +53040,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -52525,6 +53191,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -52639,6 +53306,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -52772,6 +53440,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -52855,6 +53525,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -53607,6 +54278,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -53626,6 +54298,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -53708,6 +54382,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -53727,6 +54402,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -53829,6 +54506,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -53853,6 +54531,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -54177,6 +54857,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -54279,6 +54960,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -54393,6 +55075,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -55046,6 +55729,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -55072,7 +55756,6 @@
       "MOVE_TERA_BLAST",
       "MOVE_SWIFT",
       "MOVE_AERIAL_ACE",
-      "MOVE_BLAZE_KICK",
       "MOVE_BRICK_BREAK",
       "MOVE_EMBARGO",
       "MOVE_FEINT_ATTACK",
@@ -55541,6 +56224,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -55651,6 +56335,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -55797,6 +56482,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -56153,6 +56839,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -56282,6 +56969,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -56603,6 +57291,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -56624,6 +57313,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -56712,6 +57402,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -56736,6 +57427,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -56849,6 +57541,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -56945,6 +57639,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -57066,6 +57761,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -57277,6 +57973,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -57413,6 +58110,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -57529,6 +58227,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -57889,6 +58588,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -58009,6 +58709,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -58105,6 +58807,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -58410,6 +59113,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -58423,6 +59128,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -58492,6 +59198,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -58505,6 +59213,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -58594,6 +59303,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -58615,6 +59326,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -59531,6 +60243,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -59553,6 +60267,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -59663,6 +60378,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -59685,6 +60402,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -59802,6 +60520,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -59921,6 +60640,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -60329,6 +61049,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -60429,6 +61150,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -60588,6 +61310,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -60859,6 +61582,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -60951,6 +61675,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -61586,6 +62311,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -61606,6 +62332,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -61708,6 +62435,8 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -61737,6 +62466,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -62329,6 +63060,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -62465,6 +63198,8 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -62578,6 +63313,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -62595,6 +63331,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_AURORA_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -62680,6 +63417,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -62796,6 +63534,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -62899,6 +63638,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -63021,6 +63761,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -63744,6 +64485,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -64012,6 +64754,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -64033,6 +64776,7 @@
     ],
     "EggMoves": [],
     "TutorMoves": [
+      "MOVE_BUBBLE_BEAM",
       "MOVE_AFTER_YOU",
       "MOVE_HELPING_HAND",
       "MOVE_HIDDEN_POWER",
@@ -64135,10 +64879,9 @@
         "Move": "MOVE_BLOOD_MOON"
       }
     ],
-    "PreEvoMoves": [
-      "MOVE_MOONLIGHT"
-    ],
+    "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -64272,6 +65015,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",

@@ -196,40 +196,11 @@ MahoganyTown_Gym_Text_GuideWin:
     .string "That was a hot battle that\n"
     .string "bridged the generation gap!$"
 
-@MahoganyTown_Gym_EventScript_Ronald::
-@	trainerbattle_single TRAINER_RONALD MahoganyTown_Gym_Text_BoarderRonaldSeen, MahoganyTown_Gym_Text_BoarderRonaldBeaten
-@	msgbox MahoganyTown_Gym_Text_BoarderRonaldAfter, MSGBOX_AUTOCLOSE
-@	end
-
 MahoganyTown_Gym_EventScript_Ronald::
-    lock
-    faceplayer
-    goto_if_gt VAR_GYM_WEATHER_STATE, 1, MahoganyTown_Gym_EventScript_RonaldAfterFight
-    playbgm MUS_ENCOUNTER_RICH, FALSE
-    specialvar VAR_RESULT, GetPlayerFacingDirection
-	call_if_eq VAR_RESULT, DIR_NORTH, MahoganyTown_Gym_EventScript_RonaldSimulateTrainerPing
-    msgbox MahoganyTown_Gym_Text_BoarderRonaldSeen, MSGBOX_DEFAULT
-    setweather WEATHER_SNOW
-    doweather
-    special HealPlayerPartyStatusOnly
-    trainerbattle_no_intro TRAINER_RONALD, MahoganyTown_Gym_Text_BoarderRonaldBeaten
-    setweather WEATHER_NONE
-    doweather
-    setvar VAR_GYM_WEATHER_STATE, 2
-    release
-    end
+	trainerbattle_single TRAINER_RONALD MahoganyTown_Gym_Text_BoarderRonaldSeen, MahoganyTown_Gym_Text_BoarderRonaldBeaten
+	msgbox MahoganyTown_Gym_Text_BoarderRonaldAfter, MSGBOX_AUTOCLOSE
+	end
 
-MahoganyTown_Gym_EventScript_RonaldSimulateTrainerPing::
-    playse SE_PIN
-    applymovement LOCALID_MAHOGANY_GYM_RONALD, Common_Movement_ExclamationMark
-    delay 60
-    return
-
-MahoganyTown_Gym_EventScript_RonaldAfterFight::
-    msgbox MahoganyTown_Gym_Text_BoarderRonaldAfter, MSGBOX_DEFAULT
-    closemessage
-    release
-    end
 
 MahoganyTown_Gym_Text_BoarderRonaldSeen:
     .string "I'll freeze your Pokémon,\n"
@@ -248,57 +219,15 @@ MahoganyTown_Gym_Text_BoarderRonaldAfter:
 
 
 
-@MahoganyTown_Gym_EventScript_Roxanne::
-@    trainerbattle_single TRAINER_ROXANNE MahoganyTown_Gym_Text_SkierRoxanneSeen, MahoganyTown_Gym_Text_SkierRoxanneBeaten
-@	msgbox MahoganyTown_Gym_Text_SkierRoxanneAfter, MSGBOX_AUTOCLOSE
-@	end
-
-@MahoganyTown_Gym_EventScript_Brad::
-@	trainerbattle_single TRAINER_BRAD MahoganyTown_Gym_Text_BoarderBradSeen, MahoganyTown_Gym_Text_BoarderBradBeaten
-@	msgbox MahoganyTown_Gym_Text_BoarderBradAfter, MSGBOX_AUTOCLOSE
-@	end
-
-MahoganyTown_Gym_EventScript_RoxanneAndBrad::
-    lock
-    playbgm MUS_ENCOUNTER_INTENSE, FALSE
-    playse SE_PIN
-    applymovement LOCALID_MAHOGANY_GYM_BRAD, Common_Movement_ExclamationMark
-    delay 60
-    applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceLeft
-    waitmovement 0
-    msgbox MahoganyTown_Gym_Text_BoarderBradSeen, MSGBOX_DEFAULT
-    playbgm MUS_ENCOUNTER_INTENSE, FALSE
-    playse SE_PIN
-    applymovement LOCALID_MAHOGANY_GYM_ROXANNE, Common_Movement_ExclamationMark
-    delay 60
-    applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
-    waitmovement 0
-    msgbox MahoganyTown_Gym_Text_SkierRoxanneSeen, MSGBOX_DEFAULT
-    setweather WEATHER_SNOW
-    doweather
-    special HealPlayerPartyStatusOnly
-    trainerbattle_two_trainers TRAINER_BRAD, MahoganyTown_Gym_Text_BoarderBradBeaten, TRAINER_ROXANNE, MahoganyTown_Gym_Text_SkierRoxanneBeaten
-    setweather WEATHER_NONE
-    doweather
-    setvar VAR_GYM_WEATHER_STATE, 3
-    release
-    end
-
 MahoganyTown_Gym_EventScript_Roxanne::
-    lock
-    faceplayer
-    msgbox MahoganyTown_Gym_Text_SkierRoxanneAfter, MSGBOX_DEFAULT
-    closemessage
-    release
-    end
+    trainerbattle_single TRAINER_ROXANNE MahoganyTown_Gym_Text_SkierRoxanneSeen, MahoganyTown_Gym_Text_SkierRoxanneBeaten
+	msgbox MahoganyTown_Gym_Text_SkierRoxanneAfter, MSGBOX_AUTOCLOSE
+	end
 
 MahoganyTown_Gym_EventScript_Brad::
-    lock
-    faceplayer
-    msgbox MahoganyTown_Gym_Text_BoarderBradAfter, MSGBOX_DEFAULT
-    closemessage
-    release
-    end
+	trainerbattle_single TRAINER_BRAD MahoganyTown_Gym_Text_BoarderBradSeen, MahoganyTown_Gym_Text_BoarderBradBeaten
+	msgbox MahoganyTown_Gym_Text_BoarderBradAfter, MSGBOX_AUTOCLOSE
+	end
 
 MahoganyTown_Gym_Text_SkierRoxanneSeen:
     .string "To get to Pryce, our Gym Leader,\n"
@@ -326,34 +255,9 @@ MahoganyTown_Gym_Text_BoarderBradAfter:
     .string "Pokémon!$"
 
 MahoganyTown_Gym_EventScript_Clarissa::
-    lock
-    faceplayer
-    goto_if_gt VAR_GYM_WEATHER_STATE, 3, MahoganyTown_Gym_EventScript_ClarissaAfterFight
-    playbgm MUS_ENCOUNTER_INTENSE, FALSE
-    specialvar VAR_RESULT, GetPlayerFacingDirection
-	call_if_eq VAR_RESULT, DIR_NORTH, MahoganyTown_Gym_EventScript_ClarissaSimulateTrainerPing
-    msgbox MahoganyTown_Gym_Text_SkierClarissaSeen, MSGBOX_DEFAULT
-    setweather WEATHER_SNOW
-    doweather
-    special HealPlayerPartyStatusOnly
-    trainerbattle_no_intro TRAINER_CLARISSA, MahoganyTown_Gym_Text_SkierClarissaBeaten
-    setweather WEATHER_NONE
-    doweather
-    setvar VAR_GYM_WEATHER_STATE, 4
-    release
-    end
-
-MahoganyTown_Gym_EventScript_ClarissaSimulateTrainerPing::
-    playse SE_PIN
-    applymovement LOCALID_MAHOGANY_GYM_CLARISSA, Common_Movement_ExclamationMark
-    delay 60
-    return
-
-MahoganyTown_Gym_EventScript_ClarissaAfterFight::
-    msgbox MahoganyTown_Gym_Text_SkierClarissaAfter, MSGBOX_DEFAULT
-    closemessage
-    release
-    end
+    trainerbattle_single TRAINER_CLARISSA MahoganyTown_Gym_Text_SkierClarissaSeen, MahoganyTown_Gym_Text_SkierClarissaBeaten
+	msgbox MahoganyTown_Gym_Text_SkierClarissaAfter, MSGBOX_AUTOCLOSE
+	end
 
 MahoganyTown_Gym_Text_SkierClarissaSeen:
     .string "Check out my parallel turn!$"
@@ -366,34 +270,9 @@ MahoganyTown_Gym_Text_SkierClarissaAfter:
     .string "about my skiing…$"
 
 MahoganyTown_Gym_EventScript_Douglas::
-    lock
-    faceplayer
-    goto_if_gt VAR_GYM_WEATHER_STATE, 4, MahoganyTown_Gym_EventScript_DouglasAfterFight
-    playbgm MUS_ENCOUNTER_INTENSE, FALSE
-    specialvar VAR_RESULT, GetPlayerFacingDirection
-	call_if_eq VAR_RESULT, DIR_EAST, MahoganyTown_Gym_EventScript_DouglasSimulateTrainerPing
-    msgbox MahoganyTown_Gym_Text_BoarderDouglasSeen, MSGBOX_DEFAULT
-    setweather WEATHER_SNOW
-    doweather
-    special HealPlayerPartyStatusOnly
-    trainerbattle_no_intro TRAINER_DOUGLAS, MahoganyTown_Gym_Text_BoarderDouglasBeaten
-    setweather WEATHER_NONE
-    doweather
-    setvar VAR_GYM_WEATHER_STATE, 5
-    release
-    end
-
-MahoganyTown_Gym_EventScript_DouglasSimulateTrainerPing::
-    playse SE_PIN
-    applymovement LOCALID_MAHOGANY_GYM_DOUGLAS, Common_Movement_ExclamationMark
-    delay 60
-    return
-
-MahoganyTown_Gym_EventScript_DouglasAfterFight::
-    msgbox MahoganyTown_Gym_Text_BoarderDouglasAfter, MSGBOX_DEFAULT
-    closemessage
-    release
-    end
+	trainerbattle_single TRAINER_DOUGLAS MahoganyTown_Gym_Text_BoarderDouglasSeen, MahoganyTown_Gym_Text_BoarderDouglasBeaten
+	msgbox MahoganyTown_Gym_Text_BoarderDouglasAfter, MSGBOX_AUTOCLOSE
+	end
 
 MahoganyTown_Gym_Text_BoarderDouglasSeen:
     .string "I know Pryce's secret.$"
@@ -407,40 +286,10 @@ MahoganyTown_Gym_Text_BoarderDouglasAfter:
     .string "daily to strengthen his mind\l"
     .string "and body.$"
 
-@MahoganyTown_Gym_EventScript_Dean::
-@	trainerbattle_single TRAINER_DEAN MahoganyTown_Gym_Text_CamperDeanSeen, MahoganyTown_Gym_Text_CamperDeanBeaten
-@	msgbox MahoganyTown_Gym_Text_CamperDeanAfter, MSGBOX_AUTOCLOSE
-@	end
-
 MahoganyTown_Gym_EventScript_Dean::
-    lock
-    faceplayer
-    goto_if_gt VAR_GYM_WEATHER_STATE, 5, MahoganyTown_Gym_EventScript_DeanAfterFight
-    playbgm MUS_HG_ENCOUNTER_BOY_1, FALSE
-    specialvar VAR_RESULT, GetPlayerFacingDirection
-	call_if_eq VAR_RESULT, DIR_WEST, MahoganyTown_Gym_EventScript_DeanSimulateTrainerPing
-    msgbox MahoganyTown_Gym_Text_CamperDeanSeen, MSGBOX_DEFAULT
-    setweather WEATHER_SNOW
-    doweather
-    special HealPlayerPartyStatusOnly
-    trainerbattle_no_intro TRAINER_DEAN, MahoganyTown_Gym_Text_CamperDeanBeaten
-    setweather WEATHER_NONE
-    doweather
-    setvar VAR_GYM_WEATHER_STATE, 6
-    release
-    end
-
-MahoganyTown_Gym_EventScript_DeanSimulateTrainerPing::
-    playse SE_PIN
-    applymovement LOCALID_MAHOGANY_GYM_DEAN, Common_Movement_ExclamationMark
-    delay 60
-    return
-
-MahoganyTown_Gym_EventScript_DeanAfterFight::
-    msgbox MahoganyTown_Gym_Text_CamperDeanAfter, MSGBOX_DEFAULT
-    closemessage
-    release
-    end
+	trainerbattle_single TRAINER_DEAN MahoganyTown_Gym_Text_CamperDeanSeen, MahoganyTown_Gym_Text_CamperDeanBeaten
+	msgbox MahoganyTown_Gym_Text_CamperDeanAfter, MSGBOX_AUTOCLOSE
+	end
 
 MahoganyTown_Gym_Text_CamperDeanSeen:
 	.string "Think you're ready to take on Pryce?\n"

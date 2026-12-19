@@ -107,3 +107,95 @@
             },
         },
     },
+#line 48
+    [DIFFICULTY_NORMAL][PARTNER_LANCE] =
+    {
+#line 49
+        .trainerName = _("Lance"),
+#line 50
+        .trainerClass = TRAINER_CLASS_RIVAL,
+#line 51
+        .trainerPic = TRAINER_PIC_CHAMPION_LANCE,
+        .encounterMusic_gender =
+#line 53
+            TRAINER_ENCOUNTER_MUSIC_MALE,
+#line 54
+        .battleType = TRAINER_BATTLE_TYPE_SINGLES,
+#line 56
+        .aiFlags = AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_TRY_TO_FAINT | AI_FLAG_CHECK_VIABILITY | AI_FLAG_OMNISCIENT | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE | AI_FLAG_SMART_MON_CHOICES | AI_FLAG_SMART_TARGETING | AI_FLAG_TAG_PARTNER,
+#line 55
+        .trainerBackPic = TRAINER_BACK_PIC_LANCE,
+        .partySize = 3,
+        .party = (const struct TrainerMon[])
+        {
+            {
+#line 58
+            .species = SPECIES_CYCLIZAR,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 58
+            .heldItem = ITEM_EXPERT_BELT,
+#line 62
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 59
+            .ability = ABILITY_REGENERATOR,
+#line 60
+            .lvl = 65,
+#line 61
+            .nature = NATURE_HASTY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 62
+                MOVE_RAPID_SPIN,
+                MOVE_SPIN_OUT,
+                MOVE_DRACO_METEOR,
+                MOVE_SUPER_FANG,
+            },
+            },
+            {
+#line 67
+            .species = SPECIES_TYRANTRUM,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 67
+            .heldItem = ITEM_FOCUS_SASH,
+#line 71
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 68
+            .ability = ABILITY_STRONG_JAW,
+#line 69
+            .lvl = 67,
+#line 70
+            .nature = NATURE_ADAMANT,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 71
+                MOVE_PSYCHIC_FANGS,
+                MOVE_HEAVY_SLAM,
+                MOVE_ICE_FANG,
+                MOVE_CRUNCH,
+            },
+            },
+            {
+#line 76
+            .species = SPECIES_GOODRA_HISUI,
+            .gender = TRAINER_MON_RANDOM_GENDER,
+#line 76
+            .heldItem = ITEM_SITRUS_BERRY,
+#line 80
+            .iv = TRAINER_PARTY_IVS(31, 31, 31, 31, 31, 31),
+#line 77
+            .ability = ABILITY_SHELL_ARMOR,
+#line 78
+            .lvl = 65,
+#line 79
+            .nature = NATURE_SASSY,
+            .dynamaxLevel = MAX_DYNAMAX_LEVEL,
+            .moves = {
+#line 80
+                MOVE_FLASH_CANNON,
+                MOVE_ICE_BEAM,
+                MOVE_FLAMETHROWER,
+                MOVE_PROTECT,
+            },
+            },
+        },
+    },
