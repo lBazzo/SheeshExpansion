@@ -195,11 +195,11 @@ local speciesNameOffset = emu:read32(rhhHeaderAdr + RHHRomHeader.speciesNameOffs
 function readPointer(addr)
     local ptr = emu:read32(addr)
 
-    if ptr >= 0x08000000 and ptr <= 0x09FFFFFF then 
-        return ptr 
+    if ptr >= 0x08000000 and ptr <= 0x09FFFFFF then
+        return ptr
     end
-    if ptr >= 0x02000000 and ptr <= 0x03007FFF then 
-        return ptr 
+    if ptr >= 0x02000000 and ptr <= 0x03007FFF then
+        return ptr
     end
 
     console:log(string.format("Warning: Invalid pointer read at 0x%08X → 0x%08X", addr, ptr))
@@ -3386,9 +3386,9 @@ function setBoxMon(address, newNature, IVs, moveSlot, moveName, level, species, 
             console:log('Invalid nature')
             return
         end
-        local diff = math.abs((mon.hiddenNature - (natureIx - 1)))
+        local diff = math.abs((mon.nature - (natureIx - 1)))
         local sign
-        if mon.hiddenNature > (natureIx - 1) then
+        if mon.nature > (natureIx - 1) then
             sign = 1
         else
             sign = -1
@@ -3399,7 +3399,12 @@ function setBoxMon(address, newNature, IVs, moveSlot, moveName, level, species, 
         end
         local newPersonality = (mon.personality - (diff * sign)) & 0xFFFFFFFF
         emu:write32(address, newPersonality)
+        emu:write8(address + 15, emu:read8(address + 15) & 0x07)
+        ss1[1] = ss1[1] & 0xFFFF07FF -- backUpHiddenNature
         mon.personality = newPersonality
+        mon.nature = natureIx - 1
+        mon.hiddenNature = 0
+        mon.hiddenNatureModifier = 0
         key = mon.otId ~ mon.personality
         pSel = substructSelector[mon.personality % 24]
     end
@@ -3473,15 +3478,15 @@ function readBoxMon(address)
 	mon.nickname = toString(emu:readRange(address + 8, monNameLength))
 	mon.language = emu:read8(address + 15) & 0x07
 	mon.hiddenNatureModifier = (emu:read8(address + 15) >> 3) & 0x1F
-	mon.hiddenNature = (mon.personality % 25)
+	mon.nature = (mon.personality % 25)
 
 	local flags = emu:read8(address + 16)
 	mon.isBadEgg = flags & 0x01
-	mon.hasSpecies = (flags >> 1) & 0x01 
+	mon.hasSpecies = (flags >> 1) & 0x01
 	mon.isEgg = (flags >> 2) & 0x01
 	mon.blockBoxRS = (flags >> 3) & 0x01
-	mon.daysSinceFormChange = (flags >> 4) & 0x07 
-	mon.unused_13 = (flags >> 7) & 0x01 
+	mon.daysSinceFormChange = (flags >> 4) & 0x07
+	mon.unused_13 = (flags >> 7) & 0x01
 	mon.otName = toString(emu:readRange(address + 17, playerNameLength))
 	mon.markings = emu:read8(address + 27)
 	mon.compressedStatus = (emu:read8(address + 27) >> 4) & 0x0F
@@ -3561,7 +3566,7 @@ function readBoxMon(address)
 	mon.evolutionTracker1 = (flags >> 27) & 0x1F
 	flags = ss1[1]
 	mon.move3 = flags & 0x7FF
-	mon.unused_04 = (flags >> 11) & 0x1F
+	mon.hiddenNature = (flags >> 11) & 0x1F -- backUpHiddenNature
 	mon.move4 = (flags >> 16) & 0x7FF
 	mon.unused_06 = (flags >> 27) & 0x07
 	mon.hyperTrainedHP = (flags >> 30) & 0x01
@@ -3661,7 +3666,7 @@ function getItem(mon)
 end
 
 function getNature(mon)
-	if (mon.hiddenNature == 26) then
+	if (mon.hiddenNature == 0) then
 		return nature[(mon.personality % 25)+1]
 	end
 	return nature[mon.hiddenNature+1]
@@ -3671,7 +3676,7 @@ function getPartyPrint(mon)
 	str = ""
 	str = str .. mons[mon.species]
     if ((item[mon.heldItem]) and (item[mon.heldItem] ~= nil) and (item[mon.heldItem] ~= "")) then
-        str = str .. string.format(" @ %s", item[mon.heldItem]) 
+        str = str .. string.format(" @ %s", item[mon.heldItem])
     end
     str = str .. string.format("\n")
 	str = str .. "Ability: " .. string.format("%s", getAbility(mon)) .. string.format("\n")
@@ -3696,7 +3701,7 @@ function getPCPrint(mon)
 	str = ""
 	str = str .. mons[mon.species]
     if ((item[mon.heldItem]) and (item[mon.heldItem] ~= nil) and (item[mon.heldItem] ~= "")) then
-        str = str .. string.format(" @ %s", item[mon.heldItem]) 
+        str = str .. string.format(" @ %s", item[mon.heldItem])
     end
     str = str .. string.format("\n")
 	str = str .. "Ability: " .. string.format("%s", getAbility(mon)) .. string.format("\n")
@@ -3822,7 +3827,7 @@ function startScript()
 	console:log('To set an ability: \'setAbility(slotNum, abilityNum)\'')
 	console:log('To set a held item: \'setItem(slotNum, \"Item\")\'')
 	console:log('\nFor the commands that update a mon\'s stats, you have to put the mon in and out of the box or level it up for the stat changes to properly take effect')
-    
+
     --End configPokemonEditing
 
     --Start configPreDamage
@@ -3878,7 +3883,7 @@ function startScript()
         helpBuffer:print('To set an ability: \'setAbility(slotNum, abilityNum)\'\n')
         helpBuffer:print('To set a held item: \'setItem(slotNum, \"Item\")\'\n')
         helpBuffer:print('\nFor the commands that update a mon\'s stats, you have to put the mon in and out of the box or level it up for the stat changes to properly take effect\n')
-    
+
     --End configPokemonEditing
 
     --Start configPreDamage
@@ -3890,7 +3895,7 @@ function startScript()
     --Start configPreStatus
 
         helpBuffer:print('To pre-poison: \'prepoison(slotNum)\' [also: presleep/preburn/prefreeze/prepara/pretoxic/prefrostbite]\n')
-    
+
     --End configPreStatus
 
 
@@ -3946,11 +3951,11 @@ end
 -- START OF OBSPOKEMONHUD FUNCTIONS
 -- obspokemonhud by ThomasHineXYZ
 -- Updated for gen9 with static and animated Showdown sprites by grintoul (https://www.twitch.tv/grintoul)
--- Lua functions written by grintoul 
+-- Lua functions written by grintoul
 
 -- The below "overlay" functions are for streamers using "obspokemonhud" to get Pokémon sprites on an OBS overlay
 -- For users manually updating their team.json file, use of "overlayBuffer()" will print the json contents
--- to the "Overlay Export" buffer. For users that have copied the obspokemonhud-master to the folder 
+-- to the "Overlay Export" buffer. For users that have copied the obspokemonhud-master to the folder
 -- that their mGBA.exe is located, "overlayEnable()" will enable automated writing to the
 -- "obspokemonhud-master/team.json" file directly. "overlayDisable()" will switch this back off.
 
@@ -4038,11 +4043,11 @@ function getPartyOverlay()
     variant = ""
     str = str .. "{\n"
 	for i = 1, emu:read8(partyCount) do
-        str = str .. "      \"slot" 
-        str = str .. tostring(i) 
+        str = str .. "      \"slot"
+        str = str .. tostring(i)
         str = str .. "\": {\n"
 		party[i] = readBoxMon(monStart)
-        str = str .. "          \"dexnumber\": " 
+        str = str .. "          \"dexnumber\": "
         if string.find(mons[party[i].species],"-") then
             if not string.find(mons[party[i].species],"Nidoran") then
                 sep = string.find(mons[party[i].species],"-")
@@ -4140,9 +4145,9 @@ function getPartyCompanion()
 	for i = 1, emu:read8(partyCount) do
 		party[i] = readBoxMon(monStart)
         str = str .. "      {\n"
-        str = str .. "          \"dexnumber\": " 
+        str = str .. "          \"dexnumber\": "
 
-        -- EE defines different forms as different species which don't always match the dex number. 
+        -- EE defines different forms as different species which don't always match the dex number.
         -- This if block cleanses forms back to dex number and adds the form on a separate line.
         if string.find(mons[party[i].species],"Nidoran") then
             -- Dex number
@@ -4203,7 +4208,7 @@ function getPartyCompanion()
         end
 
 	    str = str .. string.format("          \"moves\": \"[%s, %s, %s, %s]\",\n", move[party[i].moves[1] + 1], move[party[i].moves[2] + 1], move[party[i].moves[3] + 1], move[party[i].moves[4] + 1])
-        
+
         if (readPartyMon(monStart + partyMonSize).species ~= 0) or companionConfig.processBoxes then
             str = str .. "      },\n"
         else
@@ -4236,9 +4241,9 @@ function getBoxCompanion()
                 pokemon = readBoxMon(address)
 
                 str = str .. "          {\n"
-                str = str .. "            \"dexnumber\": " 
+                str = str .. "            \"dexnumber\": "
 
-                -- EE defines different forms as different species which don't always match the dex number. 
+                -- EE defines different forms as different species which don't always match the dex number.
                 -- This if block cleanses forms back to dex number and adds the form on a separate line.
                 if string.find(mons[pokemon.species],"Nidoran") then
                     -- Dex number
@@ -4299,7 +4304,7 @@ function getBoxCompanion()
                 end
 
                 str = str .. string.format("            \"moves\": \"[%s, %s, %s, %s]\",\n", move[pokemon.moves[1]], move[pokemon.moves[2]], move[pokemon.moves[3]], move[pokemon.moves[4]])
-                
+
                 if i < 29 then
                     str = str .. "          },\n"
                 else
@@ -4479,7 +4484,7 @@ function randomize(slot)
     local newSpecies = randomPokemon(randomNumber)
     local address = partyloc + partyMonSize * (slot - 1)
     setBoxMon(address, nil, nil, nil, nil, nil, newSpecies, nil)
-   
+
 end
 
 function numberGen()
@@ -4496,4 +4501,3 @@ function randomPokemon(index)
 end
 
 --End configRandomize
-

@@ -5643,6 +5643,7 @@ void Task_Mint(u8 taskId)
         break;
     case 5:
         SetMonData(&gPlayerParty[tMonId], MON_DATA_HIDDEN_NATURE, &tNewNature);
+        SetMonData(&gPlayerParty[tMonId], MON_DATA_HIDDEN_NATURE_2, &tNewNature);
         CalculateMonStats(&gPlayerParty[tMonId]);
         RemoveBagItem(gSpecialVar_ItemId, 1);
         gTasks[taskId].func = Task_ClosePartyMenu;

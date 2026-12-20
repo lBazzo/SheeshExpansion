@@ -2717,6 +2717,12 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
                 }.combinedValue;
             }
             break;
+        case MON_DATA_HIDDEN_NATURE_2:
+        {
+            struct PokemonSubstruct1 *substruct1 = GetSubstruct1(boxMon);
+            retVal = substruct1->backUpHiddenNature;
+            break;
+        }
         default:
             break;
         }
@@ -3141,6 +3147,14 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
             SET32(evoTracker.combinedValue);
             substruct1->evolutionTracker1 = evoTracker.tracker1;
             substruct1->evolutionTracker2 = evoTracker.tracker2;
+            break;
+        }
+        case MON_DATA_HIDDEN_NATURE_2:
+        {
+            u32 nature;
+            SET8(nature);
+            struct PokemonSubstruct1 *substruct1 = GetSubstruct1(boxMon);
+            substruct1->backUpHiddenNature = nature;
             break;
         }
         default:

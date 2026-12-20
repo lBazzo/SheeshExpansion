@@ -38,6 +38,7 @@ enum MonData {
     MON_DATA_HP_LOST,
     MON_DATA_DAYS_SINCE_FORM_CHANGE,
     MON_DATA_ENCRYPT_SEPARATOR,
+    MON_DATA_HIDDEN_NATURE_2,
     MON_DATA_NICKNAME,
     MON_DATA_NICKNAME10,
     MON_DATA_SPECIES,
@@ -151,7 +152,7 @@ struct PokemonSubstruct1
     u16 move2:11; // 2047 moves.
     u16 evolutionTracker2:5;
     u16 move3:11; // 2047 moves.
-    u16 unused_04:5;
+    u16 backUpHiddenNature:5; 
     u16 move4:11; // 2047 moves.
     u16 unused_06:3;
     u16 hyperTrainedHP:1;
