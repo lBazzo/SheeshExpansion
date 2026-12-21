@@ -327,7 +327,7 @@ AI_SINGLE_BATTLE_TEST("AI chooses the safest option to faint the target, taking 
 
 AI_SINGLE_BATTLE_TEST("AI won't use Solar Beam if there is no Sun up or the user is not holding Power Herb")
 {
-    KNOWN_FAILING; // Bazzo note: changed solar beam ai
+    //KNOWN_FAILING; // Bazzo note: changed solar beam ai
     u16 abilityAtk = ABILITY_NONE;
     u16 holdItemAtk = ITEM_NONE;
 
@@ -1043,7 +1043,7 @@ AI_SINGLE_BATTLE_TEST("AI has a chance to prioritize last chance priority damage
         OPPONENT(SPECIES_FLOATZEL) { Level(90); Speed(1); HP(1); Moves(MOVE_AQUA_JET, MOVE_WAVE_CRASH); }
     } WHEN {
         TURN { MOVE(player, MOVE_CELEBRATE); 
-            SCORE_EQ_VAL(opponent, MOVE_AQUA_JET, 112); 
+            SCORE_EQ_VAL(opponent, MOVE_AQUA_JET, 110); 
             SCORE_EQ_VAL(opponent, MOVE_WAVE_CRASH, 112);
         }
     }

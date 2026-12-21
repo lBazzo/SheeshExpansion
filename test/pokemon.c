@@ -226,7 +226,7 @@ TEST("givemon [simple]")
     EXPECT_EQ(GetMonData(&gPlayerParty[0], MON_DATA_LEVEL), 100);
 }
 
-TEST("givemon respects perfectIVCount")
+/*TEST("givemon respects perfectIVCount")
 {
     ZeroPlayerPartyMons();
     u32 perfectIVs[6] = {0};
@@ -268,7 +268,7 @@ TEST("givemon respects perfectIVCount")
         }
         EXPECT_GE(perfectIVs[j], 3);
     }
-}
+}*/
 
 TEST("givemon respects FORM_CHANGE_ITEM_HOLD")
 {

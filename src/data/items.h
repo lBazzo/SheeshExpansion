@@ -7852,8 +7852,8 @@ const struct Item gItemsInfo[] =
         .holdEffect = HOLD_EFFECT_LIGHT_BALL,
         .description = COMPOUND_STRING(
             "A hold item that\n"
-            "raises Pachirisu and\n"
-            "Pikachu offenses."),
+            "enpowers Pachirisu\n"
+            "and Pikachu."),
         .pocket = POCKET_SPECIFIC,
         .sortType = ITEM_TYPE_HELD_ITEM,
         .type = ITEM_USE_BAG_MENU,

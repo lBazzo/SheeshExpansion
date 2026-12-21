@@ -638,7 +638,7 @@ Name: Daniel
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Suspicious 1
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -680,7 +680,7 @@ Name: Russell
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Suspicious 1
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -948,16 +948,7 @@ Pic: Rocket Grunt M
 Gender: Male
 Music: Rocket
 Double Battle: Yes
-AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
-
-Chansey @ Chople Berry  
-Ability: Natural Cure  
-Level: 25  
-Modest Nature  
-- Helping Hand  
-- Heal Pulse  
-- Seismic Toss  
-- Hyper Voice  
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING  
 
 Minior @ Liechi Berry  
 Ability: Shields Down  
@@ -967,6 +958,15 @@ Hasty Nature
 - Acrobatics  
 - Earth Power  
 - Charge Beam  
+
+Chansey @ Chople Berry  
+Ability: Natural Cure  
+Level: 25  
+Modest Nature  
+- Helping Hand  
+- Heal Pulse  
+- Seismic Toss  
+- Hyper Voice
 
 Cacturne @ Tanga Berry  
 Ability: Iron Barbs  
@@ -984,7 +984,7 @@ Modest Nature
 - Tailwind  
 - Signal Beam  
 - Thunder Wave  
-- Helping Hand  
+- Encore  
 
 === TRAINER_PROTON_1 ===
 Name: Proton /* 1 Slowpoke Well*/
@@ -1225,12 +1225,13 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Mugshot: LightBlue
 
-Floatzel @ Rindo Berry 
-Ability: Technician  
+Floatzel @ Life Orb 
+Ability: Own Tempo  
 Level: 32    
 Jolly Nature  
 - Fake Out  
 - Flip Turn  
+- Last Resort
 
 Golisopod @ Assault Vest  
 Ability: Emergency Exit  
@@ -2210,7 +2211,7 @@ Timid Nature
 - Nature's Madness  
 - Light of Ruin  
 - Follow Me  
-- Helping Hand  
+- Encore  
 
 Chandelure @ Expert Belt  
 Ability: Levitate  
@@ -3655,6 +3656,69 @@ Relaxed Nature
 - Double Hit  
 - Bulldoze    
 
+=== TRAINER_TULLY ===
+Name: Tully
+Class: Cooltrainer
+Pic: Cooltrainer M2
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
+
+Ninetales-Alola @ Focus Sash  
+Ability: Pixilate  
+Level: 53   
+Jolly Nature  
+- Tail Slap  
+- Icicle Spear  
+- Pain Split  
+- Hypnosis  
+
+Magmar @ Eviolite  
+Ability: Iron Fist  
+Level: 52    
+Jolly Nature  
+- Fire Punch  
+- Thunder Punch  
+- Power-Up Punch  
+- Drain Punch  
+
+Mudsdale @ Assault Vest  
+Ability: Stamina  
+Level: 51    
+Impish Nature  
+- Body Press  
+- High Horsepower  
+- Counter  
+- Smack Down  
+
+Yanmega @ Throat Spray  
+Ability: Speed Boost  
+Level: 53   
+Modest Nature  
+- Bug Buzz  
+- Psychic Noise  
+- Super Fang  
+- Hyper Beam  
+
+Houndstone @ Leftovers  
+Ability: Fluffy  
+Level: 53  
+Jolly Nature  
+- Spirit Shackle  
+- Captivate  
+- Rock Tomb  
+- Pain Split  
+
+Hydreigon @ Weakness Policy  
+Ability: Levitate  
+Level: 53   
+Hasty Nature  
+- Power Trip  
+- Mystical Fire  
+- Breaking Swipe  
+- Roost    
+
 === TRAINER_RALPH ===
 Name: Ralph
 Class: Gentleman
@@ -3704,7 +3768,7 @@ Modest Nature
 Omastar @ Zoom Lens  
 Ability: Weak Armor  
 Level: 54  
-Timid Nature  
+Modest Nature  
 - Spikes  
 - Hydro Pump  
 - Ancient Power  
@@ -3914,7 +3978,7 @@ Level: 55
 Jolly Nature  
 - Earthquake  
 - First Impression  
-- Helping Hand  
+- Astonish  
 - Ice Punch  
 
 Probopass @ Focus Sash  
@@ -4114,7 +4178,7 @@ Music: Hg Girl 2
 Battle Type: Doubles /*2*/
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
-Luvdisc @ Covert Cloak  
+Luvdisc @ Shell Bell  
 Ability: Soul-Heart  
 Level: 80  
 Timid Nature   
@@ -4142,8 +4206,8 @@ Battle Type: Doubles /*2*/
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
 Accelgor @ Choice Scarf  
-Ability: Unburden  
-Level: 55  
+Ability: Dazzling  
+Level: 53  
 Timid Nature   
 - Final Gambit  
 
@@ -4205,7 +4269,7 @@ Decidueye @ Choice Scarf
 Ability: Overgrow  
 Level: 55  
 Naive Nature  
-- Leaf Storm  
+- Energy Ball  
 - Spirit Shackle  
 - Brave Bird  
 - Skitter Smack  
@@ -4606,10 +4670,10 @@ Jolly Nature
 
 === TRAINER_RENJI ===
 Name: Renji
-Class: Cooltrainer
-Pic: Cooltrainer M2
+Class: Hiker
+Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TERA
 
@@ -5638,9 +5702,9 @@ Jolly Nature
 Kangaskhan @ Punching Glove  
 Ability: Scrappy  
 Level: 57  
-Jolly Nature  
+Adamant Nature  
 - Dizzy Punch  
-- Comet Punch  
+- Mach Punch  
 - Power-Up Punch  
 - Drain Punch    
 
@@ -5923,21 +5987,21 @@ Jolly Nature
 
 === TRAINER_BENJAMIN ===
 Name: Benjamin
-Class: Bird Keeper
-Pic: Bird Keeper2
+Class: Hiker
+Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
-Cradily @ Ability Shield  
+Tyranitar @ Hard Stone  
 Ability: Solid Rock  
-Level: 63  
-Impish Nature  
+Level: 62   
+Adamant Nature  
 - Stealth Rock  
-- Power Whip  
-- Stone Edge  
-- Tickle  
+- Rock Slide  
+- Crunch  
+- Accelerock  
 
 Mr. Mime @ Babiri Berry  
 Ability: Filter  
@@ -5982,7 +6046,7 @@ Jolly Nature
 - Dragon Dance  
 - Waterfall  
 - Icicle Spear  
-- Earthquake     
+- Body Slam     
 
 === TRAINER_HUGH ===
 Name: Hugh
@@ -6046,60 +6110,6 @@ Naive Nature
 - Gear Grind  
 - Overheat  
 - Wild Charge  
-
-=== TRAINER_TULLY ===
-Name: Tully
-Class: Fisherman
-Pic: Fisherman2
-Gender: Male
-Music: Hg Boy 2
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
-
-Octillery @ Scope Lens  
-Ability: Sniper  
-Level: 64    
-Quiet Nature  
-- Water Shuriken  
-- Bullet Seed  
-- Rock Blast  
-- Twin Beam  
-
-Masquerain @ Wise Glasses  
-Ability: Unnerve  
-Level: 63  
-Timid Nature   
-- Quiver Dance  
-- Hurricane  
-- Blizzard  
-- Bug Buzz  
-
-Flygon @ Expert Belt  
-Ability: Levitate  
-Level: 61   
-Hasty Nature  
-- Thousand Arrows  
-- Aeroblast  
-- Fire Blast  
-- Dragon Pulse  
-
-Scrafty @ Roseli Berry  
-Ability: Intimidate  
-Level: 61    
-Jolly Nature  
-- Dragon Dance  
-- High Jump Kick  
-- Stone Edge  
-- Knock Off  
-
-Klinklang @ Occa Berry  
-Ability: Clear Body  
-Level: 62    
-Adamant Nature  
-- Shift Gear  
-- Gear Grind  
-- Wild Charge  
-- Facade  
 
 === TRAINER_SHANE ===
 Name: Shane
@@ -6191,12 +6201,12 @@ Jolly Nature
 - Power Whip  
 - Coil  
 
-Persian @ Life Orb  
+Persian @ Dark Gem  
 Ability: Technician  
 Level: 62    
 Jolly Nature  
 - Screech  
-- Bite  
+- Thief  
 - Fury Swipes  
 - Hypnosis 
 
@@ -6317,12 +6327,12 @@ Timid Nature
 - Earth Power  
 - Ancient Power  
 
-=== TRAINER_TIFFANY ===
+=== TRAINER_MUSTANG ===
 Name: Tiffany
-Class: Picnicker
-Pic: Picnicker2
+Class: Firebreather
+Pic: Firebreather
 Gender: Male
-Music: Hg Girl 1
+Music: Hg Suspicious 2
 Battle Type: Doubles /*2*/
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
@@ -6517,8 +6527,8 @@ Impish Nature
 
 === TRAINER_LOIS ===
 Name: Lois
-Class: Cooltrainer
-Pic: Cooltrainer F2
+Class: Lass
+Pic: Lass2
 Gender: Male
 Music: Hg Girl 2
 Double Battle: No
@@ -6533,9 +6543,9 @@ Timid Nature
 - Meteor Beam  
 - Electro Shot  
 
-Gliscor @ Yache Berry  
+Gliscor @ Sharp Beak  
 Ability: Hyper Cutter  
-Level: 64    
+Level: 62    
 Jolly Nature  
 - Swords Dance  
 - Dual Wingbeat  
@@ -6544,7 +6554,7 @@ Jolly Nature
 
 Arbok @ Focus Sash  
 Ability: Unnerve  
-Level: 65  
+Level: 64  
 Jolly Nature  
 - Dragon Dance  
 - Poison Tail  
@@ -6556,13 +6566,13 @@ Name: Raymond
 Class: Policeman
 Pic: Policeman
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
 Leavanny @ Faulty Shield  
 Ability: Swarm  
-Level: 65   
+Level: 63   
 Jolly Nature  
 - Sticky Web  
 - Seed Bomb  
@@ -6571,7 +6581,7 @@ Jolly Nature
 
 Golem @ Blunder Policy  
 Ability: Sturdy  
-Level: 65   
+Level: 63   
 Jolly Nature  
 - Stone Edge  
 - Stomping Tantrum  
@@ -6580,7 +6590,7 @@ Jolly Nature
 
 Orthworm @ Sitrus Berry  
 Ability: Earth Eater  
-Level: 64  
+Level: 62  
 Jolly Nature  
 - Shed Tail  
 - Body Press  
@@ -6589,7 +6599,7 @@ Jolly Nature
 
 Throh @ Flame Orb  
 Ability: Guts  
-Level: 65  
+Level: 63  
 Adamant Nature  
 - Circle Throw  
 - Throat Chop  
@@ -6598,7 +6608,7 @@ Adamant Nature
 
 Pyroar @ Wise Glasses  
 Ability: Unnerve  
-Level: 65   
+Level: 63   
 Modest Nature   
 - Torch Song  
 - Tri Attack  
@@ -6607,7 +6617,7 @@ Modest Nature
 
 Vespiquen @ Rock Gem  
 Ability: Unnerve  
-Level: 64  
+Level: 63  
 Timid Nature   
 - Signal Beam  
 - Power Gem  
@@ -6648,16 +6658,7 @@ Relaxed Nature
 - Growth  
 - Power Trip  
 - Moonblast  
-- Moonlight  
-
-Charmeleon @ Choice Scarf  
-Ability: Solar Power  
-Level: 65  
-Timid Nature  
-- Fiery Dance  
-- Solar Beam  
-- Ancient Power  
-- Flamethrower  
+- Moonlight   
 
 Seismitoad @ Expert Belt  
 Ability: Water Absorb  
@@ -6666,7 +6667,16 @@ Timid Nature
 - Earth Power  
 - Weather Ball  
 - Ice Beam  
-- Sludge Bomb  
+- Sludge Bomb 
+
+Charmeleon @ Choice Scarf  
+Ability: Solar Power  
+Level: 65  
+Timid Nature  
+- Fiery Dance  
+- Solar Beam  
+- Ancient Power  
+- Flamethrower 
 
 Solrock @ Blunder Policy  
 Ability: Levitate  
@@ -6704,7 +6714,7 @@ Careful Nature
 - Throat Chop  
 - Helping Hand  
 
-Ninetales @ Fire Gem  
+Ninetales @ Passho Berry  
 Ability: Flash Fire  
 Level: 64  
 Timid Nature  
@@ -6713,24 +6723,6 @@ Timid Nature
 - Energy Ball  
 - Hypnosis  
 
-Baxcalibur @ Maranga Berry  
-Ability: Thermal Exchange  
-Level: 63   
-Jolly Nature  
-- Ice Fang  
-- Facade  
-- Iron Head  
-- Crunch 
-
-Chandelure @ Wise Glasses  
-Ability: Shadow Tag  
-Level: 65  
-Timid Nature  
-- Hex  
-- Searing Shot  
-- Night Shade  
-- Protect  
-
 Rampardos @ Assault Vest  
 Ability: Quick Feet  
 Level: 65   
@@ -6738,7 +6730,16 @@ Jolly Nature
 - Rock Slide  
 - Facade  
 - Stomping Tantrum  
-- Zen Headbutt   
+- Trailblaze 
+
+Chandelure @ Air Balloon  
+Ability: Shadow Tag  
+Level: 65  
+Timid Nature  
+- Hex  
+- Searing Shot  
+- Night Shade  
+- Protect     
 
 === TRAINER_AARON ===
 Name: Aaron
@@ -6823,7 +6824,7 @@ Jolly Nature
 
 Morpeko @ Life Orb  
 Ability: Hunger Switch  
-Level: 65  
+Level: 64  
 Jolly Nature  
 - Aura Wheel  
 - Seed Bomb  
@@ -6841,7 +6842,7 @@ Adamant Nature
 
 Magmortar @ Grassy Seed  
 Ability: Mega Launcher  
-Level: 64  
+Level: 63  
 Calm Nature  
 - Fire Blast  
 - Terrain Pulse  
@@ -6868,7 +6869,7 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 
 Weezing-Galar @ Assault Vest  
 Ability: Misty Surge  
-Level: 63  
+Level: 65  
 Calm Nature   
 - Strange Steam  
 - Acid Spray  
@@ -6878,7 +6879,7 @@ Calm Nature
 Emboar @ Misty Seed  
 Ability: Blaze  
 Level: 65   
-Impish Nature  
+Jolly Nature  
 - Raging Fury  
 - Stone Edge  
 - Low Kick  
@@ -6932,7 +6933,7 @@ IVs: 0 Spe
 
 Spiritomb @ Psychic Seed  
 Ability: Dark Aura  
-Level: 65   
+Level: 64   
 Relaxed Nature  
 IVs: 0 Spe  
 - Dark Pulse  
@@ -6952,7 +6953,7 @@ IVs: 0 Spe
 
 Porygon2 @ Eviolite  
 Ability: Download  
-Level: 64  
+Level: 62  
 Quiet Nature  
 IVs: 0 Spe  
 - Charge Beam  
@@ -7320,7 +7321,7 @@ Starting Status: Spikes Player L1
 
 Chatot @ Choice Scarf  
 Ability: Adaptability  
-Level: 62   
+Level: 60   
 Timid Nature  
 - Hyper Voice  
 - Chatter  
@@ -7338,14 +7339,14 @@ Quiet Nature
 
 Omastar @ Bright Powder  
 Ability: Weak Armor  
-Level: 63  
+Level: 61  
 Adamant Nature  
 - Rock Slide  
 - Waterfall  
 - Knock Off  
 - Amnesia  
 
-Victreebel @ Dark Gem  
+Victreebel @ Scope Lens  
 Ability: Arena Trap  
 Level: 62   
 Rash Nature  
@@ -7356,7 +7357,7 @@ Rash Nature
 
 Linoone @ Iapapa Berry  
 Ability: Gluttony  
-Level: 63  
+Level: 61  
 Adamant Nature  
 - Belly Drum  
 - Stomping Tantrum  
@@ -7384,7 +7385,7 @@ Adamant Nature
 
 Unfezant @ Scope Lens  
 Ability: Super Luck  
-Level: 63    
+Level: 62    
 Adamant Nature  
 - Slash  
 - Aqua Cutter  
@@ -7474,7 +7475,7 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Manectric @ Life Orb  
+Manectric @ Wide Lens  
 Ability: Fiery Demeanour  
 Level: 64   
 Timid Nature   
@@ -7802,11 +7803,11 @@ AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FL
 Starting Status: Spikes Player L1
 
 Golem-Alola @ Bright Powder  
-Ability: Magnet Pull  
+Ability: Galvanize  
 Level: 61   
 Jolly Nature  
 - Stone Edge  
-- Supercell Slam  
+- Body Slam  
 - Stealth Rock  
 - Explosion  
 
@@ -7823,7 +7824,7 @@ Crobat @ Choice Specs
 Ability: Inner Focus  
 Level: 63  
 Timid Nature  
-- Giga Drain  
+- Uproar  
 - Heat Wave  
 - Dazzling Gleam  
 - Air Slash    
@@ -7847,14 +7848,15 @@ Adamant Nature
 - Destiny Bond  
 - Roar  
 
-Gourgeist @ Quick Claw  
-Ability: Insomnia  
+Dhelmise @ Quick Claw  
+Ability: Steelworker  
 Level: 62    
-Adamant Nature  
-- Phantom Force  
-- Seed Bomb  
+Brave Nature  
+IVs: 0 Spe  
 - Trick-or-Treat  
-- Hypnosis    
+- Phantom Force  
+- Gyro Ball  
+- Rock Slide   
 
 === TRAINER_GRUNT_14 ===
 Name: Grunt /* Rocket Hideout #16*/
@@ -7866,13 +7868,13 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Starting Status: Spikes Player L1
 
-Cursola @ Lum Berry  
+Cursola @ Bright Powder  
 Ability: Perish Body  
 Level: 61  
 Modest Nature   
 - Shadow Ball  
 - Blizzard  
-- Mirror Coat  
+- Strength Sap  
 - Destiny Bond  
 
 Wobbuffet @ Iapapa Berry  
@@ -7886,11 +7888,11 @@ Bold Nature
 
 Kricketune @ Quick Claw  
 Ability: Punk Rock  
-Level: 65    
+Level: 65  
 Modest Nature  
 - Perish Song  
 - Bug Buzz  
-- Boomburst  
+- Snarl  
 - Torch Song  
 
 Absol @ Faulty Shield  
@@ -7905,20 +7907,20 @@ Jolly Nature
 Politoed @ Focus Sash  
 Ability: Liquid Voice  
 Level: 62  
-Timid Nature   
+Naive Nature  
 - Perish Song  
 - Boomburst  
 - Ice Beam  
-- Protect  
+- Flip Turn  
 
-Banette @ Quick Claw  
+Banette @ Focus Band  
 Ability: Shadow Tag  
 Level: 61   
-Adamant Nature  
-- Astonish  
-- Substitute  
-- Phantom Force  
-- Gunk Shot   
+Jolly Nature  
+- Protect  
+- Lovely Kiss  
+- Poltergeist  
+- Pounce     
 
 === TRAINER_GRUNT_15 ===
 Name: Grunt /* Rocket Hideout #17*/
@@ -8395,8 +8397,8 @@ Quiet Nature
 IVs: 0 Spe  
 - Trick Room  
 - Roost  
-- Fickle Beam  
-- Fire Blast  
+- Dragon Breath 
+- Flamethrower  
 
 Enamorus-Therian @ Room Service  
 Ability: White Smoke  
@@ -8572,7 +8574,7 @@ Hoopa-Unbound @ Tanga Berry
 Ability: Telepathy  
 Level: 70   
 Naive Nature  
-- Helping Hand  
+- Taunt  
 - Hyperspace Fury  
 - Hyperspace Hole  
 - Skitter Smack  
@@ -8586,7 +8588,7 @@ Jolly Nature
 - Drain Punch  
 - Wicked Blow 
 
-Sinistcha @ Sitrus Berry  
+Sinistcha @ Quick Claw  
 Ability: Hospitality  
 Level: 70  
 Calm Nature  
@@ -8603,7 +8605,7 @@ Timid Nature
 IVs: 31 HP / 30 Atk / 31 Def / 30 SpA / 31 SpD / 31 Spe 
 - Eruption  
 - Ancient Power  
-- Burning Bulwark 
+- Calm Mind 
 - Hidden Power Grass
 
 === TRAINER_DARACH ===
@@ -8643,11 +8645,11 @@ Jolly Nature
 - Psycho Cut  
 - Victory Dance    
 
-Entei @ Sitrus Berry  
+Entei @ Iapapa Berry  
 Ability: Inner Focus  
 Level: 70  
 Tera Type: Normal  
-Jolly Nature  
+Adamant Nature  
 - Sacred Fire  
 - Extreme Speed  
 - Stone Edge  
@@ -8673,11 +8675,11 @@ Modest Nature
 - Mirror Coat  
 
 Togekiss @ Enigma Berry  
-Ability: Serene Grace  
+Ability: Sheer Force  
 Level: 70  
 Bold Nature   
 - Roost  
-- Fire Blast  
+- Shadow Ball 
 - Moonblast  
 - Thunder Wave  
 
@@ -8686,7 +8688,7 @@ Ability: Tablets of Ruin
 Level: 70  
 Impish Nature  
 - Knock Off  
-- Trailblaze  
+- Leech Seed  
 - Body Press  
 - Ruination  
 
@@ -8694,9 +8696,9 @@ Hoopa @ Ghost Gem
 Ability: Magician  
 Level: 70  
 Tera Type: Fairy  
-Adamant Nature  
-- Shadow Punch  
-- Circle Throw  
+Naughty Nature  
+- Shadow Ball  
+- Aura Sphere  
 - Tera Blast  
 - Shadow Sneak   
 
@@ -8825,7 +8827,7 @@ Level: 68
 Jolly Nature  
 - Spin Out  
 - Icicle Crash  
-- High Horsepower  
+- Body Press  
 - Rock Slide  
 
 Iron Thorns @ Blunder Policy  
@@ -8858,7 +8860,7 @@ Hasty Nature
 
 Rhydon @ Eviolite  
 Ability: Reckless  
-Level: 69   
+Level: 67   
 Adamant Nature  
 - Head Smash  
 - Earthquake  
@@ -8888,9 +8890,9 @@ Ability: Forecast
 Level: 69   
 Modest Nature   
 - Blizzard  
-- Fire Blast  
-- Hydro Pump  
-- Thunder
+- Flamethrower  
+- Surf   
+- Thunderbolt
 
 === TRAINER_DOUGLAS ===
 Name: Douglas
@@ -9405,7 +9407,7 @@ Name: Devin
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 Starting Status: tailwind Opponent
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
@@ -9633,7 +9635,7 @@ Name: Tim
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -9924,7 +9926,7 @@ Name: Fidel
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 1
+Music: Hg Suspicious 2
 Battle Type: Doubles /*2*/
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
@@ -10023,7 +10025,7 @@ Typhlosion @ Charcoal
 Ability: Blaze  
 Level: 70   
 Naive Nature  
-- Helping Hand  
+- Will-O-Wisp  
 - Fire Pledge  
 - Extrasensory  
 - Wild Charge  
@@ -10315,7 +10317,7 @@ Name: Kenny
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -10786,7 +10788,7 @@ Name: Timothy
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 Starting Status: tailwind Opponent
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
@@ -11165,7 +11167,7 @@ Name: Noland
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -11229,7 +11231,7 @@ Name: Jim
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -11657,7 +11659,7 @@ Name: Corey
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -12806,7 +12808,7 @@ Name: Erik
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 
@@ -12869,7 +12871,7 @@ Name: Michael
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Battle Type: Doubles /*2*/
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES / AI_FLAG_SMART_TARGETING
 
@@ -13068,7 +13070,7 @@ Name: Parry
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 Starting Status: Misty Terrain
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
@@ -13180,7 +13182,7 @@ Jolly Nature
 - Pyro Ball  
 - High Jump Kick  
 - Acrobatics  
-- Helping Hand  
+- Captivate  
 
 Meowscarada @ Covert Cloak  
 Ability: Protean  
@@ -17937,7 +17939,7 @@ Name: Vincent
 Class: Hiker
 Pic: Hiker2
 Gender: Male
-Music: Hg Boy 2
+Music: Hg Suspicious 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 

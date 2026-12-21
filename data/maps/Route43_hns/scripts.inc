@@ -27,7 +27,7 @@ Route43_EventScript_Marvin::
 	end
 
 Route43_EventScript_Tiffany::
-	trainerbattle_single TRAINER_TIFFANY Route43_Text_PicnickerTiffanySeen, Route43_Text_PicnickerTiffanyBeaten
+	trainerbattle_single TRAINER_MUSTANG Route43_Text_PicnickerTiffanySeen, Route43_Text_PicnickerTiffanyBeaten
 	msgbox Route43_Text_PicnickerTiffanyWantsPicnic, MSGBOX_AUTOCLOSE
 	end
 
@@ -110,13 +110,13 @@ Route43_Text_CamperSpencerAfter:
 
 Route43_Text_PicnickerTiffanySeen:
     .string "Are you going to Lake of Rage too?\p"
-    .string "Let's play for a little while!$"
+    .string "Let's have a wicked hot battle!$"
 
 Route43_Text_PicnickerTiffanyBeaten:
-    .string "I played too much!$"
+    .string "Ah! That burns!$"
 
 Route43_Text_PicnickerTiffanyWantsPicnic:
-    .string "I'm having a picnic with Pokémon.\p"
+    .string "I'm having a cookout with Pokémon.\p"
     .string "Won't you join us?$"
 
 Route43_Sign1:

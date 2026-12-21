@@ -3332,6 +3332,7 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
 
         switch (partnerEffect)
         {
+        //Bazzo note: taken out as helping hand is now only on slot 2 in fights (it was beefing mat block and other good status moves into not activating)
         //case EFFECT_HELPING_HAND:
             //if (IsBattleMoveStatus(move))
             //    ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
@@ -3421,7 +3422,7 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
                     && AI_IsSlower(battlerAtk, RIGHT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY))
                     { 
                         if (RandomPercentage(RNG_AI_CUSTOM_AI_FIFTY_PERCENT, CUSTOM_AI_FIFTY_PERCENT))
-                            ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL + 2); // Bazzo note: this should make it score the same as last chance ai
+                            ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL); // Bazzo note: this should make it score the same as last chance ai
                     }
                     else if (ownHitsToKOFoe1 > partnerHitsToKOFoe1 && partnerHitsToKOFoe1 > 1
                     && ownHitsToKOFoe2 > partnerHitsToKOFoe2 && partnerHitsToKOFoe2 > 1)
@@ -3434,7 +3435,7 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
                     // Might be about to die
                     if (CanTargetFaintAi(LEFT_FOE(battlerAtk), battlerAtk)
                     && AI_IsSlower(battlerAtk, LEFT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY))
-                        ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL + 2);
+                        ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL);
 
                     else if (ownHitsToKOFoe1 > partnerHitsToKOFoe1 && partnerHitsToKOFoe1 > 1)
                         ADJUST_SCORE(BEST_DAMAGE_MOVE + 1);
@@ -3446,7 +3447,7 @@ static s32 AI_DoubleBattle(u32 battlerAtk, u32 battlerDef, u32 move, s32 score)
                     // Might be about to die
                     if (CanTargetFaintAi(RIGHT_FOE(battlerAtk), battlerAtk)
                     && AI_IsSlower(battlerAtk, RIGHT_FOE(battlerAtk), move, predictedMove, DONT_CONSIDER_PRIORITY))
-                        ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL + 2);
+                        ADJUST_SCORE(BEST_DAMAGE_MOVE + SLOW_KILL);
 
                     else if (ownHitsToKOFoe2 > partnerHitsToKOFoe2 && partnerHitsToKOFoe2 > 1)
                         ADJUST_SCORE(BEST_DAMAGE_MOVE + 1);
@@ -6674,7 +6675,8 @@ static s32 AI_CalcMoveEffectScore(u32 battlerAtk, u32 battlerDef, u32 move, stru
         //ADJUST_SCORE(IncreaseStatUpScore(battlerAtk, battlerDef, STAT_CHANGE_DEF, move));
         break;
     case EFFECT_SHELL_SMASH:
-        if (CanTargetFaintAi(battlerDef, battlerAtk))
+        if (CanTargetFaintAi(battlerDef, battlerAtk)
+        && (!(gBattleMons[battlerAtk].volatiles.substitute)))
             ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
         else if (AnyStatIsRaised(battlerAtk))
             ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS);
@@ -7946,9 +7948,9 @@ static s32 AI_CheckViability(u32 battlerAtk, u32 battlerDef, u32 move, s32 score
 
     if (GetMovePower(move) != 0)
     {
-        //if (GetNoOfHitsToKOBattler(battlerAtk, battlerDef, gAiThinkingStruct->movesetIndex, AI_ATTACKING) == 0)
-        //    ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS); // No point in checking the move further so return early
-        //else
+        if (GetNoOfHitsToKOBattler(battlerAtk, battlerDef, gAiThinkingStruct->movesetIndex, AI_ATTACKING) == 0)
+            ADJUST_AND_RETURN_SCORE(NO_DAMAGE_OR_FAILS); // No point in checking the move further so return early
+        else
         {
             enum BattleMoveEffects effect = GetMoveEffect(move);
             if (gAiThinkingStruct->aiFlags[battlerAtk] & (AI_FLAG_RISKY | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE) 

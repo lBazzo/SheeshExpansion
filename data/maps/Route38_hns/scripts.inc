@@ -13,6 +13,7 @@ Route38_OnResume:
 
 Route38_EventScript_GauntletCheck::
 	goto_if_set (TRAINER_FLAGS_START + TRAINER_OLIVIA), Route38_EventScript_SkipGauntletCheck
+	goto_if_set (TRAINER_FLAGS_START + TRAINER_TULLY), Route38_EventScript_SkipGauntletCheck
 	goto_if_set (TRAINER_FLAGS_START + TRAINER_VALERIE), Route38_EventScript_GauntletStarted
 	callnative SetTimeBasedEncounters
 	end
@@ -188,3 +189,22 @@ Route38_Text_OfficerDirkAfter:
 	.string "You know, nighttime is fun in its\n"
 	.string "own ways.\p"
 	.string "But don't overdo it, OK?$"
+
+Route38_EventScript_Tully::
+	trainerbattle_single TRAINER_TULLY Route38_Text_FisherTullySeen, Route38_Text_FisherTullyBeaten
+	msgbox Route38_Text_FisherTullyAfter, MSGBOX_AUTOCLOSE
+	end
+
+Route38_Text_FisherTullySeen:
+	.string "Let me demonstrate the power\n"
+	.string "of the Pokémon I caught!$"
+
+Route38_Text_FisherTullyBeaten:
+	.string "What? That's not right.\n"
+	.string "I can't believe this!$"
+
+Route38_Text_FisherTullyAfter:
+	.string "I want to become the trainer\n"
+	.string "champ using the Pokémon I\l"
+	.string "caught myself.\p"
+	.string "I don't need any hand me downs!$"

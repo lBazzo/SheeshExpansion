@@ -144,7 +144,7 @@ AI_DOUBLE_BATTLE_TEST("Helping Hand gets +7 when AI's partner outdamages them on
         if (hp == 1)
             {
                 TURN {  
-                    SCORE_EQ_VAL(opponentLeft, MOVE_HELPING_HAND, 112, target:opponentRight);
+                    SCORE_EQ_VAL(opponentLeft, MOVE_HELPING_HAND, 110, target:opponentRight);
                 }
             }
             
