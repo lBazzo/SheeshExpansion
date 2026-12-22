@@ -1800,6 +1800,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -2031,6 +2032,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -2921,6 +2923,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -3056,6 +3059,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -3886,6 +3890,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -3937,6 +3942,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -3988,6 +3994,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -4769,6 +4776,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -4875,6 +4883,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -4932,16 +4941,112 @@
   "SEEL": {
     "LevelMoves": [],
     "PreEvoMoves": [],
-    "TMMoves": [],
+    "TMMoves": [
+      "MOVE_BODY_PRESS",
+      "MOVE_DAZZLING_GLEAM",
+      "MOVE_DRAINING_KISS",
+      "MOVE_FACADE",
+      "MOVE_AVALANCHE",
+      "MOVE_HYPER_BEAM",
+      "MOVE_HYPER_VOICE",
+      "MOVE_ICE_BEAM",
+      "MOVE_IRON_TAIL",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_PROTECT",
+      "MOVE_REFLECT",
+      "MOVE_REST",
+      "MOVE_RETURN",
+      "MOVE_SLEEP_TALK",
+      "MOVE_TRIPLE_AXEL",
+      "MOVE_WATER_PULSE",
+      "MOVE_WEATHER_BALL",
+      "MOVE_HEAL_BELL",
+      "MOVE_SCALD",
+      "MOVE_ENDURE",
+      "MOVE_SURF",
+      "MOVE_ROCK_SMASH",
+      "MOVE_WATERFALL",
+      "MOVE_WHIRLPOOL"
+    ],
     "EggMoves": [],
-    "TutorMoves": []
+    "TutorMoves": [
+      "MOVE_AFTER_YOU",
+      "MOVE_AURORA_BEAM",
+      "MOVE_BLIZZARD",
+      "MOVE_BUBBLE_BEAM",
+      "MOVE_BULLDOZE",
+      "MOVE_FAKE_TEARS",
+      "MOVE_FOLLOW_ME",
+      "MOVE_HEAL_PULSE",
+      "MOVE_HELPING_HAND",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_HYDRO_PUMP",
+      "MOVE_ICY_WIND",
+      "MOVE_LUCKY_CHANT",
+      "MOVE_NATURAL_GIFT",
+      "MOVE_NATURE_POWER",
+      "MOVE_ROAR",
+      "MOVE_SAFEGUARD",
+      "MOVE_SNIPE_SHOT",
+      "MOVE_SWIFT",
+      "MOVE_TERA_BLAST",
+      "MOVE_WHIRLPOOL"
+    ]
   },
   "DEWGONG": {
     "LevelMoves": [],
     "PreEvoMoves": [],
-    "TMMoves": [],
+    "TMMoves": [
+      "MOVE_BODY_PRESS",
+      "MOVE_DAZZLING_GLEAM",
+      "MOVE_DRAINING_KISS",
+      "MOVE_FACADE",
+      "MOVE_AVALANCHE",
+      "MOVE_HYPER_BEAM",
+      "MOVE_HYPER_VOICE",
+      "MOVE_ICE_BEAM",
+      "MOVE_IRON_TAIL",
+      "MOVE_LIGHT_SCREEN",
+      "MOVE_PROTECT",
+      "MOVE_REFLECT",
+      "MOVE_REST",
+      "MOVE_RETURN",
+      "MOVE_SLEEP_TALK",
+      "MOVE_TRIPLE_AXEL",
+      "MOVE_WATER_PULSE",
+      "MOVE_WEATHER_BALL",
+      "MOVE_HEAL_BELL",
+      "MOVE_SCALD",
+      "MOVE_ENDURE",
+      "MOVE_SURF",
+      "MOVE_ROCK_SMASH",
+      "MOVE_WATERFALL",
+      "MOVE_WHIRLPOOL"
+    ],
     "EggMoves": [],
-    "TutorMoves": []
+    "TutorMoves": [
+      "MOVE_AFTER_YOU",
+      "MOVE_AURORA_BEAM",
+      "MOVE_BLIZZARD",
+      "MOVE_BUBBLE_BEAM",
+      "MOVE_BULLDOZE",
+      "MOVE_FAKE_TEARS",
+      "MOVE_FOLLOW_ME",
+      "MOVE_HEAL_PULSE",
+      "MOVE_HELPING_HAND",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_HYDRO_PUMP",
+      "MOVE_ICY_WIND",
+      "MOVE_LUCKY_CHANT",
+      "MOVE_NATURAL_GIFT",
+      "MOVE_NATURE_POWER",
+      "MOVE_ROAR",
+      "MOVE_SAFEGUARD",
+      "MOVE_SNIPE_SHOT",
+      "MOVE_SWIFT",
+      "MOVE_TERA_BLAST",
+      "MOVE_WHIRLPOOL"
+    ]
   },
   "GRIMER": {
     "LevelMoves": [],
@@ -6770,6 +6875,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -6819,6 +6925,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -8218,6 +8325,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -8267,6 +8375,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -8306,6 +8415,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -8447,6 +8557,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -11441,6 +11552,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -11479,6 +11591,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -11704,6 +11817,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -11816,6 +11930,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -11953,6 +12068,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -13581,6 +13697,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -13726,6 +13843,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -14063,6 +14181,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -14186,6 +14305,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -15752,6 +15872,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -15941,6 +16062,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -16776,6 +16898,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -17211,6 +17334,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -17619,6 +17743,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -17730,6 +17855,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -17861,6 +17987,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -17938,6 +18065,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -21073,6 +21201,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -21887,6 +22016,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -21938,6 +22068,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -22046,6 +22177,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -22155,6 +22287,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -22272,6 +22405,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -22371,6 +22505,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -22485,6 +22620,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -22607,6 +22743,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -22732,6 +22869,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -22886,6 +23024,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -23021,6 +23160,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -23144,6 +23284,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -23731,6 +23872,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -24065,6 +24207,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -24126,6 +24269,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -24187,6 +24331,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -24238,6 +24383,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -25114,6 +25260,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -25222,6 +25369,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -25419,6 +25567,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -26095,6 +26244,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -26201,6 +26351,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -26328,6 +26479,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -26730,6 +26882,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -28694,6 +28847,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -28815,6 +28969,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -29790,6 +29945,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -30240,6 +30396,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -30361,6 +30518,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -30498,6 +30656,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -32307,6 +32466,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -32815,6 +32975,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -33206,6 +33367,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -33551,6 +33713,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -33863,6 +34026,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -34130,6 +34294,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_AVALANCHE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
@@ -34367,6 +34532,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -34430,6 +34596,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -34644,6 +34811,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -37707,6 +37875,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -37748,6 +37917,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -38096,6 +38266,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -38139,6 +38310,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -38185,6 +38357,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -38709,23 +38882,189 @@
   "TYNAMO": {
     "LevelMoves": [],
     "PreEvoMoves": [],
-    "TMMoves": [],
+    "TMMoves": [
+      "MOVE_ENERGY_BALL",
+      "MOVE_FACADE",
+      "MOVE_FLAMETHROWER",
+      "MOVE_GIGA_DRAIN",
+      "MOVE_GRASS_KNOT",
+      "MOVE_HYPER_BEAM",
+      "MOVE_ICE_BEAM",
+      "MOVE_IRON_TAIL",
+      "MOVE_PAYBACK",
+      "MOVE_PROTECT",
+      "MOVE_REST",
+      "MOVE_RETURN",
+      "MOVE_SLEEP_TALK",
+      "MOVE_THUNDER_WAVE",
+      "MOVE_THUNDERBOLT",
+      "MOVE_WILD_CHARGE",
+      "MOVE_VOLT_TACKLE",
+      "MOVE_WATER_PULSE",
+      "MOVE_ENDURE",
+      "MOVE_FLASH"
+    ],
     "EggMoves": [],
-    "TutorMoves": []
+    "TutorMoves": [
+      "MOVE_AFTER_YOU",
+      "MOVE_BUBBLE_BEAM",
+      "MOVE_ELECTROWEB",
+      "MOVE_EMBARGO",
+      "MOVE_FAKE_TEARS",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_HELPING_HAND",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_NATURAL_GIFT",
+      "MOVE_NATURE_POWER",
+      "MOVE_SHOCK_WAVE",
+      "MOVE_SWIFT",
+      "MOVE_TERA_BLAST",
+      "MOVE_THUNDER",
+      "MOVE_THUNDER_FANG",
+      "MOVE_WRAP"
+    ]
   },
   "EELEKTRIK": {
     "LevelMoves": [],
     "PreEvoMoves": [],
-    "TMMoves": [],
+    "TMMoves": [
+      "MOVE_BODY_PRESS",
+      "MOVE_POWER_GEM",
+      "MOVE_DRAIN_PUNCH",
+      "MOVE_EARTH_POWER",
+      "MOVE_EARTHQUAKE",
+      "MOVE_ENERGY_BALL",
+      "MOVE_FACADE",
+      "MOVE_FLAMETHROWER",
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_GIGA_DRAIN",
+      "MOVE_GIGA_IMPACT",
+      "MOVE_GRASS_KNOT",
+      "MOVE_HYPER_BEAM",
+      "MOVE_ICE_BEAM",
+      "MOVE_IRON_TAIL",
+      "MOVE_PAYBACK",
+      "MOVE_PROTECT",
+      "MOVE_REST",
+      "MOVE_RETURN",
+      "MOVE_SEISMIC_TOSS",
+      "MOVE_SLUDGE_BOMB",
+      "MOVE_SLEEP_TALK",
+      "MOVE_THUNDER_WAVE",
+      "MOVE_THUNDERBOLT",
+      "MOVE_WILD_CHARGE",
+      "MOVE_VOLT_TACKLE",
+      "MOVE_WATER_PULSE",
+      "MOVE_ENDURE",
+      "MOVE_SURF",
+      "MOVE_STRENGTH",
+      "MOVE_FLASH",
+      "MOVE_ROCK_SMASH",
+      "MOVE_WATERFALL"
+    ],
     "EggMoves": [],
-    "TutorMoves": []
+    "TutorMoves": [
+      "MOVE_AFTER_YOU",
+      "MOVE_AQUA_CUTTER",
+      "MOVE_BRICK_BREAK",
+      "MOVE_BUBBLE_BEAM",
+      "MOVE_BULLDOZE",
+      "MOVE_CRUNCH",
+      "MOVE_ELECTROWEB",
+      "MOVE_EMBARGO",
+      "MOVE_FAKE_TEARS",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_FIRE_FANG",
+      "MOVE_HELPING_HAND",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_HYPER_FANG",
+      "MOVE_HYDRO_PUMP",
+      "MOVE_ICE_FANG",
+      "MOVE_NATURAL_GIFT",
+      "MOVE_NATURE_POWER",
+      "MOVE_POISON_FANG",
+      "MOVE_POISON_JAB",
+      "MOVE_PSYCHIC_FANGS",
+      "MOVE_ROCK_TOMB",
+      "MOVE_SHOCK_WAVE",
+      "MOVE_SWIFT",
+      "MOVE_TERA_BLAST",
+      "MOVE_THUNDER",
+      "MOVE_THUNDER_FANG",
+      "MOVE_THUNDER_PUNCH",
+      "MOVE_WRAP"
+    ]
   },
   "EELEKTROSS": {
     "LevelMoves": [],
     "PreEvoMoves": [],
-    "TMMoves": [],
+    "TMMoves": [
+      "MOVE_BODY_PRESS",
+      "MOVE_POWER_GEM",
+      "MOVE_DRAIN_PUNCH",
+      "MOVE_EARTH_POWER",
+      "MOVE_EARTHQUAKE",
+      "MOVE_ENERGY_BALL",
+      "MOVE_FACADE",
+      "MOVE_FLAMETHROWER",
+      "MOVE_FOCUS_PUNCH",
+      "MOVE_GIGA_DRAIN",
+      "MOVE_GIGA_IMPACT",
+      "MOVE_GRASS_KNOT",
+      "MOVE_HYPER_BEAM",
+      "MOVE_ICE_BEAM",
+      "MOVE_IRON_TAIL",
+      "MOVE_PAYBACK",
+      "MOVE_PROTECT",
+      "MOVE_REST",
+      "MOVE_RETURN",
+      "MOVE_SEISMIC_TOSS",
+      "MOVE_SLUDGE_BOMB",
+      "MOVE_SLEEP_TALK",
+      "MOVE_THUNDER_WAVE",
+      "MOVE_THUNDERBOLT",
+      "MOVE_WILD_CHARGE",
+      "MOVE_VOLT_TACKLE",
+      "MOVE_WATER_PULSE",
+      "MOVE_ENDURE",
+      "MOVE_SURF",
+      "MOVE_STRENGTH",
+      "MOVE_FLASH",
+      "MOVE_ROCK_SMASH",
+      "MOVE_WATERFALL"
+    ],
     "EggMoves": [],
-    "TutorMoves": []
+    "TutorMoves": [
+      "MOVE_AFTER_YOU",
+      "MOVE_AQUA_CUTTER",
+      "MOVE_BRICK_BREAK",
+      "MOVE_BUBBLE_BEAM",
+      "MOVE_BULLDOZE",
+      "MOVE_CRUNCH",
+      "MOVE_ELECTROWEB",
+      "MOVE_EMBARGO",
+      "MOVE_FAKE_TEARS",
+      "MOVE_FEINT_ATTACK",
+      "MOVE_FIRE_FANG",
+      "MOVE_HELPING_HAND",
+      "MOVE_HIDDEN_POWER",
+      "MOVE_HYPER_FANG",
+      "MOVE_HYDRO_PUMP",
+      "MOVE_ICE_FANG",
+      "MOVE_NATURAL_GIFT",
+      "MOVE_NATURE_POWER",
+      "MOVE_POISON_FANG",
+      "MOVE_POISON_JAB",
+      "MOVE_PSYCHIC_FANGS",
+      "MOVE_ROCK_TOMB",
+      "MOVE_SHOCK_WAVE",
+      "MOVE_SWIFT",
+      "MOVE_TERA_BLAST",
+      "MOVE_THUNDER",
+      "MOVE_THUNDER_FANG",
+      "MOVE_THUNDER_PUNCH",
+      "MOVE_WRAP"
+    ]
   },
   "ELGYEM": {
     "LevelMoves": [],
@@ -39499,6 +39838,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -43920,6 +44260,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -44034,6 +44375,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -44192,6 +44534,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -44240,6 +44583,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -45433,6 +45777,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -48434,6 +48779,7 @@
     "LevelMoves": [],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -50736,6 +51082,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -50823,6 +51170,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -50914,6 +51262,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -51149,6 +51498,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -52046,6 +52396,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -52155,6 +52506,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -57068,6 +57420,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -57170,6 +57523,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -57848,6 +58202,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -58479,6 +58834,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -59415,6 +59771,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_ENDURE",
       "MOVE_PROTECT",
       "MOVE_RETURN",
@@ -64881,6 +65238,7 @@
     ],
     "PreEvoMoves": [],
     "TMMoves": [
+      "MOVE_POWER_GEM",
       "MOVE_REVENGE",
       "MOVE_ENDURE",
       "MOVE_PROTECT",

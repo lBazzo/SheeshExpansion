@@ -145,6 +145,7 @@
 #define MULTI_DARACH_CAITLIN               133
 #define MULTI_DAHLIACHALLENGE              134
 #define MULTI_WELL_TUTOR                   135
+#define MULTI_SERIOUS_MINTS                136
 
 // Lilycove SS Tidal Multichoice Selections
 #define SSTIDAL_SELECTION_SLATEPORT        0

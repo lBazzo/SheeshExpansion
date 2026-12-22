@@ -622,6 +622,7 @@ gSpecials::
 	def_special TeleportCamera
 	def_special MoveCameraAndRedrawMap
 	def_special CustomGiveBattlePoints
+	def_special CustomGiveTwoBattlePoints
 	def_special CheckPoisonIsLegal
 	def_special CheckParalysisIsLegal
 	def_special CheckSleepIsLegal

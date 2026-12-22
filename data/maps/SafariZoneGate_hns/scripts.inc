@@ -374,6 +374,7 @@ SafariZone_EventScript_ThortonHardVariantAChosen::
 	call_if_eq VAR_TEMP_0, 20, SafariZoneGate_EventScript_ThortonLeave2
 	waitmovement 0
 	setflag FLAG_HIDE_SAFARIZONEGATE_THORTON
+	setflag FLAG_BEAT_THORTON_HARD
 	clearflag FLAG_OPEN_GAMECORNER
 	removeobject LOCALID_SAFARIZONEGATE_THORTON
 	fadedefaultbgm
@@ -393,6 +394,7 @@ SafariZone_EventScript_ThortonHardVariantBChosen::
 	call_if_eq VAR_TEMP_0, 19, SafariZoneGate_EventScript_ThortonLeave1
 	call_if_eq VAR_TEMP_0, 20, SafariZoneGate_EventScript_ThortonLeave2
 	waitmovement 0
+	setflag FLAG_BEAT_THORTON_HARD
 	setflag FLAG_HIDE_SAFARIZONEGATE_THORTON
 	clearflag FLAG_OPEN_GAMECORNER
 	removeobject LOCALID_SAFARIZONEGATE_THORTON
@@ -413,6 +415,7 @@ SafariZone_EventScript_ThortonHardVariantCChosen::
 	call_if_eq VAR_TEMP_0, 19, SafariZoneGate_EventScript_ThortonLeave1
 	call_if_eq VAR_TEMP_0, 20, SafariZoneGate_EventScript_ThortonLeave2
 	waitmovement 0
+	setflag FLAG_BEAT_THORTON_HARD
 	setflag FLAG_HIDE_SAFARIZONEGATE_THORTON
 	clearflag FLAG_OPEN_GAMECORNER
 	removeobject LOCALID_SAFARIZONEGATE_THORTON

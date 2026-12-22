@@ -465,6 +465,7 @@ GoldenrodCity_UndergroundTunnel_EventScript_LucyBattleHard::
 	call_if_eq VAR_TEMP_0, 11, GoldenrodCity_UndergroundTunnel_EventScript_LucyLeave1
 	call_if_ge VAR_TEMP_0, 12, GoldenrodCity_UndergroundTunnel_EventScript_LucyLeave2
 	waitmovement 0
+	setflag FLAG_BEAT_LUCY_HARD
 	setflag FLAG_HIDE_GOLDENROD_UNDERGROUND_LUCY
 	removeobject LOCALID_GOLDENROD_UNDERGROUND_LUCY
 	fadedefaultbgm

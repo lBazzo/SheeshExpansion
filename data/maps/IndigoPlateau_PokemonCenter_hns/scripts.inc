@@ -1,6 +1,11 @@
 .set LOCALID_NURSE, 1
 .set LOCALID_INDIGOPLATEAU_ABRA, 6
-.set LOCALID_INDIGOPLATEAU_SPENCER, 10
+.set LOCALID_INDIGOPLATEAU_SPENSER, 10
+.set LOCALID_INDIGOPLATEAU_DAHLIA, 11
+.set LOCALID_INDIGOPLATEAU_THORTON, 15
+.set LOCALID_INDIGOPLATEAU_LUCY, 12
+.set LOCALID_INDIGOPLATEAU_CAITLIN, 14
+.set LOCALID_INDIGOPLATEAU_DARACH, 13
 
 IndigoPlateau_PokemonCenter_hns_MapScripts::
 	@map_script MAP_SCRIPT_ON_RESUME, CableClub_OnResume
@@ -14,7 +19,7 @@ IndigoPlateau_PokemonCenter_OnFrame::
 	map_script_2 VAR_LEAGUE_STATE, 4, IndigoPlateau_PokemonCenter_Enter
 	map_script_2 VAR_LEAGUE_STATE, 5, IndigoPlateau_PokemonCenter_Enter
 	map_script_2 VAR_LEAGUE_STATE, 6, IndigoPlateau_PokemonCenter_Enter
-	map_script_2 VAR_ROUTE27_STATE, 3, IndigoPlateau_PokemonCenter_MeetSpencer
+	map_script_2 VAR_ROUTE27_STATE, 3, IndigoPlateau_PokemonCenter_MeetSpenser
 	.2byte 0
 
 IndigoPlateau_PokemonCenter_Enter::
@@ -162,18 +167,45 @@ IndigoPlateau_Text_TeleportGuyNo:
 IndigoPlateau_Text_Abra:
     .string "ABRA: Aabra…$"
 
-IndigoPlateau_PokemonCenter_MeetSpencer::
+IndigoPlateau_PokemonCenter_MeetSpenser::
 	lock
 	playse SE_PIN
-	applymovement LOCALID_INDIGOPLATEAU_SPENCER, Common_Movement_ExclamationMark
+	applymovement LOCALID_INDIGOPLATEAU_SPENSER, Common_Movement_ExclamationMark
+    applymovement LOCALID_INDIGOPLATEAU_SPENSER, Common_Movement_FaceLeft
+    applymovement LOCALID_INDIGOPLATEAU_DAHLIA, Common_Movement_ExclamationMark
+    applymovement LOCALID_INDIGOPLATEAU_DAHLIA, Common_Movement_FaceRight
+    applymovement LOCALID_INDIGOPLATEAU_THORTON, Common_Movement_ExclamationMark
+    applymovement LOCALID_INDIGOPLATEAU_THORTON, Common_Movement_FaceDown
+    applymovement LOCALID_INDIGOPLATEAU_LUCY, Common_Movement_ExclamationMark
+    applymovement LOCALID_INDIGOPLATEAU_CAITLIN, Common_Movement_ExclamationMark
+    applymovement LOCALID_INDIGOPLATEAU_DARACH, Common_Movement_ExclamationMark
+    applymovement LOCALID_INDIGOPLATEAU_DARACH, Common_Movement_FaceDown
+    waitmovement 0
+    waitmovement 0
+    waitmovement 0
+    waitmovement 0
+    waitmovement 0
+    waitmovement 0
+    waitmovement 0
+    waitmovement 0
+    waitmovement 0
+    waitmovement 0
 	delay 60
-	applymovement LOCALID_INDIGOPLATEAU_SPENCER, IndigoPlateau_PokemonCenter_Movement_SpencerApproachPlayer
+	applymovement LOCALID_INDIGOPLATEAU_SPENSER, IndigoPlateau_PokemonCenter_Movement_SpenserApproachPlayer
 	waitmovement 0
-	msgbox IndigoPlateau_PokemonCenter_Text_SpencerExplainBP, MSGBOX_DEFAULT
+	msgbox IndigoPlateau_PokemonCenter_Text_SpenserExplainBP, MSGBOX_DEFAULT
 	closemessage
+    msgbox IndigoPlateau_PokemonCenter_Text_Got32BP, MSGBOX_GETPOINTS
     special CustomGiveBattlePoints
-	applymovement LOCALID_INDIGOPLATEAU_SPENCER, IndigoPlateau_PokemonCenter_Movement_SpencerLeavePlayer
+    call_if_set FLAG_BEAT_SPENCER_HARD, IndigoPlateau_PokemonCenter_SpenserExtraTwoPoints
+    msgbox IndigoPlateau_PokemonCenter_Text_SpenserAfterExplainBP, MSGBOX_DEFAULT
+    closemessage
+	applymovement LOCALID_INDIGOPLATEAU_SPENSER, IndigoPlateau_PokemonCenter_Movement_SpenserLeavePlayer
 	waitmovement 0
+    call_if_set FLAG_BEAT_DAHLIA_HARD, IndigoPlateau_PokemonCenter_EventScript_DahliaTwoBP
+    call_if_set FLAG_BEAT_DARACH_CAITLIN_HARD, IndigoPlateau_PokemonCenter_EventScript_DarachTwoBP
+    call_if_set FLAG_BEAT_THORTON_HARD, IndigoPlateau_PokemonCenter_EventScript_ThortonTwoBP
+    call_if_set FLAG_BEAT_LUCY_HARD, IndigoPlateau_PokemonCenter_EventScript_LucyTwoBP
 	setvar VAR_ROUTE27_STATE, 4
 	clearflag FLAG_TALKED_E4_DAHLIA
 	clearflag FLAG_TALKED_E4_DARACH
@@ -184,21 +216,34 @@ IndigoPlateau_PokemonCenter_MeetSpencer::
 	release
 	end
 
-IndigoPlateau_PokemonCenter_Movement_SpencerApproachPlayer:
+IndigoPlateau_PokemonCenter_SpenserExtraTwoPoints::
+    msgbox IndigoPlateau_PokemonCenter_Text_SpenserGiveExtraTwoPoints, MSGBOX_DEFAULT
+	closemessage
+    msgbox IndigoPlateau_PokemonCenter_Text_Got2BP, MSGBOX_GETPOINTS
+    special CustomGiveBattlePoints
+    return
+
+IndigoPlateau_PokemonCenter_Movement_SpenserApproachPlayer:
 	walk_left
 	walk_left
 	walk_left
 	face_down
 	step_end
 
-IndigoPlateau_PokemonCenter_Movement_SpencerLeavePlayer:
+IndigoPlateau_PokemonCenter_Movement_SpenserLeavePlayer:
 	walk_right
 	walk_right
 	walk_right
 	face_down
 	step_end
 
-IndigoPlateau_PokemonCenter_Text_SpencerExplainBP:
+IndigoPlateau_PokemonCenter_Text_Got32BP:
+	.string "{PLAYER} obtained 32 Battle Points.$"
+
+IndigoPlateau_PokemonCenter_Text_Got2BP:
+	.string "{PLAYER} obtained 2 Battle Points.$"
+
+IndigoPlateau_PokemonCenter_Text_SpenserExplainBP:
 	.string "Ah, I wondered when we'd be seeing you,\n"
     .string "{PLAYER}.\p"
     .string "You're here to challenge the Pokémon\n"
@@ -209,13 +254,22 @@ IndigoPlateau_PokemonCenter_Text_SpencerExplainBP:
     .string "Battle Points are a type of currency\n"
     .string "that we use at the Battle Frontier.\p"
     .string "They can be exchanged for various\n"
-    .string "powerful items.\p"
-    .string "Since you've already beaten all of\n"
-    .string "us, it's only fair that you be rewarded\l"
+    .string "powerful items."
+    .string "Consider this a gift on behalf of the\n"
+    .string "whole Battle Frontier.\n"
+
+IndigoPlateau_PokemonCenter_Text_SpenserGiveExtraTwoPoints:
+    .string "Oh, one more thing. Since you gave\n"
+    .string "me such a thrilling battle before,\l"
+    .string "here's a little something extra.$"
+
+IndigoPlateau_PokemonCenter_Text_SpenserAfterExplainBP:    
+    .string "You've already beaten all of us,\n"
+    .string "so it's only fair that you be rewarded\l"
     .string "accordingly for your triumphs.\p"
-    .string "Plus, it wouldn't be a good look for us\n"
-    .string "if you failed to defeat the Elite Four\l"
-    .string "now...\p"
+    .string "Plus, it wouldn't be a good look for the\n"
+    .string "frontier brains if you failed to defeat\l"
+    .string "the Elite Four now...\p"
     .string "Ohoho! I'm just joking, of course.\p"
     .string "Come and speak to us when you've\n"
     .string "decided on what you want, alright?$"
@@ -223,28 +277,149 @@ IndigoPlateau_PokemonCenter_Text_SpencerExplainBP:
 IndigoPlateau_PokemonCenter_Text_DoneExplaining:
 	.string "Go fix that shi.$"
 
-IndigoPlateau_PokemonCenter_Spencer::
+IndigoPlateau_PokemonCenter_EventScript_DahliaTwoBP::
+    applymovement LOCALID_INDIGOPLATEAU_DAHLIA, IndigoPlateau_PokemonCenter_Movement_DahliaApproachPlayer
+	waitmovement 0
+    msgbox IndigoPlateau_PokemonCenter_Text_DahliaGiveExtraTwoPoints, MSGBOX_DEFAULT
+    msgbox IndigoPlateau_PokemonCenter_Text_Got2BP, MSGBOX_GETPOINTS
+    closemessage
+    special CustomGiveTwoBattlePoints
+    applymovement LOCALID_INDIGOPLATEAU_DAHLIA, IndigoPlateau_PokemonCenter_Movement_DahliaLeavePlayer
+	waitmovement 0
+    return
+
+IndigoPlateau_PokemonCenter_Text_DahliaGiveExtraTwoPoints:
+    .string "Dahlia: Here's a little something from\n"
+    .string "me as well. Don't be shy! It's yours!$"
+
+IndigoPlateau_PokemonCenter_Movement_DahliaApproachPlayer::
+    walk_right
+    walk_right
+    walk_right
+    face_down
+    step_end
+
+IndigoPlateau_PokemonCenter_Movement_DahliaLeavePlayer::
+    walk_left
+    walk_left
+    walk_left
+    face_up 
+    step_end
+
+IndigoPlateau_PokemonCenter_EventScript_DarachTwoBP::
+    applymovement LOCALID_INDIGOPLATEAU_DARACH, IndigoPlateau_PokemonCenter_Movement_DarachApproachPlayer
+	waitmovement 0
+    msgbox IndigoPlateau_PokemonCenter_Text_DarachGiveExtraTwoPoints, MSGBOX_DEFAULT
+    msgbox IndigoPlateau_PokemonCenter_Text_Got2BP, MSGBOX_GETPOINTS
+    closemessage
+    special CustomGiveTwoBattlePoints
+    applymovement LOCALID_INDIGOPLATEAU_DARACH, IndigoPlateau_PokemonCenter_Movement_DarachLeavePlayer
+	waitmovement 0
+    return
+
+IndigoPlateau_PokemonCenter_Text_DarachGiveExtraTwoPoints:
+    .string "Darach: Lady Caitlin and I wish to\n"
+    .string "bestow you with a small gift, {PLAYER}.\p"
+    .string "Think of it as compensation for the\n"
+    .string "thrilling battle in Mahogany Town.$"
+
+IndigoPlateau_PokemonCenter_Movement_DarachApproachPlayer::
+    walk_left
+    walk_left
+    walk_down
+    step_end
+
+IndigoPlateau_PokemonCenter_Movement_DarachLeavePlayer::
+    walk_up
+    walk_right
+    walk_right
+    face_up
+    step_end
+
+IndigoPlateau_PokemonCenter_EventScript_ThortonTwoBP::
+    applymovement LOCALID_INDIGOPLATEAU_THORTON, IndigoPlateau_PokemonCenter_Movement_ThortonApproachPlayer
+	waitmovement 0
+    msgbox IndigoPlateau_PokemonCenter_Text_ThortonGiveExtraTwoPoints, MSGBOX_DEFAULT
+    msgbox IndigoPlateau_PokemonCenter_Text_Got2BP, MSGBOX_GETPOINTS
+    closemessage
+    special CustomGiveTwoBattlePoints
+    applymovement LOCALID_INDIGOPLATEAU_THORTON, IndigoPlateau_PokemonCenter_Movement_ThortonLeavePlayer
+	waitmovement 0
+    return
+
+IndigoPlateau_PokemonCenter_Text_ThortonGiveExtraTwoPoints:
+    .string "Thorton: I never had an opportunity to\n"
+    .string "thank you for advancing my research.\p"
+    .string "Though a trainer of your calibre won't\n"
+    .string "need any help with the Elite Four, you'll\l"
+    .string "humour me in taking these Battle Points\l"
+    .string "as a token gift in return, won't you?$"
+
+IndigoPlateau_PokemonCenter_Movement_ThortonApproachPlayer::
+    walk_right
+    walk_right
+    walk_down
+    step_end
+
+IndigoPlateau_PokemonCenter_Movement_ThortonLeavePlayer::
+    walk_up
+    walk_left
+    walk_left
+    step_end
+
+IndigoPlateau_PokemonCenter_EventScript_LucyTwoBP::
+    applymovement LOCALID_INDIGOPLATEAU_LUCY, IndigoPlateau_PokemonCenter_Movement_LucyApproachPlayer
+	waitmovement 0
+    msgbox IndigoPlateau_PokemonCenter_Text_LucyGiveExtraTwoPoints, MSGBOX_DEFAULT
+    msgbox IndigoPlateau_PokemonCenter_Text_Got2BP, MSGBOX_GETPOINTS
+    closemessage
+    special CustomGiveTwoBattlePoints
+    applymovement LOCALID_INDIGOPLATEAU_LUCY, IndigoPlateau_PokemonCenter_Movement_LucyLeavePlayer
+	waitmovement 0
+    return
+
+IndigoPlateau_PokemonCenter_Text_LucyGiveExtraTwoPoints:
+    .string "Lucy: ..."
+    .string "Take these points before I change my\n"
+    .string "mind.\p"
+    .string "Hurry up! $"
+
+IndigoPlateau_PokemonCenter_Movement_LucyApproachPlayer::
+    walk_right
+    walk_right
+    walk_down
+    walk_down
+    step_end
+
+IndigoPlateau_PokemonCenter_Movement_LucyLeavePlayer::
+    walk_up
+    walk_up
+    walk_left
+    walk_left
+    step_end
+
+IndigoPlateau_PokemonCenter_Spenser::
 	lock
     faceplayer
-    goto_if_set FLAG_TALKED_E4_SPENCER, IndigoPlateau_EventScript_SpencerPostIntro
-	msgbox IndigoPlateau_Text_SpencerIntro, MSGBOX_DEFAULT
+    goto_if_set FLAG_TALKED_E4_SPENCER, IndigoPlateau_EventScript_SpenserPostIntro
+	msgbox IndigoPlateau_Text_SpenserIntro, MSGBOX_DEFAULT
 	setflag FLAG_TALKED_E4_SPENCER
-	goto IndigoPlateau_EventScript_SpencerPostIntro
+	goto IndigoPlateau_EventScript_SpenserPostIntro
 
-IndigoPlateau_EventScript_SpencerPostIntro::
-    msgbox IndigoPlateau_Text_SpencerPostIntro, MSGBOX_DEFAULT
+IndigoPlateau_EventScript_SpenserPostIntro::
+    msgbox IndigoPlateau_Text_SpenserPostIntro, MSGBOX_DEFAULT
     closemessage
     release
     end
 
-IndigoPlateau_Text_SpencerIntro:
+IndigoPlateau_Text_SpenserIntro:
     .string "What's that?\p"
     .string "Oh, sorry. I should've said earlier.\n"
     .string "I don't have any items to offer you.\p"
     .string "Unless there was something else you\n"
     .string "wanted to discuss? Hmm, let's see...$"
 
-IndigoPlateau_Text_SpencerPostIntro:
+IndigoPlateau_Text_SpenserPostIntro:
     .string "I'd recommend you think carefully\n"
     .string "about weighing up the value of\l"
     .string "consumable items against repeat use\l"
@@ -1207,7 +1382,7 @@ IndigoPlateau_Text_LucyHereIsYourPrize:
     .string "Fine then. Take it... Hurry up!$"
 
 IndigoPlateau_Text_ConfirmIceGem:
-    .string "The Ice GEm. You sure?$"
+    .string "The Ice Gem. You sure?$"
 
 IndigoPlateau_Text_ConfirmFightingGem:
     .string "The Fighting Gem. You sure?$"

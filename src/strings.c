@@ -2347,7 +2347,7 @@ const u8 gText_RelearnAMove[]   = _("Relearn a move");
 const u8 gText_LowIVChange[]    = _("Low IV change");
 const u8 gText_HighIVChange[]   = _("High IV change");
 const u8 gText_BuyAMint2Or3[]   = _("Buy a Mint (2/3)");
-const u8 gText_BuyAMint4[]      = _("Buy a Mint (4)");
+const u8 gText_BuyAMint4Or5[]      = _("Buy a Mint (4/5)");
 
 // Scale Attendant IV Change terms
 
@@ -2370,7 +2370,7 @@ const u8 gText_Frostbite[]        = _("Frostbite");
 
 // Scale Attendant Mint 2 or 3 terms
 
-const u8 gText_SeriousMint[]        = _("Serious Mint {CLEAR_TO 0x48}(2)");
+const u8 gText_SeriousMint[]        = _("Serious Mint {CLEAR_TO 0x48}(2/3)");
 const u8 gText_BoldMint[]        = _("Bold Mint {CLEAR_TO 0x48}(3)");
 const u8 gText_ImpishMint[]        = _("Impish Mint {CLEAR_TO 0x48}(3)");
 const u8 gText_LaxMint[]        = _("Lax Mint {CLEAR_TO 0x48}(3)");
@@ -2379,21 +2379,21 @@ const u8 gText_CalmMint[]        = _("Calm Mint {CLEAR_TO 0x48}(3)");
 const u8 gText_GentleMint[]        = _("Gentle Mint {CLEAR_TO 0x48}(3)");
 const u8 gText_CarefulMint[]        = _("Careful Mint {CLEAR_TO 0x48}(3)");
 const u8 gText_SassyMint[]        = _("Sassy Mint {CLEAR_TO 0x48}(3)");
-const u8 gText_BraveMint[]        = _("Brave Mint {CLEAR_TO 0x48}(3)");
-const u8 gText_QuietMint[]        = _("Quiet Mint {CLEAR_TO 0x48}(3)");
 
-// Scale Attendant Mint 4 terms
+// Scale Attendant Mint 4 or 5 terms
 
-const u8 gText_LonelyMint[]         = _("Lonely Mint {CLEAR_TO 0x48}(4)");
-const u8 gText_AdamantMint[]        = _("Adamant Mint {CLEAR_TO 0x48}(4)");
-const u8 gText_NaughtyMint[]        = _("Naughty Mint {CLEAR_TO 0x48}(4)");
-const u8 gText_ModestMint[]         = _("Modest Mint {CLEAR_TO 0x48}(4)");
-const u8 gText_MildMint[]           = _("Mild Mint {CLEAR_TO 0x48}(4)");
-const u8 gText_RashMint[]           = _("Rash Mint {CLEAR_TO 0x48}(4)");
-const u8 gText_TimidMint[]          = _("Timid Mint {CLEAR_TO 0x48}(4)");
-const u8 gText_HastyMint[]          = _("Hasty Mint {CLEAR_TO 0x48}(4)");
-const u8 gText_JollyMint[]          = _("Jolly Mint {CLEAR_TO 0x48}(4)");
-const u8 gText_NaiveMint[]          = _("Naive Mint {CLEAR_TO 0x48}(4)");
+const u8 gText_BraveMint[]        = _("Brave Mint {CLEAR_TO 0x48}(4)");
+const u8 gText_QuietMint[]        = _("Quiet Mint {CLEAR_TO 0x48}(4)");
+const u8 gText_LonelyMint[]         = _("Lonely Mint {CLEAR_TO 0x48}(5)");
+const u8 gText_AdamantMint[]        = _("Adamant Mint {CLEAR_TO 0x48}(5)");
+const u8 gText_NaughtyMint[]        = _("Naughty Mint {CLEAR_TO 0x48}(5)");
+const u8 gText_ModestMint[]         = _("Modest Mint {CLEAR_TO 0x48}(5)");
+const u8 gText_MildMint[]           = _("Mild Mint {CLEAR_TO 0x48}(5)");
+const u8 gText_RashMint[]           = _("Rash Mint {CLEAR_TO 0x48}(5)");
+const u8 gText_TimidMint[]          = _("Timid Mint {CLEAR_TO 0x48}(5)");
+const u8 gText_HastyMint[]          = _("Hasty Mint {CLEAR_TO 0x48}(5)");
+const u8 gText_JollyMint[]          = _("Jolly Mint {CLEAR_TO 0x48}(5)");
+const u8 gText_NaiveMint[]          = _("Naive Mint {CLEAR_TO 0x48}(5)");
 
 // TM Clerk Badge menu
 
@@ -2490,6 +2490,11 @@ const u8 gText_Avalanche[]       = _("Avalanche");
 const u8 gText_Screech[]         = _("Screech");
 const u8 gText_FakeTears[]       = _("Fake Tears");
 const u8 gText_MetalSound[]       = _("Metal Sound");
+
+// Mints choice
+
+const u8 gText_OneMint[]         = _("One Mint");
+const u8 gText_TwoMints[]       = _("Two Mints");
 
 // Punch tutor
 // const u8 gText_[];          = _("")

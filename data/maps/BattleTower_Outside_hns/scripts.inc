@@ -1916,6 +1916,7 @@ BattleTower_Outside_EventScript_DahliaBattleHardSun::
 	call_if_eq VAR_TEMP_0, 14, BattleTower_Outside_EventScript_DahliaLeavePlayerRightOrDown
 	call_if_eq VAR_TEMP_0, 15, BattleTower_Outside_EventScript_DahliaLeavePlayerRightOrDown
 	setflag FLAG_DEFEATED_DAHLIA
+	setflag FLAG_BEAT_DAHLIA_HARD
 	removeobject LOCALID_BATTLETOWER_DAHLIA
 	setvar VAR_DAHLIA_STATE, 3
 	fadedefaultbgm
@@ -1936,6 +1937,7 @@ BattleTower_Outside_EventScript_DahliaBattleHardPsychicTerrain::
 	call_if_eq VAR_TEMP_0, 14, BattleTower_Outside_EventScript_DahliaLeavePlayerRightOrDown
 	call_if_eq VAR_TEMP_0, 15, BattleTower_Outside_EventScript_DahliaLeavePlayerRightOrDown
 	setflag FLAG_DEFEATED_DAHLIA
+	setflag FLAG_BEAT_DAHLIA_HARD
 	removeobject LOCALID_BATTLETOWER_DAHLIA
 	setvar VAR_DAHLIA_STATE, 3
 	fadedefaultbgm

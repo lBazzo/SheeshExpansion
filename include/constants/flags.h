@@ -1075,7 +1075,7 @@
 
 // Item Ball Flags 
 #define FLAG_ITEM_GARBAGEFLAG                                       0x3E8 // HnS ItemFlags Block 2
-#define FLAG_ITEM_ROUTE39_DRAINING_KISS                                    0x3E9
+#define FLAG_ITEM_ROUTE39_DRAINING_KISS                             0x3E9
 #define FLAG_ITEM_ROUTE42_ULTRA_BALL                                0x3EA
 #define FLAG_ITEM_ROUTE42_SUPER_POTION                              0x3EB
 #define FLAG_ITEM_ROUTE42_ADRENALINE_ORB                            0x3EC
@@ -1652,11 +1652,11 @@
 #define FLAG_TALKED_OLIVINE_CITY_WEIRD_TUTOR        (SYSTEM_FLAGS + 0xB4) // Unused Flag
 #define FLAG_PLAYER_CAUGHT_SHAYMIN                  (SYSTEM_FLAGS + 0xB5) // Unused Flag
 #define FLAG_PLAYER_CAUGHT_KELDEO                   (SYSTEM_FLAGS + 0xB6) // Unused Flag
-#define FLAG_UNUSED_0x917                           (SYSTEM_FLAGS + 0xB7) // Unused Flag
-#define FLAG_UNUSED_0x918                           (SYSTEM_FLAGS + 0xB8) // Unused Flag
-#define FLAG_UNUSED_0x919                           (SYSTEM_FLAGS + 0xB9) // Unused Flag
-#define FLAG_UNUSED_0x91A                           (SYSTEM_FLAGS + 0xBA) // Unused Flag
-#define FLAG_UNUSED_0x91B                           (SYSTEM_FLAGS + 0xBB) // Unused Flag
+#define FLAG_BEAT_DAHLIA_HARD                       (SYSTEM_FLAGS + 0xB7) // Unused Flag
+#define FLAG_BEAT_DARACH_CAITLIN_HARD               (SYSTEM_FLAGS + 0xB8) // Unused Flag
+#define FLAG_BEAT_THORTON_HARD                      (SYSTEM_FLAGS + 0xB9) // Unused Flag
+#define FLAG_BEAT_LUCY_HARD                         (SYSTEM_FLAGS + 0xBA) // Unused Flag
+#define FLAG_BEAT_SPENCER_HARD                      (SYSTEM_FLAGS + 0xBB) // Unused Flag
 #define FLAG_UNUSED_0x91C                           (SYSTEM_FLAGS + 0xBC) // Unused Flag
 #define FLAG_UNUSED_0x91D                           (SYSTEM_FLAGS + 0xBD) // Unused Flag
 #define FLAG_UNUSED_0x91E                           (SYSTEM_FLAGS + 0xBE) // Unused Flag

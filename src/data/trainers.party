@@ -1225,13 +1225,12 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / AI_FLAG_OMNISCIENT / AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE / AI_FLAG_SMART_MON_CHOICES
 Mugshot: LightBlue
 
-Floatzel @ Life Orb 
-Ability: Own Tempo  
+Floatzel @ Leppa Berry 
+Ability: Technician  
 Level: 32    
 Jolly Nature  
 - Fake Out  
 - Flip Turn  
-- Last Resort
 
 Golisopod @ Assault Vest  
 Ability: Emergency Exit  
@@ -8356,7 +8355,7 @@ Level: 65
 Jolly Nature  
 - Multi-Attack  
 - Swords Dance  
-- Fusion Flare  
+- Sacred Fire  
 - Dragon Rush 
 
 === TRAINER_PETREL_1 ===

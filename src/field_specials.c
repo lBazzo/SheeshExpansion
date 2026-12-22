@@ -2547,7 +2547,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_SCALE_ATTENDANT_BUY_A_MINT_2_OR_3:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 12;
+        task->tNumItems = 10;
         task->tLeft = 18;
         task->tTop = 1;
         task->tWidth = 10;
@@ -2555,9 +2555,9 @@ void ShowScrollableMultichoice(void)
         task->tKeepOpenAfterSelect = FALSE;
         task->tTaskId = taskId;
         break;
-    case SCROLL_MULTI_SCALE_ATTENDANT_BUY_A_MINT_4:
+    case SCROLL_MULTI_SCALE_ATTENDANT_BUY_A_MINT_4_OR_5:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 11;
+        task->tNumItems = 13;
         task->tLeft = 18;
         task->tTop = 1;
         task->tWidth = 10;
@@ -3005,7 +3005,7 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         gText_LowIVChange,
         gText_HighIVChange,
         gText_BuyAMint2Or3,
-        gText_BuyAMint4,
+        gText_BuyAMint4Or5,
         gText_Exit
     },
     [SCROLL_MULTI_SCALE_ATTENDANT_ADJUST_IVS] =
@@ -3040,12 +3040,12 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         gText_GentleMint,
         gText_CarefulMint,
         gText_SassyMint,
-        gText_BraveMint,
-        gText_QuietMint,
         gText_Exit
     },
-    [SCROLL_MULTI_SCALE_ATTENDANT_BUY_A_MINT_4] =
+    [SCROLL_MULTI_SCALE_ATTENDANT_BUY_A_MINT_4_OR_5] =
     {
+        gText_BraveMint,
+        gText_QuietMint,
         gText_LonelyMint,
         gText_AdamantMint,
         gText_NaughtyMint,
@@ -5733,6 +5733,15 @@ void TeleportCamera(void)
 void CustomGiveBattlePoints(u32 points)
 {
     points = 32;
+    if (gSaveBlock2Ptr->frontier.battlePoints > MAX_BATTLE_FRONTIER_POINTS)
+    gSaveBlock2Ptr->frontier.battlePoints = MAX_BATTLE_FRONTIER_POINTS;
+    else 
+    gSaveBlock2Ptr->frontier.battlePoints += points;
+}
+
+void CustomGiveTwoBattlePoints(u32 points)
+{
+    points = 2;
     if (gSaveBlock2Ptr->frontier.battlePoints > MAX_BATTLE_FRONTIER_POINTS)
     gSaveBlock2Ptr->frontier.battlePoints = MAX_BATTLE_FRONTIER_POINTS;
     else 

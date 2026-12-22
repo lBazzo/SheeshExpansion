@@ -960,6 +960,7 @@ MahoganyTown_EventScript_DarachCaitlinBattleHardRewardAlreadyGiven::
 	waitmovement 0
 	waitmovement 0
 	waitmovement 0
+	setflag FLAG_BEAT_DARACH_CAITLIN_HARD
 	setflag FLAG_HIDE_MAHOGANY_TOWN_FRONTIER_NPCS
 	removeobject LOCALID_MAHOGANY_DARACH
 	removeobject LOCALID_MAHOGANY_CAITLIN

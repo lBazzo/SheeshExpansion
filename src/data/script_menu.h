@@ -910,6 +910,13 @@ static const struct MenuAction MultichoiceList_WellTutor[] =
     {gText_Exit},
 };
 
+static const struct MenuAction MultichoiceList_SeriousMints[] = 
+{
+    {gText_OneMint},
+    {gText_TwoMints},
+    {gText_Exit},
+};
+
 static const struct MenuAction MultichoiceList_ElderQuiz1[] = 
 {
     {gText_Pal},
@@ -1111,6 +1118,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_BUGSY_STONES]               = MULTICHOICE(MultichoiceList_BugsyStones),
     [MULTI_DARACH_CAITLIN]             = MULTICHOICE(MultichoiceList_DarachCaitlin),
     [MULTI_WELL_TUTOR]                 = MULTICHOICE(MultichoiceList_WellTutor),
+    [MULTI_SERIOUS_MINTS]              = MULTICHOICE(MultichoiceList_SeriousMints),
 };
 
 const u8 *const gStdStrings[] =

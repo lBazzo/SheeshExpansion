@@ -2436,6 +2436,10 @@ extern const u8 gText_Screech[];
 extern const u8 gText_FakeTears[];
 extern const u8 gText_MetalSound[];
 
+//new strings for neutral mints choice
+extern const u8 gText_OneMint[];
+extern const u8 gText_TwoMints[];
+
 //new strings for darach scroll multi menu
 extern const u8 gText_BabiriBerry1BP[];
 extern const u8 gText_ChartiBerry1BP[];
@@ -2605,7 +2609,7 @@ extern const u8 gText_RelearnAMove[];
 extern const u8 gText_LowIVChange[];
 extern const u8 gText_HighIVChange[];
 extern const u8 gText_BuyAMint2Or3[];
-extern const u8 gText_BuyAMint4[];
+extern const u8 gText_BuyAMint4Or5[];
 
 // Scale Attendant IV Multi
 extern const u8 gText_HPIV[];

@@ -904,6 +904,7 @@ DragonsDen_Cavern_EventScript_SpenserSixTeraFight::
 	getplayerxy VAR_TEMP_0, VAR_TEMP_1
 	call_if_eq VAR_TEMP_0, 30, DragonsDen_Cavern_EventScript_MoveSpenserPlayerLeft
 	call_if_ge VAR_TEMP_0, 31, DragonsDen_Cavern_EventScript_MoveSpenserPlayerMiddleOrRight
+	setflag FLAG_BEAT_SPENCER_HARD
 	setflag FLAG_DEFEATED_SPENSER
 	fadedefaultbgm
 	release

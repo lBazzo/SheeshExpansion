@@ -95,7 +95,7 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantPostIntro::
 	case 4, CherryGrove_Pokecenter_EventScript_ScaleAttendantAdjustIVLower
 	case 5, CherryGrove_Pokecenter_EventScript_ScaleAttendantAdjustIVHigher
 	case 6, CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchaseTwoOrThreeCostMint
-	case 7, CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchaseFourCostMint
+	case 7, CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchaseFiveCostMint
 	case 8, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
 	case MULTI_B_PRESSED, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
 	end
@@ -1197,27 +1197,39 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchaseTwoOrThreeCostMint::
 	case 6, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmGentleMint
 	case 7, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmCarefulMint
 	case 8, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmSassyMint
-	case 9, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmBraveMint
-	case 10, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmQuietMint
-	case 11, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
+	case 9, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
 	case MULTI_B_PRESSED, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmSeriousMint::
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantConfirmSeriousMint, MSGBOX_YESNO 
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantSeriousMintOffer, MSGBOX_DEFAULT
+	multichoice 20, 6 MULTI_SERIOUS_MINTS, FALSE  
 	switch VAR_RESULT
-	case YES, CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedSeriousMint
-	case NO, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
+	case 0, CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedOneSeriousMint
+	case 1, CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedTwoSeriousMints
+	case 2, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
+	case MULTI_B_PRESSED, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
 	releaseall
 	end
 
-CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedSeriousMint::
+CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedOneSeriousMint::
 	checkitem ITEM_HEART_SCALE, 2
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
 	removeitem ITEM_HEART_SCALE, 2
 	giveitem ITEM_SERIOUS_MINT
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverTwoHeartScales, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedTwoSeriousMints::
+	checkitem ITEM_HEART_SCALE, 3
+	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMintsPlural, MSGBOX_DEFAULT
+	removeitem ITEM_HEART_SCALE, 3
+	giveitem ITEM_SERIOUS_MINT, 2
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverThreeHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -1374,44 +1386,6 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedSassyMint::
 	release
 	end
 
-CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmBraveMint::
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantConfirmBraveMint, MSGBOX_YESNO 
-	switch VAR_RESULT
-	case YES, CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedBraveMint
-	case NO, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
-	releaseall
-	end
-
-CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedBraveMint::
-	checkitem ITEM_HEART_SCALE, 3
-	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 3
-	giveitem ITEM_BRAVE_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverThreeHeartScales, MSGBOX_DEFAULT
-	closemessage
-	release
-	end
-
-CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmQuietMint::
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantConfirmQuietMint, MSGBOX_YESNO 
-	switch VAR_RESULT
-	case YES, CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedQuietMint
-	case NO, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
-	releaseall
-	end
-
-CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedQuietMint::
-	checkitem ITEM_HEART_SCALE, 3
-	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 3
-	giveitem ITEM_QUIET_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverThreeHeartScales, MSGBOX_DEFAULT
-	closemessage
-	release
-	end
-
 CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales::
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantNotEnoughHeartScales, MSGBOX_DEFAULT
 	closemessage
@@ -1438,9 +1412,17 @@ CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales::
 	.string "{PLAYER} handed over four Heart\n"
 	.string "Scales in exchange.$"
 
-CherryGrove_Pokecenter_Text_ScaleAttendantConfirmSeriousMint::
-	.string "You want the Serious Mint, is that\n"
-	.string "right? It'll cost you 2 Heart Scales.$"
+CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales::
+	.string "{PLAYER} handed over five Heart\n"
+	.string "Scales in exchange.$"
+
+CherryGrove_Pokecenter_Text_ScaleAttendantSeriousMintOffer::
+	.string "Serious Mints come with a special offer\n"
+	.string "that might interest you, {PLAYER}.\p"
+	.string "You can choose to buy one Serious Mint\n"
+	.string "in exchange for two Heart Scales, or\l"
+	.string "two Serious Mints in exchange for three\l"
+	.string "Heart Scales. Which would you like?$"
 
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmBoldMint::
 	.string "You want the Bold Mint, is that\n"
@@ -1474,42 +1456,76 @@ CherryGrove_Pokecenter_Text_ScaleAttendantConfirmSassyMint::
 	.string "You want the Sassy Mint, is that\n"
 	.string "right? It'll cost you 3 Heart Scales.$"
 
-CherryGrove_Pokecenter_Text_ScaleAttendantConfirmBraveMint::
-	.string "You want the Brave Mint, is that\n"
-	.string "right? It'll cost you 3 Heart Scales.$"
-
-CherryGrove_Pokecenter_Text_ScaleAttendantConfirmQuietMint::
-	.string "You want the Quiet Mint, is that\n"
-	.string "right? It'll cost you 3 Heart Scales.$"
-
 CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint::
 	.string "Splendid. In that case, this mint is\n"
 	.string "yours to keep. Use it wisely.$"
 
+CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMintsPlural::
+	.string "Splendid. In that case, these mints\n"
+	.string "are yours to keep. Use them wisely.$"
 
 
-
-@MINT 4 COST MINT PATH
+@MINT 4/5 COST MINT PATH
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 
-CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchaseFourCostMint::
+CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchaseFiveCostMint::
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantWhichMint, MSGBOX_DEFAULT
-	setvar VAR_0x8004, SCROLL_MULTI_SCALE_ATTENDANT_BUY_A_MINT_4
+	setvar VAR_0x8004, SCROLL_MULTI_SCALE_ATTENDANT_BUY_A_MINT_4_OR_5
 	special ShowScrollableMultichoice
 	waitstate
 	switch VAR_RESULT
-	case 0, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmLonelyMint
-	case 1, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmAdamantMint
-	case 2, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmNaughtyMint
-	case 3, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmModestMint
-	case 4, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmMildMint
-	case 5, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmRashMint
-	case 6, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmTimidMint
-	case 7, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmHastyMint
-	case 8, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmJollyMint
-	case 9, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmNaiveMint
-	case 10, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
+	case 0, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmBraveMint
+	case 1, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmQuietMint
+	case 2, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmLonelyMint
+	case 3, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmAdamantMint
+	case 4, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmNaughtyMint
+	case 5, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmModestMint
+	case 6, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmMildMint
+	case 7, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmRashMint
+	case 8, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmTimidMint
+	case 9, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmHastyMint
+	case 10, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmJollyMint
+	case 11, CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmNaiveMint
+	case 12, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
 	case MULTI_B_PRESSED, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
+	end
+
+CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmBraveMint::
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantConfirmBraveMint, MSGBOX_YESNO 
+	switch VAR_RESULT
+	case YES, CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedBraveMint
+	case NO, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
+	releaseall
+	end
+
+CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedBraveMint::
+	checkitem ITEM_HEART_SCALE, 4
+	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
+	removeitem ITEM_HEART_SCALE, 4
+	giveitem ITEM_BRAVE_MINT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmQuietMint::
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantConfirmQuietMint, MSGBOX_YESNO 
+	switch VAR_RESULT
+	case YES, CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedQuietMint
+	case NO, CherryGrove_Pokecenter_EventScript_ScaleAttendantExit
+	releaseall
+	end
+
+CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedQuietMint::
+	checkitem ITEM_HEART_SCALE, 4
+	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
+	removeitem ITEM_HEART_SCALE, 4
+	giveitem ITEM_QUIET_MINT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	closemessage
+	release
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmLonelyMint::
@@ -1521,12 +1537,12 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmLonelyMint::
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedLonelyMint::
-	checkitem ITEM_HEART_SCALE, 4
+	checkitem ITEM_HEART_SCALE, 5
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 4
+	removeitem ITEM_HEART_SCALE, 5
 	giveitem ITEM_LONELY_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -1540,12 +1556,12 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmAdamantMint::
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedAdamantMint::
-	checkitem ITEM_HEART_SCALE, 4
+	checkitem ITEM_HEART_SCALE, 5
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 4
+	removeitem ITEM_HEART_SCALE, 5
 	giveitem ITEM_ADAMANT_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -1559,12 +1575,12 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmNaughtyMint::
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedNaughtyMint::
-	checkitem ITEM_HEART_SCALE, 4
+	checkitem ITEM_HEART_SCALE, 5
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 4
+	removeitem ITEM_HEART_SCALE, 5
 	giveitem ITEM_NAUGHTY_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -1578,12 +1594,12 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmModestMint::
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedModestMint::
-	checkitem ITEM_HEART_SCALE, 4
+	checkitem ITEM_HEART_SCALE, 5
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 4
+	removeitem ITEM_HEART_SCALE, 5
 	giveitem ITEM_MODEST_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -1597,12 +1613,12 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmMildMint::
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedMildMint::
-	checkitem ITEM_HEART_SCALE, 4
+	checkitem ITEM_HEART_SCALE, 5
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 4
+	removeitem ITEM_HEART_SCALE, 5
 	giveitem ITEM_MILD_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -1616,12 +1632,12 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmRashMint::
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedRashMint::
-	checkitem ITEM_HEART_SCALE, 4
+	checkitem ITEM_HEART_SCALE, 5
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 4
+	removeitem ITEM_HEART_SCALE, 5
 	giveitem ITEM_RASH_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -1635,12 +1651,12 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmTimidMint::
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedTimidMint::
-	checkitem ITEM_HEART_SCALE, 4
+	checkitem ITEM_HEART_SCALE, 5
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 4
+	removeitem ITEM_HEART_SCALE, 5
 	giveitem ITEM_TIMID_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -1654,12 +1670,12 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmHastyMint::
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedHastyMint::
-	checkitem ITEM_HEART_SCALE, 4
+	checkitem ITEM_HEART_SCALE, 5
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 4
+	removeitem ITEM_HEART_SCALE, 5
 	giveitem ITEM_HASTY_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -1673,12 +1689,12 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmJollyMint::
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedJollyMint::
-	checkitem ITEM_HEART_SCALE, 4
+	checkitem ITEM_HEART_SCALE, 5
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 4
+	removeitem ITEM_HEART_SCALE, 5
 	giveitem ITEM_JOLLY_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -1692,55 +1708,63 @@ CherryGrove_Pokecenter_EventScript_ScaleAttendantConfirmNaiveMint::
 	end
 
 CherryGrove_Pokecenter_EventScript_ScaleAttendantPurchasedNaiveMint::
-	checkitem ITEM_HEART_SCALE, 4
+	checkitem ITEM_HEART_SCALE, 5
 	goto_if_eq VAR_RESULT, FALSE, CherryGrove_Pokecenter_EventScript_ScaleAttendantNotEnoughHeartScales
 	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHeresYourMint, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE, 4
+	removeitem ITEM_HEART_SCALE, 5
 	giveitem ITEM_NAIVE_MINT
-	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFourHeartScales, MSGBOX_DEFAULT
+	msgbox CherryGrove_Pokecenter_Text_ScaleAttendantHandedOverFiveHeartScales, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
 
+CherryGrove_Pokecenter_Text_ScaleAttendantConfirmBraveMint::
+	.string "You want the Brave Mint, is that\n"
+	.string "right? It'll cost you 4 Heart Scales.$"
+
+CherryGrove_Pokecenter_Text_ScaleAttendantConfirmQuietMint::
+	.string "You want the Quiet Mint, is that\n"
+	.string "right? It'll cost you 4 Heart Scales.$"
+
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmLonelyMint::
 	.string "You want the Lonely Mint, is that\n"
-	.string "right? It'll cost you 4 Heart Scales.$"
+	.string "right? It'll cost you 5 Heart Scales.$"
 
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmAdamantMint::
 	.string "You want the Adamant Mint, is that\n"
-	.string "right? It'll cost you 4 Heart Scales.$"
+	.string "right? It'll cost you 5 Heart Scales.$"
 
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmNaughtyMint::
 	.string "You want the Naughty Mint, is that\n"
-	.string "right? It'll cost you 4 Heart Scales.$"
+	.string "right? It'll cost you 5 Heart Scales.$"
 
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmModestMint::
 	.string "You want the Modest Mint, is that\n"
-	.string "right? It'll cost you 4 Heart Scales.$"
+	.string "right? It'll cost you 5 Heart Scales.$"
 
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmMildMint::
 	.string "You want the Mild Mint, is that\n"
-	.string "right? It'll cost you 4 Heart Scales.$"
+	.string "right? It'll cost you 5 Heart Scales.$"
 
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmRashMint::
 	.string "You want the Rash Mint, is that\n"
-	.string "right? It'll cost you 4 Heart Scales.$"
+	.string "right? It'll cost you 5 Heart Scales.$"
 
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmTimidMint::
 	.string "You want the Timid Mint, is that\n"
-	.string "right? It'll cost you 4 Heart Scales.$"
+	.string "right? It'll cost you 5 Heart Scales.$"
 
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmHastyMint::
 	.string "You want the Hasty Mint, is that\n"
-	.string "right? It'll cost you 4 Heart Scales.$"
+	.string "right? It'll cost you 5 Heart Scales.$"
 
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmJollyMint::
 	.string "You want the Jolly Mint, is that\n"
-	.string "right? It'll cost you 4 Heart Scales.$"
+	.string "right? It'll cost you 5 Heart Scales.$"
 
 CherryGrove_Pokecenter_Text_ScaleAttendantConfirmNaiveMint::
 	.string "You want the Naive Mint, is that\n"
-	.string "right? It'll cost you 4 Heart Scales.$"
+	.string "right? It'll cost you 5 Heart Scales.$"
 
 
 
