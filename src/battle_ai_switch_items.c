@@ -1952,6 +1952,7 @@ static u32 GetSwitchinHitsToKO(s32 damageTaken, u32 battler)
         gAiLogicData->switchinCandidate.battleMon.status1 = 0;
         gAiLogicData->switchinCandidate.hypotheticalStatus = FALSE;
     }*/
+    //DebugPrintf("CHECKING GETSWITCHINHITSTOKO WORKS PROPERLY, hitsToKO %d", hitsToKO);
     return hitsToKO;
 }
 
@@ -2540,18 +2541,19 @@ static u32 GetBestMonIntegratedCustom(struct Pokemon *party, int firstId, int la
             // Check if default losing matchup - also checks to avoid being assigned to fast OKHO'd
             else if (!isSwitchinFirst
             && (!canSwitchinWin1v1)
-            && (playerRawDamageToAI < AIMonHP)
+            && (hitsToKOAI != 1)
             && (AIDefaultId == PARTY_SIZE))
             {
-                DebugPrintf("default i %d playerRawDamageToAI %d AIMonHP %d AIRawDamageToPlayer %d", i, playerRawDamageToAI, AIMonHP, AIRawDamageToPlayer);
+                DebugPrintf("default i %d playerRawDamageToAI %d AIMonHP %d AIRawDamageToPlayer %d hitsToKOAI %d", i, playerRawDamageToAI, AIMonHP, AIRawDamageToPlayer, hitsToKOAI);
                 AIDefaultId = i;
             }
             // Check if fast OHKO'd
             else if (!isSwitchinFirst
             && (playerRawDamageToAI >= AIMonHP)
+            && (hitsToKOAI == 1)
             && (PlayerFastOHKOsId == PARTY_SIZE))
             {
-                DebugPrintf("Player fast ohkos i %d playerRawDamageToAI %d AIMonHP %d AIRawDamageToPlayer %d", i, playerRawDamageToAI, AIMonHP, AIRawDamageToPlayer);
+                DebugPrintf("Player fast ohkos i %d playerRawDamageToAI %d AIMonHP %d AIRawDamageToPlayer %d hitsToKOAI %d", i, playerRawDamageToAI, AIMonHP, AIRawDamageToPlayer, hitsToKOAI);
                 PlayerFastOHKOsId = i;
             }
 

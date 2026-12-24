@@ -467,7 +467,7 @@
 #define TRAINER_LINDA                      461
 #define TRAINER_KAYLEE                     462
 #define TRAINER_LAUREL                     463 // UNUSED
-#define TRAINER_GRUNT                      464 // UNUSED
+#define TRAINER_GRUNT_STOPBUGS             464 // UNUSED
 #define TRAINER_GRUNT_31                   465
 #define TRAINER_GRUNT_32                   466 // UNUSED
 #define TRAINER_PETREL_1                   467

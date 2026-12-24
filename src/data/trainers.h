@@ -49546,10 +49546,10 @@ F_TRAINER_FEMALE |
         },
     },
 #line 19336
-    [DIFFICULTY_NORMAL][TRAINER_GRUNT] =
+    [DIFFICULTY_NORMAL][TRAINER_GRUNT_STOPBUGS] =
     {
 #line 19337
-        .trainerName = _("Grunt"),
+        .trainerName = _("Grunt d"),
 #line 19338
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
 #line 19339
@@ -49605,7 +49605,7 @@ F_TRAINER_FEMALE |
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_24] =
     {
 #line 19360
-        .trainerName = _("Grunt"),
+        .trainerName = _("Grunt dd"),
 #line 19361
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
 #line 19362
@@ -49683,7 +49683,7 @@ F_TRAINER_FEMALE |
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_25] =
     {
 #line 19389
-        .trainerName = _("Grunt"),
+        .trainerName = _("Grunt ddd"),
 #line 19390
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
 #line 19391
@@ -49728,7 +49728,7 @@ F_TRAINER_FEMALE |
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_30] =
     {
 #line 19406
-        .trainerName = _("Grunt"),
+        .trainerName = _("Grunt s"),
 #line 19407
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
 #line 19408
@@ -49764,7 +49764,7 @@ F_TRAINER_FEMALE |
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_31] =
     {
 #line 19420
-        .trainerName = _("Grunt"),
+        .trainerName = _("Grunt ss"),
 #line 19421
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
 #line 19422
@@ -49800,7 +49800,7 @@ F_TRAINER_FEMALE |
     [DIFFICULTY_NORMAL][TRAINER_GRUNT_32] =
     {
 #line 19434
-        .trainerName = _("Grunt"),
+        .trainerName = _("Grunt sss"),
 #line 19435
         .trainerClass = TRAINER_CLASS_TEAM_ROCKET,
 #line 19436

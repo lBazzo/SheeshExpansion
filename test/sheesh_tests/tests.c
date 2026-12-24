@@ -4237,3 +4237,43 @@ AI_MULTI_BATTLE_TEST("2Astral AI can correctly use Snatch in tandem with AI doub
         }
     }
 }
+
+AI_SINGLE_BATTLE_TEST("Checking for switch AI bug on pivot move kill")
+{
+    GIVEN {
+        AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_OMNISCIENT | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE | AI_FLAG_SMART_SWITCHING);
+        PLAYER(SPECIES_PELIPPER) { Level(26); Speed(41); MaxHP(72); HP(72); Attack(32); SpAttack(56); Defense(68); SpDefense(48); Moves(MOVE_TAILWIND, MOVE_CHATTER, MOVE_FLIP_TURN); Ability(ABILITY_GALE_WINGS); }
+        PLAYER(SPECIES_TYRUNT) { Level(26); MaxHP(58); HP(58); Speed(33); Attack(54); Defense(43); SpDefense(32); Moves(MOVE_ACCELEROCK, MOVE_BITE, MOVE_ICE_FANG, MOVE_ROCK_SLIDE); Ability(ABILITY_SOLID_ROCK); }
+        OPPONENT(SPECIES_DIGLETT) { Level(26); Speed(68); MaxHP(49); HP(49); Defense(26); Attack(41); Moves(MOVE_BULLDOZE, MOVE_ROCK_SLIDE, MOVE_FOUL_PLAY); HP(40); }
+        OPPONENT(SPECIES_SALANDIT) { Level(26); Speed(58); MaxHP(69); HP(69); Defense(33); SpDefense(33); SpAttack(49); Item(ITEM_FOCUS_SASH); Moves(MOVE_VENOSHOCK, MOVE_INCINERATE); }
+        OPPONENT(SPECIES_FLORAGATO) { Level(24); Speed(52); MaxHP(70); HP(70); Attack(55); Defense(42); SpDefense(42); Ability(ABILITY_PROTEAN); Moves(MOVE_TRAILBLAZE, MOVE_SUCKER_PUNCH, MOVE_AERIAL_ACE, MOVE_THUNDER_FANG); }
+    } WHEN {
+        TURN { MOVE(player, MOVE_TAILWIND); EXPECT_MOVE(opponent, MOVE_ROCK_SLIDE); }
+        TURN { MOVE(player, MOVE_FLIP_TURN); SEND_OUT(player, 1); DebugPrintf("PLAYER SWITCHED IN NOW"); EXPECT_SEND_OUT(opponent, 1); }
+    }
+}
+
+AI_SINGLE_BATTLE_TEST("AI correctly sees it's own sash for kill")
+{
+    u32 opponentItem;
+
+    PARAMETRIZE { opponentItem = ITEM_MYSTIC_WATER; }
+    PARAMETRIZE { opponentItem = ITEM_FOCUS_SASH; }
+
+    GIVEN {
+        AI_FLAGS(AI_FLAG_CHECK_BAD_MOVE | AI_FLAG_CHECK_VIABILITY | AI_FLAG_TRY_TO_FAINT | AI_FLAG_OMNISCIENT | AI_FLAG_PREFER_HIGHEST_DAMAGE_MOVE | AI_FLAG_SMART_SWITCHING);
+        PLAYER(SPECIES_WOBBUFFET) { Speed(100); HP(40); Moves(MOVE_DRAGON_RAGE); }
+        OPPONENT(SPECIES_WOBBUFFET) { Speed(1); HP(40); Moves(MOVE_BULLDOZE, MOVE_ROCK_SLIDE, MOVE_FOUL_PLAY); HP(40); }
+        OPPONENT(SPECIES_WOBBUFFET) { Speed(1); HP(40); MaxHP(40); Item(opponentItem); Moves(MOVE_DRAGON_RAGE); }
+        OPPONENT(SPECIES_WOBBUFFET) { Speed(1); HP(90); Moves(MOVE_SONIC_BOOM); }
+    } WHEN {
+        if (opponentItem == ITEM_MYSTIC_WATER)
+        {
+            TURN { MOVE(player, MOVE_DRAGON_RAGE); EXPECT_SEND_OUT(opponent, 2); }
+        }
+        else if (opponentItem == ITEM_FOCUS_SASH)
+        {
+            TURN { MOVE(player, MOVE_DRAGON_RAGE); EXPECT_SEND_OUT(opponent, 1); }
+        }
+    }
+}

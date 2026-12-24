@@ -19333,8 +19333,8 @@ Lickitung
 Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_GRUNT ===
-Name: Grunt
+=== TRAINER_GRUNT_STOPBUGS ===
+Name: Grunt d
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -19357,7 +19357,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 
 === TRAINER_GRUNT_24 ===
-Name: Grunt
+Name: Grunt dd
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -19386,7 +19386,7 @@ Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_25 ===
-Name: Grunt
+Name: Grunt ddd
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -19403,7 +19403,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_30 ===
-Name: Grunt
+Name: Grunt s
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -19417,7 +19417,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_31 ===
-Name: Grunt
+Name: Grunt ss
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
@@ -19431,7 +19431,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_32 ===
-Name: Grunt
+Name: Grunt sss
 Class: Team Rocket
 Pic: Rocket Grunt M
 Gender: Male
